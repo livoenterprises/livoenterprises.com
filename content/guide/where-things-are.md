@@ -1,8 +1,8 @@
 ---
 title: Where things are
 description: The Gallery, Memory Lane, Capsules, the book (Organize) and Search, in one page.
-version: 9
-updated: 2026-11-27
+version: 10
+updated: 2026-12-03
 order: 2
 app: guide
 screen: tour
@@ -30,10 +30,10 @@ Your Time Capsules: sealed Memories, kept as files you can hand on. Tap **Seal**
 
 [Open Organize](livo://organize)
 
-Everything else: Getting Started, the Guide, People, Places, Events, Life Events, Tags, Buckets, Activity, Trash, Backup & Restore, Family, Receive from Family, Curator Tools and Settings. [Curator Tools](livo://organize/curator) is part of Livo Plus (without it, the row shows what Plus is) and holds Scan Prints, Media Sources, OneDrive Accounts and the clean-up tools, in four groups: Sources, Safekeeping, Family, and Clean up and review. See [Curator Tools](/guide/curator.html).
+Everything else: Getting Started, the Guide, Curator Tools, People, Places, Events, Buckets, Activity, Trash, Backup & Restore and Settings. Tap a person, a place or an event to search for it; a **Back to** button brings you back to that row. See [People, Places, Events and Buckets](/guide/people-places-and-more.html). [Curator Tools](livo://organize/curator) is part of Livo Plus (without it, the row shows what Plus is) and holds Scan Prints, Media Sources, OneDrive Accounts and the clean-up tools. See [Curator Tools](/guide/curator.html).
 
 ## Search
 
 [Open Livo Search](livo://search)
 
-Tap **Search** in the bottom bar and the cursor goes to the search field at the top of the Gallery. Type or say a name, a place, an event, a word from a story, or a date. Livo shows what it understood as chips under the field; tap a chip to change what a word means, or its ✕ to drop it. See [Finding photos](/guide/finding-photos.html).
+Tap **Search** in the bottom bar and the cursor goes to the search field at the top of the Gallery. Type or say a name, a place, an event, a word from a story, or a date. Livo shows what it understood as chips under the field; tap a chip to change what a word means, or its ✕ to drop it. Search also finds the Memories and the Time Capsules that match. See [Finding photos](/guide/finding-photos.html).

@@ -91,7 +91,7 @@ used in the body:
   dotted underline. Links only open screens; they never act. Targets:
   `livo://gallery`, `livo://memory-lane`, `livo://vault`, `livo://search`,
   `livo://gallery/filter`, `livo://gallery/moments`, `livo://organize`,
-  `livo://organize/<getting-started|people|places|buckets|life-events|family|backup|activity|trash|settings>`,
+  `livo://organize/<getting-started|people|places|buckets|backup|activity|trash|settings>`,
   `livo://settings/<your-name|appearance|onedrive|family-share|about>`,
   `livo://vault/places`, `livo://getting-started`
 

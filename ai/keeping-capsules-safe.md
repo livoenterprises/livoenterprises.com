@@ -1,6 +1,6 @@
 # Keeping capsules safe
 
-*Guide topic 16 · version 5 · updated 2026-11-17 · https://livoenterprises.com/guide/keeping-capsules-safe.html*
+*Guide topic 16 · version 6 · updated 2026-12-03 · https://livoenterprises.com/guide/keeping-capsules-safe.html*
 
 Two places at least, checked on a schedule, and you are told while it can still be fixed. That is the promise behind Capsules.
 
@@ -15,6 +15,8 @@ Livo writes only its own capsule files into a place you chose, and deletes nothi
 Livo quick-checks each capsule's copies about once a week on its own, and while the app is closed it may check a few in the background. **Check** at the top of Capsules offers **Check All**. A capsule's own screen has Quick Check and Verify Every File, which reads each copy and proves it byte for byte.
 
 You only hear about trouble: one quiet notification when a copy needs attention, never a message that everything is fine.
+
+Each place shows when it was last fully verified. **Verify Every Capsule Here** reads every copy in that place; six months is due, and the place says so. Removing a place asks first and says what would be lost.
 
 ## Repair, Re-seal, Lost
 

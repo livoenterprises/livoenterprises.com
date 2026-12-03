@@ -1,8 +1,8 @@
 ---
 title: Finding photos
 description: The Filter and Livo Search — the two ways to find photos by who, where, when and what.
-version: 4
-updated: 2026-11-20
+version: 5
+updated: 2026-12-03
 order: 8
 app: guide
 screen: search
@@ -32,6 +32,10 @@ If nothing is found, Livo suggests the nearest spelling or widens one piece and 
 Livo Search can learn, but only when you say yes. If you change a chip to a person, Livo may ask "Add 'Grandpa Joe' as a name for Joseph?" or "Remember 'the cabin' as Lake Lure house?". Photos you open and share lift their words higher in the suggestions, and never change what a search finds. See and remove everything Livo has learned in Settings › Livo Search › What Livo has learned. Livo Search only finds; it never changes anything.
 
 While a search is on, the Filter sheet shows it under **From Livo Search**, with **Clear search** to drop just the search and keep your other filters.
+
+## Search reaches Memories and Time Capsules
+
+A search does not stop at the Gallery. Memory Lane shows only the Memories that match, and Capsules finds the Time Capsules that hold the photos found, plus any whose name or maker matches. Capsules that were sent to you are not searched. Tapping a person, place or event in Organize runs the same search, and a **Back to** button returns you to where you were; see [People, Places, Events and Buckets](/guide/people-places-and-more.html).
 
 ## Finding one photo's Moment
 

@@ -1,8 +1,8 @@
 ---
 title: Time Capsules
 description: Sealing Memories into a Time Capsule, what is inside one, where copies go, and how anyone can open it, with or without Livo.
-version: 5
-updated: 2026-11-20
+version: 6
+updated: 2026-12-03
 order: 12
 app: guide
 screen: vault
@@ -21,6 +21,10 @@ The photos and videos at full quality, with the names, the place and the story w
 
 Until you choose a place, a capsule is only on this phone, in the Files app under On My iPhone › Livo › TimeCapsules. Under **Keep a copy** on the Capsules screen, add a folder from the Files app (iCloud Drive, or another app's folder) and every capsule you seal is copied there too, and checked now and then. See [Keeping capsules safe](/guide/keeping-capsules-safe.html). With Livo Plus, OneDrive is a place as well.
 
+## The page beside the capsule
+
+Every capsule has its page. In each place a capsule is kept, the page sits beside it, named to sort next to it ("Friday Night - OPEN THIS PAGE.html"), so opening a capsule takes one click and nothing to unzip. The page shows the photos with the names, the Memory Date, the story and the people. A video plays its first 30 seconds inside the page; the full video is in the capsule, and the page can link to it. A sealed video keeps its true file ending (mp4, mov, avi or mpg) and is never converted.
+
 ## The list
 
 Each capsule shows its name, the date and time it was sealed, and its state: **Checked 6 Nov · 2 places** when all is well; **Not checked yet**; **Needs attention**; **Re-seal**; **Lost**. The line at the top sums them up. Tap a capsule for its screen: look inside, **Share with Livo**, **Keep a copy**, the checks and repairs, and Delete. Delete says which copies Livo knows of and offers **Delete and Remove Its Copies** or **Delete Here Only**.
@@ -32,6 +36,10 @@ A capsule that was made as a gift has a section called **The gift** with **The v
 ## Bringing one in
 
 **Bring in** at the top takes a capsule file from Files. Its photos go into your Camera Roll and your Gallery, and the Memory appears in Memory Lane; see [Sending to someone](/guide/sending-to-someone.html).
+
+## Is everything in a capsule?
+
+A small box icon in the Gallery marks a photo that is in a sealed capsule, and a Moment can be marked **No capsule needed**. See [Moments and the Gallery](/guide/moments-and-the-gallery.html).
 
 ## Older versions
 

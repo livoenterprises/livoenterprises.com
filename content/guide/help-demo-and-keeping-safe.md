@@ -1,8 +1,8 @@
 ---
 title: Ask an AI, try the demo, find missing photos, keep a second backup
 description: Five things that are easy to miss: asking an AI assistant about Livo, trying Livo with demo photos (who and what is in the demo, and what to search for), finding photos Livo lost track of, and keeping a copy of your backups outside the app.
-version: 5
-updated: 2026-11-27
+version: 6
+updated: 2026-12-03
 order: 27
 app: guide
 lede: Four helpers, each a few taps from Getting Started or Organize.
@@ -35,7 +35,7 @@ The demo is an invented family. Nobody in it is a real person, and every name be
 - **People** (Organize › People): Emma (daughter), Noah (son), Olivia (spouse), Grace (mother), Robert (father), Tom (brother) and Maya (friend).
 - **Places** (Organize › Places): Our House (Charlotte, North Carolina), Freedom Park (Charlotte), Grandma and Grandpa's House (Asheville, North Carolina, also called "Grandma's house"), Lake House (Mooresville, North Carolina, also called "the lake house"), Folly Beach (South Carolina) and Beaufort Waterfront (Beaufort, South Carolina).
 - **Events** (Organize › Events): Emma's First Summer (June to August 2016), Summer at the Lake (July 8 to 15, 2023), Beach Week (June 15 to 22, 2024), Thanksgiving 2024 (November 28, 2024), Christmas 2025 (December 24 and 25, 2025) and Snow Day (January 18, 2026).
-- **Life Events** (Organize › Life Events): Our Wedding (June 18, 2011), Noah's Birthday (September 2, 2013) and Emma's Birthday (March 14, 2016).
+- **Life events** (on a person's own screen in Organize › People): Our Wedding (June 18, 2011), Noah's Birthday (September 2, 2013) and Emma's Birthday (March 14, 2016).
 - **Memories** (Memory Lane): Summer at the Lake, Thanksgiving 2024 and Christmas 2025. Each has its own music, and each opens with a few lines of story.
 - **Photos and clips:** 34 photos and 4 short clips, all of the invented family.
 
@@ -64,7 +64,7 @@ Search reads plain words, so there is more than one way to say each of these. If
 
 An AI assistant that has Livo's prompt knows the demo family, so you can ask it things like **"Who is in the demo?"**, **"What places and events are in it?"** or **"Write me a search for Emma and Noah at the lake house."** It gives you the search as a line to copy and as a link that opens it in Livo. To set it up, open [Getting Started](livo://getting-started), tap **Ask an AI about Livo**, tap **Copy the prompt** and paste it into your assistant.
 
-The assistant knows the demo family only. It cannot see your own photos, names or places. For those, open Organize › People, Places, Events or Life Events to see the exact names, then use them in your search.
+The assistant knows the demo family only. It cannot see your own photos, names or places. For those, open Organize › People, Places or Events to see the exact names, then use them in your search.
 
 ## Find missing photos
 

@@ -1,6 +1,6 @@
 # Memory Lane
 
-*Guide topic 11 · version 5 · updated 2026-11-10 · https://livoenterprises.com/guide/memory-lane.html*
+*Guide topic 11 · version 6 · updated 2026-12-03 · https://livoenterprises.com/guide/memory-lane.html*
 
 Memory Lane is where what you have made lives, and the quickest way to browse everyone and everywhere you have named.
 
@@ -18,6 +18,7 @@ The review screen shows the story in full, with **Edit**, **Play** for the narra
 
 ## Share
 
+- **Share a Link** and **Share as a Page**: a link or a single page the family only has to tap, with no app and no account; see [Sending to someone](https://livoenterprises.com/guide/sending-to-someone.html).
 - **Share as Video**: the Memory as a plain video file, for anyone; see [Making a Memory](https://livoenterprises.com/guide/making-a-memory.html).
 - **Make a Gift…**: a dedication, the video made for you, and a sealed gift with every way to deliver it; see [Making a gift](https://livoenterprises.com/guide/making-a-gift.html).
 - **Share with Livo**: the Memory's Time Capsule, for someone who has Livo. If the Memory is not sealed yet, Livo asks **Seal It First?**, seals it, and then opens the share sheet.

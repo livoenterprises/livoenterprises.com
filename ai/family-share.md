@@ -1,29 +1,17 @@
-# Family Share
+# Family Share, set aside
 
-*Guide topic 23 · version 8 · updated 2026-11-27 · https://livoenterprises.com/guide/family-share.html*
+*Guide topic 23 · version 9 · updated 2026-12-03 · https://livoenterprises.com/guide/family-share.html*
 
-Each family member has a Livo Family Share folder in their own OneDrive. You write in yours; the family reads it. Nothing goes through a Livo server.
+The Curator uses Livo. The family only taps a link or opens a page.
 
-Setting up your own sharing is part of [Curator Tools](https://livoenterprises.com/guide/curator.html), in Livo Plus. Receiving what the family shares with you is free, and so is Organize › Family. Without Plus, a capsule or a gift still reaches anyone by AirDrop, Messages, Mail or an iCloud Drive link; see [Sending to someone](https://livoenterprises.com/guide/sending-to-someone.html).
+## What changed
 
-## Setting up
+Livo is made for the one person who keeps the family's photos, the Curator. The family are viewers. They are asked to do no more than a text message asks: tap a link, or open a page. They do not install Livo, sign in, or download a library. So the older way of sharing, a whole library through family folders, is set aside. See [Sending to someone](https://livoenterprises.com/guide/sending-to-someone.html) for the ways that replaced it: **Share a Link**, **Share as a Page**, the capsule and its page.
 
-[Open Settings › OneDrive Accounts › Family Share](https://livoenterprises.com/go/settings/family-share). It is also on the [Curator Tools screen](https://livoenterprises.com/go/organize/curator/family/setup). The screen looks at your OneDrive and tells you, in three parts, what is **already in place**, what **Livo will do** when you tap Set Up (make your Livo Family Share folder, share it with the family as view-only, write the family list into it), and **what you do** next. One person — the organizer — can sign in every family account on one phone and set them all up at once, then sign the others out; or each person does their own. Livo never removes anyone from a folder's sharing.
+## The older tools
 
-## Sharing
-
-**Share to Family** is in every Livo share sheet — a Memory video, a capsule, a photo or video from the viewer, a Gallery selection. Tap it and the upload runs in the background ([Organize › Activity](https://livoenterprises.com/go/organize/activity) shows it; the Gallery line shows the progress); if the phone sleeps or the network drops, it carries on where it left off. When it is done, **Tell the Family** opens Messages or Mail with a ready note and a link.
-
-A Memory video shared this way is a plain video the family can play in the OneDrive app, Livo or not. A capsule is what they import into their own Livo.
-
-## What the family shared
-
-[Open Organize › Family](https://livoenterprises.com/go/organize/family). One section per family member, newest first, with **NEW** on what arrived since you last looked, and "In your Livo" on what you already have. **Add to Livo** on a photo or video puts it in your Camera Roll and your Gallery with the sender's date, story, people and place. **Add to My Livo** on a capsule brings it in as described in [Sending to someone](https://livoenterprises.com/guide/sending-to-someone.html). **Play** and **View** just look.
-
-The Organize book and the Gallery's **≡** menu carry a badge when the family has shared something new; **Receive from Family** (under **≡**, then **Add Photos**) brings in everything new at once. While Livo is closed, a quiet notification may tell you the family shared something. [Show me where](https://livoenterprises.com/go/how/receive-family).
-
-If more than one of your Microsoft accounts is signed in, Livo reads every one: each section header says which account it came through, an entry reachable through two accounts is listed once, and an account that needs a new sign-in is named and skipped.
+Livo's family-folder tools are still in the app for anyone who already uses them, under [Curator Tools](https://livoenterprises.com/guide/curator.html). They let each family member keep a **Livo Family Share** folder in their own OneDrive, shared view-only with the rest of the family, with **Share to Family** in the share sheet. We are not building on them, and we do not suggest them to new families.
 
 ## Clearing your folder
 
-Settings › OneDrive Accounts › Family Share › **Clear Family Share** deletes the files Livo shared from your own folder, after asking. It deletes only files on Livo's own list and says "Removed 8 of 8 listed; 2 other files left alone" if there were others. It never touches anyone else's folder.
+If you used them, Settings › OneDrive Accounts › Family Share › **Clear Family Share** deletes the files Livo shared from your own folder, after asking. It deletes only files on Livo's own list and says "Removed 8 of 8 listed; 2 other files left alone" if there were others. It never touches anyone else's folder.

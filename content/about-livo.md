@@ -1,8 +1,8 @@
 ---
 title: About Livo
 description: What Livo is, where the name comes from, the two promises it makes, and what it is not.
-version: 7
-updated: 2026-11-17
+version: 8
+updated: 2026-12-03
 web: about-livo.html
 nav: LivoCapsule
 app: about
@@ -19,7 +19,9 @@ Livo Enterprises believes technology should serve life, not crowd it. So we hold
 
 A **LivoCapsule** is how a life is handed on. It gathers your photos, videos, names and stories and seals them into one gift: a video that plays with one tap, a page that opens in any web browser, and the files themselves with the names and stories written inside them. Years from now, a grandchild you may never meet can open it and hear the laughter, see the faces and learn the stories. A moment that is stored is only kept. A moment that is shared keeps living.
 
-Livo is free, with no limits, and everything in that loop is in it: bring in your photos, say who is in them and what happened, make a Memory, seal a capsule, make a gift, open anything anyone sends you. **Livo Plus**, the one purchase, adds the printed forms of a gift (the book, the poster, prints with names) and **Curator Tools**, for the person who keeps the family's archive: scanning prints, bringing photos in from OneDrive and many years of devices, setting up sharing with the family through their own storage, and the deeper organizing tools. See [Free, and Livo Plus](/guide/livo-and-livo-plus.html).
+LivoCapsule is built for one person in a family, the **Curator**: the one who holds the photos, the prints and the videos, and wants them sorted, explained and handed on while the people who know the stories are still here. It works the way that person already works: from the Camera Roll, a OneDrive of old folders or a box of prints; a day at a time; with a story said aloud. It lets them create memories that can be passed on for generations, and it lets them **own their data**: no Livo account, no Livo server, names and stories written into plain files, and checked copies kept on drives the Curator holds. The family are viewers. They tap a link.
+
+Livo is free, with no limits, and everything in that loop is in it: bring in your photos, say who is in them and what happened, make a Memory, seal a capsule, make a gift, open anything anyone sends you. **Livo Plus**, the one purchase, adds the printed forms of a gift (the book, the poster, prints with names) and **Curator Tools**, for the person who keeps the family's archive: scanning prints, bringing photos in from OneDrive and many years of devices, sharing Memories with the family by a link or a page they only have to tap, and the deeper organizing tools. See [Free, and Livo Plus](/guide/livo-and-livo-plus.html).
 
 ## Two promises
 

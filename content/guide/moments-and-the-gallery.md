@@ -1,8 +1,8 @@
 ---
 title: Moments and the Gallery
 description: Choosing a Moment, marking photos, selecting them, and what the bar at the bottom does.
-version: 7
-updated: 2026-11-27
+version: 8
+updated: 2026-12-03
 order: 4
 app: guide
 screen: gallery
@@ -24,6 +24,14 @@ Swipe a photo to the right to mark it (a thumbs up); swipe it right again to tak
 ## Selecting photos
 
 Tap a photo to select it; keep dragging to select more. A row appears under the header: **Select All**, **Clear**, **+ Event** (put the selection in an event), **Make a Memory** and **Share**. The bar at the bottom offers **Tag** (people, places and tags on all of them at once), **Info** (one photo), **Delete** (which asks first and moves the photos to the Trash), and **…** for the rest: Rotate, Set Date, Stitch for videos, Find Moment, and the Curator Tools with Livo Plus.
+
+## Selecting across Moments
+
+Your selection follows you from Moment to Moment, and it is still there after you close Livo, so one Memory can come from many days. A line shows "N photos selected from M Moments, for one Memory", with **Make a Memory**, **Add to…** (into a Memory you already have) and **Clear**. Tap the line to see the selected photos together in the Gallery, with the icon bar; the face icon there names faces across all of them. **Delete**, **Move to Bucket** and **Set Date** act only on the selected photos you can see on screen.
+
+## Is it in a capsule?
+
+A small box icon marks a photo that is in a sealed capsule. The Moments list can show only the Moments with no capsule yet, and a Moment you do not need to seal can be marked **No capsule needed**.
 
 ## Opening a photo
 

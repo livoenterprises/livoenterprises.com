@@ -1,6 +1,6 @@
 # Events and the story
 
-*Guide topic 7 · version 4 · updated 2026-11-20 · https://livoenterprises.com/guide/describing-a-moment.html*
+*Guide topic 7 · version 5 · updated 2026-12-03 · https://livoenterprises.com/guide/describing-a-moment.html*
 
 A Moment is Livo's guess from the dates. An Event is what you say happened, and the story is how you would tell it.
 
@@ -30,7 +30,7 @@ The story is a sentence or a paragraph, in your words, written onto the photos t
 
 ## Tags
 
-A tag is one word or two ("cabin", "first day of school") for things that are not a person, place or event. Add them on one photo's Details strip, or on a selection with **Tag**, where the tags the photos already have are listed, each with a minus that takes it off every selected photo. Livo never adds a tag on its own. The list of all your tags, with rename and merge, is under Organize › Tags, and is free.
+A tag is one word or two ("cabin", "first day of school") for things that are not a person, place or event. Add them on one photo's Details strip, or on a selection with **Tag**, where the tags the photos already have are listed, each with a minus that takes it off every selected photo. Livo never adds a tag on its own. There is no separate list of tags to manage; Livo Search finds photos by any tag, and a misspelled tag is fixed by changing it on the photos that carry it.
 
 ## Undo
 

@@ -29,11 +29,11 @@ for iPhone · free · coming to the App Store
 
 ### LivoCapsule
 
-Free, for making gifts and capsules of your family’s photos that anyone can keep and open — with [Livo Plus](https://livoenterprises.com/livocapsule.html#plus), one purchase, for the printed gift and for the person who keeps the whole family’s photos.
+Free, for making memories your family can keep for generations: gather the photos the way you already do, tell what happened, and share it with a link or a page anyone can open. Everything is plain files you own. With [Livo Plus](https://livoenterprises.com/livocapsule.html#plus), one purchase, for the printed gift and for the person who keeps the whole family’s photos.
 
 [See how it works](https://livoenterprises.com/livocapsule.html) [All products →](https://livoenterprises.com/products.html)
 
-Name the people, fast Make a gift with your voice in it Opens anywhere, forever
+Name the people, fast Tell the story in your voice Yours to keep, forever
 
 ### Why Livo
 
@@ -132,7 +132,7 @@ Every Livo product is held to the same [two promises](https://livoenterprises.co
 
 for iPhone · free · coming to the App Store
 
-Name the people in your photos, tell what happened, and hand it on as a gift — a video with the story and your voice, a page that opens in any browser, and the photos themselves with the names written in. Like the time capsule it’s named for, it’s made to be kept and opened generations later. Free, with no limits; [Livo Plus](https://livoenterprises.com/livocapsule.html#plus), a one-time purchase, adds the gift book, poster and prints, and Curator, the tools for the person who keeps the family’s photos.
+For the one person who keeps a family’s photos. Gather them the way you already work, name the people, tell what happened, and make memories to hand on for generations: a link or a page the family only has to tap, a video with the story and your voice, and a capsule of plain files that you own and that opens in any browser. Like the time capsule it’s named for, it’s made to be kept and opened generations later. Free, with no limits; [Livo Plus](https://livoenterprises.com/livocapsule.html#plus), a one-time purchase, adds the gift book, poster and prints, and Curator, the tools for the person who keeps the family’s photos.
 
 [See how it works](https://livoenterprises.com/livocapsule.html) Email to express your interest (support@livoenterprises.com)
 
@@ -157,15 +157,29 @@ If you write to say you’re interested, we’ll use your email only to tell you
 
 ## LivoCapsule
 
-Make a gift your mother can keep. Name the people, tell what happened, and hand it over as a video, a web page and the photos themselves — no app, no account, nothing that expires.
+Make memories your family can keep for generations. Gather the photos the way you already do, name the people, tell what happened, and share it with a tap — a link or a page that opens anywhere. No app, no account, nothing that expires, and every file is yours.
 
 for iPhone · free · coming to the App Store Email to express your interest (support@livoenterprises.com)
 
 Your phone already knows when and where a picture was taken, and it can find the faces. What it cannot know is who those people are, what was happening, and why it mattered. That is the part only you can add, and it is the part that gets lost when the phone is replaced, the account is closed, or the person who knew the names is gone.
 
-LivoCapsule is for adding that part quickly, and for passing it on in a form that lasts. A Memory becomes a gift: a short video with the story and your voice, a page that opens in any web browser, and the original photos with the names and the story written into them. Give it by AirDrop in the living room, send the video by Messages, or put the whole thing on a USB stick for a photo frame. The person who receives it keeps it. There is no link to expire and no service to outlive.
+LivoCapsule is for one person in the family, the Curator, who holds the photos, the prints and the videos and wants them sorted, explained and handed on while the people who know the stories are still here. It is for adding that part quickly, and for passing it on in a form that lasts. A Memory can become a gift: a short video with the story and your voice, a page that opens in any web browser, and the original photos with the names and the story written into them. Give it by AirDrop in the living room, send the video by Messages, or put the whole thing on a USB stick for a photo frame. The person who receives it keeps it. There is no link to expire and no service to outlive.
 
 The name comes from the time capsule: the box a family fills with the things that matter, seals, and puts away so that people generations later can open it and see who came before them. A Livo Time Capsule is the same idea for the photos, voices and stories on your phone, and a gift is a capsule with a dedication on the front.
+
+### It fits how you already work
+
+Nobody sits down to “manage an archive.” You have a Camera Roll, a OneDrive of old folders, a shoebox of prints, and an afternoon with the relative who knows who everyone is. Livo meets you there.
+
+- Start where your photos already are. Bring in the Camera Roll, scan the shoebox with the camera, or pick OneDrive folders from a catalog and add them. Your photos stay where you keep them; Livo adds the names and the stories.
+- Work a day at a time. Livo groups photos into Moments. Name who is in a day, give it a name and a line of story, or say it aloud while the person who remembers is sitting beside you.
+- Gather a Memory when you are ready. Your selection follows you from day to day, so one Memory can draw on many years, and it stays editable.
+- Share the way families already do. Send a link in a text message, or a single page that opens in any browser. The family taps; nobody installs an app or makes an account. A page can ask “Do you remember this?” and the answers come back to you, to add to the story.
+- Keep it where you choose. Seal a capsule and keep checked copies on drives and folders you hold. Livo shows when each place was last fully verified, and tells you while something can still be repaired.
+
+### Yours, in files that outlast the app
+
+There is no Livo account and no Livo server. The names, the place and the story are written into the photo files themselves, where Apple Photos, Windows and other apps can read them. A capsule is a folder of plain files with a checklist of every one and a page that opens in any web browser. You can copy it to any drive, and it will still read when the phone, the app and the company are gone. That is what owning your data means to us: not a promise to be careful with it, but a form you can open without us.
 
 ### What it does
 
@@ -183,7 +197,7 @@ Pick the photos that tell the story, put them in order, add the words or your vo
 
 Makes a gift
 
-Add a dedication — to, from, the occasion, a message in your words or your voice — and Livo makes the video and seals the gift. You choose full size to keep, or a smaller one to send. Then AirDrop it, message the video, share a link, or save the photos for a frame.
+Add a dedication — to, from, the occasion, a message in your words or your voice — and Livo makes the video and seals the gift. You choose full size to keep, or a smaller one to send. Then AirDrop it, message the video, send a link the family only has to tap, or save the photos for a frame.
 
 Seals a capsule
 
@@ -203,7 +217,7 @@ Your photos stay in your photo library. LivoCapsule changes nothing in it withou
 
 Finds what you mean
 
-Livo Search understands plain requests, such as “Anna at the lake” or “when Tom was born,” and shows what it understood as chips you can correct with a tap. It only finds photos and never changes anything, and it works entirely on the phone.
+Livo Search understands plain requests, such as “Anna at the lake” or “when Tom was born,” and shows what it understood as chips you can correct with a tap. Tap a person, place or event to search for it across your photos, Memories and Time Capsules. It only finds, never changes anything, and works entirely on the phone.
 
 ### What is inside
 
@@ -223,13 +237,14 @@ Everything you need to name your photos, make something from them, keep it safe 
 
 - Bring in your photos and videos from the Camera Roll and iCloud Photos, with the duplicate clean-up. Your photos stay where they are.
 - Moments, the Gallery, Filter and Livo Search: by a name, a place, an event, a date, or words Livo has read on screenshots and saved pictures.
-- Tag the Moment, Name the Faces, Edit Tags: who is in a day’s photos, what the event was, where it happened; the faces one by one, with the photo peek and the clean-up of tags.
-- People, Places, Events, Life Events and Tags. A birthday on a person is what makes “Emma’s 5th birthday” searchable; the Tags list fixes a typo on forty photos at once.
+- Tag the Moment and Name the Faces: who is in a day’s photos, what the event was, where it happened; the faces one by one, with the photo peek.
+- People, Places and Events. Each has a picture of its own; tap one to find everything about it across your photos, Memories and Time Capsules. A birthday on a person is what makes “Emma’s 5th birthday” searchable.
 - Stories and tags, written into the photo files themselves.
 - Edit Photo and Rotate: crop and adjust a photo, and turn it. Edit Photo always saves a copy.
 - Memories, as many as you like, with narration in your own voice; Scrapbook and Collage pages; Share as Video for anyone, anywhere.
 - Time Capsules: seal, keep copies in iCloud Drive or any folder in Files, the weekly checks and repairs, Keepsakes, Bring in, Export, Share with Livo. The page inside opens in any browser.
 - Make a Gift: the dedication, the video Livo makes for you (with a small “with Livo” line), the whole sealed gift, the folder of photos for a frame or a TV, plain print-size photos, and sending by AirDrop, Messages, Mail or Files.
+- Share a Memory by a link or as a single page that opens in any browser: the family taps, and that is all. Family comments you add stay under the story.
 - Receiving, always: opening a capsule or a gift someone sent, Watch, Add to My Livo, Save to Photos as an album. Nobody buys anything to receive what you made.
 - Backup & Restore to the phone and to Files or iCloud Drive; Activity, what Livo is doing in the background; the Trash; the Guide; all five palettes.
 
@@ -255,8 +270,7 @@ For creating — three things Photos cannot do, nice when making and not needed 
 For the family’s archive (Curator) — for the one person who keeps thirty years of everyone’s photos.
 
 - Scan Prints: the shoebox in, with the camera, a stack at a time, named as you go.
-- OneDrive: photos from OneDrive folders brought in; backups and a copy of every capsule kept in your own OneDrive; capsules sent as links.
-- Family Share and the Family Library: what each person shares from their own OneDrive, read-only to the others, with a catalog so the family’s phones find photos by name.
+- OneDrive: photos from OneDrive folders brought in through a catalog where you tick the folders; backups and a copy of every capsule kept in your own OneDrive; capsules sent as links.
 - Buckets: a shelf for photos you want out of sight but not gone — the thirty near-identical shots of a burst, the photos from a past relationship you are not ready to see every day but would not delete forever, the paperwork photographed for a form. They leave the Gallery and search, and come back with a tap.
 - the full selection bar: browsing and triage for a very large library.
 - Reference and Saved-image Kinds, thumbs-down, Picks and To Review.
@@ -272,11 +286,11 @@ There are prints in a closet, albums at Mom’s, slides in the basement. Nobody 
 
 The drawer
 
-Thirty years of photos didn’t arrive on one phone. They came through film cameras, a point-and-shoot, three generations of iPhones, somebody’s Android, two laptops, a stack of memory cards and a OneDrive from work, each with its own formats and its own idea of the date. Curator brings OneDrive in, shows what came from where, and gives you Buckets and Life Events to put thirty years in order.
+Thirty years of photos didn’t arrive on one phone. They came through film cameras, a point-and-shoot, three generations of iPhones, somebody’s Android, two laptops, a stack of memory cards and a OneDrive from work, each with its own formats and its own idea of the date. Curator brings OneDrive in, shows what came from where, and gives you Buckets to put thirty years in order.
 
 The relatives
 
-The family isn’t all on iPhones and isn’t all in one house. Someone has to be the place the photos gather and are shared from. Curator’s Family Library and family folders, through your own OneDrive, make one person’s phone that place, with nothing passing through a company server.
+The family isn’t all on iPhones and isn’t all in one house, and most will never install anything. Someone has to be the place the photos gather and are shared from. That is you: you keep the archive, and the family gets a link or a page that opens in any browser, with nothing passing through a company server.
 
 The scale
 

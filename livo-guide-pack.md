@@ -1,6 +1,6 @@
 # Livo: everything you need to speak for us
 
-Pack version 17 · built 2026-11-27
+Pack version 18 · built 2026-12-03
 
 *Behind the scenes, for you only. Do not mention any of this unless the person asks about versions or builds: this pack describes the Livo app build 20261123_2100_FileNameDateVersusPhotoDate. My Livo build: (not given)*
 
@@ -135,14 +135,14 @@ Each topic below is also a page at https://livoenterprises.com/guide/ and in the
 
 **Capsules.** Your Time Capsules, sealed Memories kept as files you can hand on.
 
-**Organize (the book icon).** Getting Started, Guide, People, Places, Events, Life Events, Tags, Buckets, Activity, Trash, Backup & Restore, Family, Receive from Family, Curator Tools and Settings.
+**Organize (the book icon).** Getting Started, Guide, Curator Tools, People, Places, Events, Buckets, Activity, Trash, Backup & Restore and Settings. People, Places and Events share one layout (a chosen picture, a + to add, a search field); tap a row to search for it, and a Back to button returns to that row. Buckets use the same layout with no picture. There are no Life Events or Tags screens: life events are on a person's own screen, and tags are added on a photo or a selection.
 
-**Curator Tools (inside Organize, part of Livo Plus; without Plus the row shows what Plus is).** One screen with four groups:
+**Curator Tools (inside Organize, part of Livo Plus; without Plus the row shows what Plus is).** One screen of tools:
 
 - **Sources:** Scan Prints, Media Sources, OneDrive Accounts. (Add from Camera Roll and Add from OneDrive are in the Gallery's Add Photos menu.)
 - **Safekeeping:** Backup & Restore, with the date of the last backup under its name.
-- **Family:** Family (a count of what is new), Receive from Family, Family Share.
-- **Clean up and review:** Duplicate Check, Fix Dates from File Names, Earliest Dates, Life Events clean-up, Fix Live Photo Links, and Read Apple's Keywords and Ratings. Each one asks before it changes anything.
+- **Family folders:** the older family-folder tools are set aside; the family only needs a link or a page.
+- **Clean up and review:** Duplicate Check, Fix Dates from File Names, Earliest Dates, Fix Live Photo Links, and Read Apple's Keywords and Ratings. Each one asks before it changes anything.
 
 **Settings (inside Organize).** Your Name, Appearance (five palettes), Story Display (Show Names Instead of "I"), OneDrive Accounts, Livo Search (Saved searches, What Livo has learned), and About (About Livo, Privacy Policy, Support, Send Feedback, the version and the build).
 
@@ -166,7 +166,7 @@ The topics, in order. Each is also at https://livoenterprises.com/guide/<name>.h
 10. **Making a Memory** — Making a Memory from marked or selected photos, the canvas, narration, the Memory video, and Scrapbook and Collage pages.
 11. **Memory Lane** — Your Memories as cards, the People, Places and Events rows, the Share menu, Make a Gift, and Order prints.
 12. **Time Capsules** — Sealing Memories into a Time Capsule, what is inside one, where copies go, and how anyone can open it, with or without Livo.
-13. **Sending to someone** — Sending a Time Capsule to one person, and what happens when you receive a capsule or a gift.
+13. **Sending to someone** — Sharing a Memory by a link or a page the family only has to tap, sending a Time Capsule, and what happens when you receive a capsule or a gift.
 14. **Making a gift** — Turning a Memory into a gift - a dedication, a video Livo makes for you, and every way to hand it over - and what the person receives.
 15. **Order prints** — Print-size photos, the gift book, a poster, and a book made from any Memories and pages in your order, ready for a print service or your own printer.
 16. **Keeping capsules safe** — How Livo keeps at least two copies of every Time Capsule, checks them, and tells you while a problem can still be fixed.
@@ -176,8 +176,8 @@ The topics, in order. Each is also at https://livoenterprises.com/guide/<name>.h
 20. **Curator Tools** — What Curator Tools is, who it is for, the tools it adds, and how it fits in Livo Plus.
 21. **Scan Prints** — Bringing printed photos into Livo with the camera, a box at a time, with the words on them read for search.
 22. **OneDrive and your accounts** — Signing in, what "Needs sign-in" means, and the folders Livo keeps in your OneDrive.
-23. **Family Share** — Sharing Memories, photos and capsules with your whole family through your own OneDrive, and seeing what they share with you.
-24. **People, Places, Life Events, Tags and Buckets** — The lists behind your photos - People, Places, Events, Life Events and Tags in Livo; Buckets, part of Livo Plus.
+23. **Family Share, set aside** — Why the family no longer needs Livo, an account or a library to see what you share, and what the older family-folder tools are.
+24. **People, Places, Events and Buckets** — The lists behind your photos: People, Places and Events, each with a picture and a tap that searches for it; and Buckets, part of Livo Plus.
 25. **Settings and Livo Plus** — Your name, the five palettes, how stories are shown, Livo Plus, what Livo Search has learned, and About.
 26. **When something looks wrong** — What the captions mean, finding a photo that is not on this phone, Activity, and how to reach us.
 27. **Ask an AI, try the demo, find missing photos, keep a second backup** — Five things that are easy to miss: asking an AI assistant about Livo, trying Livo with demo photos (who and what is in the demo, and what to search for), finding photos Livo lost track of, and keeping a copy of your backups outside the app.
@@ -230,7 +230,7 @@ Two more things worth a minute, both in Settings: [your name](https://livoenterp
 
 # Topic: Where things are
 
-*Guide topic 2 · version 9 · updated 2026-11-27 · https://livoenterprises.com/guide/where-things-are.html*
+*Guide topic 2 · version 10 · updated 2026-12-03 · https://livoenterprises.com/guide/where-things-are.html*
 
 Livo has three surfaces along the bottom, a Search button, and a book of everything else.
 
@@ -256,25 +256,25 @@ Your Time Capsules: sealed Memories, kept as files you can hand on. Tap **Seal**
 
 [Open Organize](https://livoenterprises.com/go/organize)
 
-Everything else: Getting Started, the Guide, People, Places, Events, Life Events, Tags, Buckets, Activity, Trash, Backup & Restore, Family, Receive from Family, Curator Tools and Settings. [Curator Tools](https://livoenterprises.com/go/organize/curator) is part of Livo Plus (without it, the row shows what Plus is) and holds Scan Prints, Media Sources, OneDrive Accounts and the clean-up tools, in four groups: Sources, Safekeeping, Family, and Clean up and review. See [Curator Tools](https://livoenterprises.com/guide/curator.html).
+Everything else: Getting Started, the Guide, Curator Tools, People, Places, Events, Buckets, Activity, Trash, Backup & Restore and Settings. Tap a person, a place or an event to search for it; a **Back to** button brings you back to that row. See [People, Places, Events and Buckets](https://livoenterprises.com/guide/people-places-and-more.html). [Curator Tools](https://livoenterprises.com/go/organize/curator) is part of Livo Plus (without it, the row shows what Plus is) and holds Scan Prints, Media Sources, OneDrive Accounts and the clean-up tools. See [Curator Tools](https://livoenterprises.com/guide/curator.html).
 
 ### Search
 
 [Open Livo Search](https://livoenterprises.com/go/search)
 
-Tap **Search** in the bottom bar and the cursor goes to the search field at the top of the Gallery. Type or say a name, a place, an event, a word from a story, or a date. Livo shows what it understood as chips under the field; tap a chip to change what a word means, or its ✕ to drop it. See [Finding photos](https://livoenterprises.com/guide/finding-photos.html).
+Tap **Search** in the bottom bar and the cursor goes to the search field at the top of the Gallery. Type or say a name, a place, an event, a word from a story, or a date. Livo shows what it understood as chips under the field; tap a chip to change what a word means, or its ✕ to drop it. Search also finds the Memories and the Time Capsules that match. See [Finding photos](https://livoenterprises.com/guide/finding-photos.html).
 
 ---
 
 # Topic: Bringing in your photos
 
-*Guide topic 3 · version 9 · updated 2026-11-17 · https://livoenterprises.com/guide/bringing-in-your-photos.html*
+*Guide topic 3 · version 10 · updated 2026-12-03 · https://livoenterprises.com/guide/bringing-in-your-photos.html*
 
 Livo reads your Camera Roll and keeps a small copy of each photo. Your photos stay where they are. Livo changes, moves or deletes nothing unless you approve it.
 
 ### Add from Camera Roll
 
-[Open the Gallery](https://livoenterprises.com/go/gallery), tap the **≡** menu at the top right, then **Add Photos**, then **Add from Camera Roll**. Livo asks for permission to your Photos the first time, then brings in every photo and video, newest first, including photos that live only in iCloud. A big library takes a while; you can keep using Livo, and the progress shows under the Gallery header. [Show me the menu](https://livoenterprises.com/go/how/add-photos).
+[Open the Gallery](https://livoenterprises.com/go/gallery), tap the **≡** menu at the top right, then **Add Photos**, then **Add from Camera Roll**. Livo asks for permission to your Photos the first time, then brings in every photo and video, newest first, including photos that live only in iCloud. Livo compares every photo with what it already has (the Photos id first, then the file name and size), so a photo that is already in Livo is not added twice. A big library takes a while; you can keep using Livo, and the progress shows under the Gallery header. [Show me the menu](https://livoenterprises.com/go/how/add-photos).
 
 If you allowed Livo only some of your photos, it works with those and says so. Before it starts, Livo checks your free space ("Importing about 140 items needs about 2.3 GB"): it warns if the import would leave under 2 GB, and will not start below 1 GB. If space runs out part way, the import pauses and keeps everything it has brought in; start another import to carry on.
 
@@ -288,17 +288,17 @@ The **≡** menu carries a small red number when there is something new to bring
 
 ### Other ways photos arrive
 
-A Time Capsule or a gift someone sent you puts its photos in your Camera Roll and in Livo in one step; see [Sending to someone](https://livoenterprises.com/guide/sending-to-someone.html). With Livo Plus ([Curator Tools](https://livoenterprises.com/guide/curator.html)), photos can also come from OneDrive and from printed photos you scan with the camera. [Open Scan Prints](https://livoenterprises.com/go/organize/curator/sources/scan-prints) to scan a printed photo, [open OneDrive Accounts](https://livoenterprises.com/go/organize/curator/sources/accounts) to connect OneDrive and choose folders to add, or [open Where My Photos Are](https://livoenterprises.com/go/organize/curator/sources/media-sources) to see where each photo is kept. A friend's Family Share arrives through [Receive from Family](https://livoenterprises.com/go/how/receive-family), which is free.
+A Time Capsule or a gift someone sent you puts its photos in your Camera Roll and in Livo in one step; see [Sending to someone](https://livoenterprises.com/guide/sending-to-someone.html). With Livo Plus ([Curator Tools](https://livoenterprises.com/guide/curator.html)), photos can also come from OneDrive and from printed photos you scan with the camera. In the Gallery, **≡ › Add Photos › Add from OneDrive** opens Scan and Catalog: tick the OneDrive folders you want, scan them, then **Add to Livo**. It also brings in TIFF, M4V and 3GP files. [Open Scan Prints](https://livoenterprises.com/go/organize/curator/sources/scan-prints) to scan a printed photo, [open OneDrive Accounts](https://livoenterprises.com/go/organize/curator/sources/accounts) to connect OneDrive and choose folders to add, or [open Where My Photos Are](https://livoenterprises.com/go/organize/curator/sources/media-sources) to see where each photo is kept.
 
 ### Cleaning up
 
-At the end of every import Livo looks for the same photo brought in twice and keeps one record of it, with everything you had written on either copy. Two records are treated as the same photo only when the whole files match. Your photos are not touched; only Livo's own duplicate record goes. The message says "Livo also cleaned up its library" when that happened.
+At the end of every import Livo looks for the same photo brought in twice and keeps one record of it, with everything you had written on either copy. Two records are treated as the same photo only when the whole files match. Your photos are not touched; only Livo's own duplicate record goes. The message says "Livo also cleaned up its library" when that happened. A Camera Roll copy that the clean-up removes is remembered, so the next import does not bring it back.
 
 ---
 
 # Topic: Moments and the Gallery
 
-*Guide topic 4 · version 7 · updated 2026-11-27 · https://livoenterprises.com/guide/moments-and-the-gallery.html*
+*Guide topic 4 · version 8 · updated 2026-12-03 · https://livoenterprises.com/guide/moments-and-the-gallery.html*
 
 A Moment is one day's photos. The Gallery shows them one Moment at a time, so naming and sorting stay small.
 
@@ -317,6 +317,14 @@ Swipe a photo to the right to mark it (a thumbs up); swipe it right again to tak
 ### Selecting photos
 
 Tap a photo to select it; keep dragging to select more. A row appears under the header: **Select All**, **Clear**, **+ Event** (put the selection in an event), **Make a Memory** and **Share**. The bar at the bottom offers **Tag** (people, places and tags on all of them at once), **Info** (one photo), **Delete** (which asks first and moves the photos to the Trash), and **…** for the rest: Rotate, Set Date, Stitch for videos, Find Moment, and the Curator Tools with Livo Plus.
+
+### Selecting across Moments
+
+Your selection follows you from Moment to Moment, and it is still there after you close Livo, so one Memory can come from many days. A line shows "N photos selected from M Moments, for one Memory", with **Make a Memory**, **Add to…** (into a Memory you already have) and **Clear**. Tap the line to see the selected photos together in the Gallery, with the icon bar; the face icon there names faces across all of them. **Delete**, **Move to Bucket** and **Set Date** act only on the selected photos you can see on screen.
+
+### Is it in a capsule?
+
+A small box icon marks a photo that is in a sealed capsule. The Moments list can show only the Moments with no capsule yet, and a Moment you do not need to seal can be marked **No capsule needed**.
 
 ### Opening a photo
 
@@ -420,7 +428,7 @@ Naming a face tags the photo with that person, so Tag the Moment, the person's s
 
 # Topic: Events and the story
 
-*Guide topic 7 · version 4 · updated 2026-11-20 · https://livoenterprises.com/guide/describing-a-moment.html*
+*Guide topic 7 · version 5 · updated 2026-12-03 · https://livoenterprises.com/guide/describing-a-moment.html*
 
 A Moment is Livo's guess from the dates. An Event is what you say happened, and the story is how you would tell it.
 
@@ -450,7 +458,7 @@ The story is a sentence or a paragraph, in your words, written onto the photos t
 
 ### Tags
 
-A tag is one word or two ("cabin", "first day of school") for things that are not a person, place or event. Add them on one photo's Details strip, or on a selection with **Tag**, where the tags the photos already have are listed, each with a minus that takes it off every selected photo. Livo never adds a tag on its own. The list of all your tags, with rename and merge, is under Organize › Tags, and is free.
+A tag is one word or two ("cabin", "first day of school") for things that are not a person, place or event. Add them on one photo's Details strip, or on a selection with **Tag**, where the tags the photos already have are listed, each with a minus that takes it off every selected photo. Livo never adds a tag on its own. There is no separate list of tags to manage; Livo Search finds photos by any tag, and a misspelled tag is fixed by changing it on the photos that carry it.
 
 ### Undo
 
@@ -460,7 +468,7 @@ Every save from these screens has an **Undo** that takes the last one back exact
 
 # Topic: Finding photos
 
-*Guide topic 8 · version 4 · updated 2026-11-20 · https://livoenterprises.com/guide/finding-photos.html*
+*Guide topic 8 · version 5 · updated 2026-12-03 · https://livoenterprises.com/guide/finding-photos.html*
 
 Filter narrows the Gallery by what you pick. Livo Search finds photos from a few words, and shows what it understood.
 
@@ -487,6 +495,10 @@ If nothing is found, Livo suggests the nearest spelling or widens one piece and 
 Livo Search can learn, but only when you say yes. If you change a chip to a person, Livo may ask "Add 'Grandpa Joe' as a name for Joseph?" or "Remember 'the cabin' as Lake Lure house?". Photos you open and share lift their words higher in the suggestions, and never change what a search finds. See and remove everything Livo has learned in Settings › Livo Search › What Livo has learned. Livo Search only finds; it never changes anything.
 
 While a search is on, the Filter sheet shows it under **From Livo Search**, with **Clear search** to drop just the search and keep your other filters.
+
+### Search reaches Memories and Time Capsules
+
+A search does not stop at the Gallery. Memory Lane shows only the Memories that match, and Capsules finds the Time Capsules that hold the photos found, plus any whose name or maker matches. Capsules that were sent to you are not searched. Tapping a person, place or event in Organize runs the same search, and a **Back to** button returns you to where you were; see [People, Places, Events and Buckets](https://livoenterprises.com/guide/people-places-and-more.html).
 
 ### Finding one photo's Moment
 
@@ -541,23 +553,27 @@ Trim a video in place, change its speed, add titles or music, or edit sound. A M
 
 # Topic: Making a Memory
 
-*Guide topic 10 · version 5 · updated 2026-11-27 · https://livoenterprises.com/guide/making-a-memory.html*
+*Guide topic 10 · version 6 · updated 2026-12-03 · https://livoenterprises.com/guide/making-a-memory.html*
 
 A Memory is a set of photos in order, a story, and your voice if you want it. It is what gets sealed, shared and given.
 
 ### Starting one
 
-Three ways. Mark the photos you want (swipe a photo to the right in the Gallery) and tap **New Memory** on the marked row. Or select photos and tap **Make a Memory** on the selection row. Or open a Moment's menu and tap **Make a Memory of these**. The canvas opens with the photos in the order they were taken; the first is the hero.
+Three ways. Mark the photos you want (swipe a photo to the right in the Gallery) and tap **New Memory** on the marked row. Or select photos and tap **Make a Memory** on the selection row; the selection follows you from Moment to Moment, so a Memory can draw on many days (see [Moments and the Gallery](https://livoenterprises.com/guide/moments-and-the-gallery.html)), and **Add to…** puts the selected photos into a Memory you already have. Or open a Moment's menu and tap **Make a Memory of these**. The canvas opens with the photos in the order they were taken; the first is the hero.
 
 ### The canvas
 
-Write the **Story** (type or dictate). Long-press a photo to make it the hero; swipe a photo left to take it out; **Add from Library** brings more in. The **Memory Date** is the date the Memory is about; Livo sets it from the earliest photo, and you can change it. **Save** keeps it; a new Memory then asks whether to clear your marks. There is no limit on how many Memories you make.
+Write the **Story** (type or dictate). Long-press a photo to make it the hero; swipe a photo left to take it out; **Add from Library** brings more in. The **Memory Date** is the date the Memory is about; Livo sets it from the earliest photo, and you can change it. Every shared version shows it worded as it is on the Memory's hero. **Save** keeps it; a new Memory then asks whether to clear your marks. There is no limit on how many Memories you make.
 
 If some photos are no longer on this phone, Save says so and offers **Find Them** (see [When something looks wrong](https://livoenterprises.com/guide/when-something-looks-wrong.html)) or **Save Anyway**, using Livo's small copies.
 
 ### Scrapbook pages and Collage pages
 
 The canvas can also make a **Scrapbook page** or a **Collage page** from the same photos: one page, laid out the way you want it, with a name of its own. They sit in Memory Lane beside your Memories. Open a page and tap its share button for **Save page to Photos** (the page drawn at print size, into an album called "Livo: Pages") or **Share the page**; nothing goes to Photos unless you tap. Each page can also go into a printed book; a scrapbook of several pages is simply several Scrapbook pages, chosen in order. See [Order prints](https://livoenterprises.com/guide/order-prints.html).
+
+### Family comments
+
+When a relative tells you who someone was or what happened, add it on the Memory's **Edit** screen as a family comment. It shows under the story when you are not editing. The switch **Include family comments when sharing** starts off. See [Sending to someone](https://livoenterprises.com/guide/sending-to-someone.html).
 
 ### Narration
 
@@ -575,7 +591,7 @@ Every Memory stays editable: open it from Memory Lane, tap **Edit**. Editing nev
 
 # Topic: Memory Lane
 
-*Guide topic 11 · version 5 · updated 2026-11-10 · https://livoenterprises.com/guide/memory-lane.html*
+*Guide topic 11 · version 6 · updated 2026-12-03 · https://livoenterprises.com/guide/memory-lane.html*
 
 Memory Lane is where what you have made lives, and the quickest way to browse everyone and everywhere you have named.
 
@@ -593,6 +609,7 @@ The review screen shows the story in full, with **Edit**, **Play** for the narra
 
 ### Share
 
+- **Share a Link** and **Share as a Page**: a link or a single page the family only has to tap, with no app and no account; see [Sending to someone](https://livoenterprises.com/guide/sending-to-someone.html).
 - **Share as Video**: the Memory as a plain video file, for anyone; see [Making a Memory](https://livoenterprises.com/guide/making-a-memory.html).
 - **Make a Gift…**: a dedication, the video made for you, and a sealed gift with every way to deliver it; see [Making a gift](https://livoenterprises.com/guide/making-a-gift.html).
 - **Share with Livo**: the Memory's Time Capsule, for someone who has Livo. If the Memory is not sealed yet, Livo asks **Seal It First?**, seals it, and then opens the share sheet.
@@ -609,7 +626,7 @@ The Gallery's Filter also narrows Memory Lane; the banner under the Live/Sealed 
 
 # Topic: Time Capsules
 
-*Guide topic 12 · version 5 · updated 2026-11-20 · https://livoenterprises.com/guide/time-capsules-and-the-vault.html*
+*Guide topic 12 · version 6 · updated 2026-12-03 · https://livoenterprises.com/guide/time-capsules-and-the-vault.html*
 
 A Time Capsule is a folder of your photos with their names and stories written into the files, plus a page that opens in any web browser, now or in thirty years.
 
@@ -625,6 +642,10 @@ The photos and videos at full quality, with the names, the place and the story w
 
 Until you choose a place, a capsule is only on this phone, in the Files app under On My iPhone › Livo › TimeCapsules. Under **Keep a copy** on the Capsules screen, add a folder from the Files app (iCloud Drive, or another app's folder) and every capsule you seal is copied there too, and checked now and then. See [Keeping capsules safe](https://livoenterprises.com/guide/keeping-capsules-safe.html). With Livo Plus, OneDrive is a place as well.
 
+### The page beside the capsule
+
+Every capsule has its page. In each place a capsule is kept, the page sits beside it, named to sort next to it ("Friday Night - OPEN THIS PAGE.html"), so opening a capsule takes one click and nothing to unzip. The page shows the photos with the names, the Memory Date, the story and the people. A video plays its first 30 seconds inside the page; the full video is in the capsule, and the page can link to it. A sealed video keeps its true file ending (mp4, mov, avi or mpg) and is never converted.
+
 ### The list
 
 Each capsule shows its name, the date and time it was sealed, and its state: **Checked 6 Nov · 2 places** when all is well; **Not checked yet**; **Needs attention**; **Re-seal**; **Lost**. The line at the top sums them up. Tap a capsule for its screen: look inside, **Share with Livo**, **Keep a copy**, the checks and repairs, and Delete. Delete says which copies Livo knows of and offers **Delete and Remove Its Copies** or **Delete Here Only**.
@@ -637,6 +658,10 @@ A capsule that was made as a gift has a section called **The gift** with **The v
 
 **Bring in** at the top takes a capsule file from Files. Its photos go into your Camera Roll and your Gallery, and the Memory appears in Memory Lane; see [Sending to someone](https://livoenterprises.com/guide/sending-to-someone.html).
 
+### Is everything in a capsule?
+
+A small box icon in the Gallery marks a photo that is in a sealed capsule, and a Moment can be marked **No capsule needed**. See [Moments and the Gallery](https://livoenterprises.com/guide/moments-and-the-gallery.html).
+
 ### Older versions
 
 Re-sealing a Memory makes a new capsule and keeps the old one under Older Versions; nothing you sealed is ever thrown away by Livo.
@@ -645,15 +670,39 @@ Re-sealing a Memory makes a new capsule and keeps the old one under Older Versio
 
 # Topic: Sending to someone
 
-*Guide topic 13 · version 3 · updated 2026-11-20 · https://livoenterprises.com/guide/sending-to-someone.html*
+*Guide topic 13 · version 4 · updated 2026-12-03 · https://livoenterprises.com/guide/sending-to-someone.html*
 
-A capsule you send is a file. The person opens it in Livo with one tap, or in any browser without Livo at all.
+The family you give to only has to tap. A link or a page opens in any browser: no app to install, no account to make.
+
+### Share a Memory
+
+Open a Memory in [Memory Lane](https://livoenterprises.com/go/memory-lane) and tap **Share**. Three ways to put it in front of someone, from the least effort for them to the most:
+
+- **Share a Link.** Livo asks your OneDrive for an album of the Memory's photos (nothing is copied or moved out of Livo) and for a link that anyone can open without signing in. The Memory's name, date and story go in the message above the link. The family sees OneDrive's own photo gallery: the photos in a grid, tap to enlarge. The story travels in your message, not on that page.
+- **Share as a Page.** One self-contained page, a single file that opens in any web browser: the photos, the Memory's name and date, the story and the people. A video plays its first 30 seconds inside the page, and you can add a no-sign-in OneDrive link to the whole video. Send the file by Messages, Mail, AirDrop or Files, or keep it with the capsule.
+- **Share with Livo.** The Memory's Time Capsule, for someone who has Livo; see below.
+
+You can also share the Memory as a video, or make a gift of it; see [Making a gift](https://livoenterprises.com/guide/making-a-gift.html).
+
+#### Taking a link back, and updating it
+
+A shared Memory's menu row reads **Shared by Link**. **Stop sharing** deletes the album and the old link stops showing the photos; your photos stay where they are. If the Memory's photos change, **Update** makes a new album and a new link, so send the new one.
+
+#### Asking the family what they remember
+
+A shared page can carry **Do you remember this?** buttons. They open an email or a text to you, naming the Memory, so the family's answers come to you. You add what is worth keeping on the Memory's Edit screen, where it is kept as **family comments** under the story. Comments are typed or changed only there. The Memory's switch **Include family comments when sharing** starts off; on, the comments show on shared pages. A video, a gift book, a poster, a link's message and the shared photos never carry them.
+
+#### The Memory Date
+
+Every shared version shows the Memory Date worded as it is on the Memory's hero, so the page, the link's message and the capsule all say the same thing. A capsule's page also says "Sealed by" you and the day it was sealed.
 
 ### Share with Livo
 
 [Open Capsules](https://livoenterprises.com/go/vault), tap a capsule, then **Share with Livo**. The capsule goes into the share sheet: AirDrop when you are in the room, Messages or Mail when it is small enough, or Files for an iCloud Drive link to something bigger. From a Memory, **Share › Share with Livo** seals it first if it is not sealed yet. The file is named so that anyone can tell what to do with it: "Livo Capsule - Anna Lee - Friday Night - 2026-10-03 - UNZIP, then open START HERE.zip".
 
-For a gift, with a dedication and a video that plays with one tap, see [Making a gift](https://livoenterprises.com/guide/making-a-gift.html). With Livo Plus, a capsule can also go as a OneDrive link, or to the whole family at once through Family Share.
+A capsule's page can carry a **Get the capsule for Livo** link, for family who have Livo: the capsule is placed in your OneDrive and the link fetches it. The switch starts off.
+
+For a gift, with a dedication and a video that plays with one tap, see [Making a gift](https://livoenterprises.com/guide/making-a-gift.html). With Livo Plus, a capsule can also go as a OneDrive link.
 
 ### Receiving a capsule
 
@@ -667,7 +716,7 @@ A gift opens with its dedication ("For Grandma · 80th birthday · from the Jone
 
 ### Without Livo
 
-Unzip the file on any computer and open **START HERE - open with any web browser.html**. The photos, the story, the narration and the video are all there; a gift's page starts with the dedication and plays the video at the top. An Android phone or a Windows PC can play the video and see the photos; only the one-tap Add to My Livo needs an iPhone.
+Open the capsule's page: **OPEN THIS PAGE** beside the capsule, or, inside the unzipped capsule, **START HERE - open with any web browser.html**. The photos, the story, the narration and the video are all there; a gift's page starts with the dedication and plays the video at the top. An Android phone or a Windows PC can play the video and see the photos; only the one-tap Add to My Livo needs an iPhone.
 
 ---
 
@@ -742,7 +791,7 @@ Making print files pulls the full-size photos first, over Wi-Fi when they are in
 
 # Topic: Keeping capsules safe
 
-*Guide topic 16 · version 5 · updated 2026-11-17 · https://livoenterprises.com/guide/keeping-capsules-safe.html*
+*Guide topic 16 · version 6 · updated 2026-12-03 · https://livoenterprises.com/guide/keeping-capsules-safe.html*
 
 Two places at least, checked on a schedule, and you are told while it can still be fixed. That is the promise behind Capsules.
 
@@ -757,6 +806,8 @@ Livo writes only its own capsule files into a place you chose, and deletes nothi
 Livo quick-checks each capsule's copies about once a week on its own, and while the app is closed it may check a few in the background. **Check** at the top of Capsules offers **Check All**. A capsule's own screen has Quick Check and Verify Every File, which reads each copy and proves it byte for byte.
 
 You only hear about trouble: one quiet notification when a copy needs attention, never a message that everything is fine.
+
+Each place shows when it was last fully verified. **Verify Every Capsule Here** reads every copy in that place; six months is due, and the place says so. Removing a place asks first and says what would be lost.
 
 ### Repair, Re-seal, Lost
 
@@ -826,7 +877,7 @@ Nothing is ever deleted on its own, on a schedule, or because space is low. Livo
 
 # Topic: Free, and Livo Plus
 
-*Guide topic 19 · version 8 · updated 2026-11-17 · https://livoenterprises.com/guide/livo-and-livo-plus.html*
+*Guide topic 19 · version 9 · updated 2026-12-03 · https://livoenterprises.com/guide/livo-and-livo-plus.html*
 
 Livo is free, with no limits. Livo Plus is one purchase, made once, that adds the finished forms of a gift, two tools for creating, and Curator Tools for the family's archive.
 
@@ -836,13 +887,14 @@ Everything you need to name your photos, make something from them, keep it safe 
 
 - **Bring in your photos and videos** from the Camera Roll and iCloud Photos, with the duplicate clean-up. Your photos stay where you keep them, and Livo changes nothing without your approval.
 - **Moments, the Gallery, Filter and Livo Search.** Search by a name, a place, an event, a date, or words Livo has read on screenshots and saved pictures; tap the field to pick a person, place or event, and keep your favorite searches under the star (saved and pinned searches are free).
-- **Tag the Moment, Name the Faces, Edit Tags.** Who is in a day's photos, what the event was, where it happened; the faces one by one with the photo peek, the clean-up of tags, the recent names, Always offer.
-- **People, Places, Events, Life Events and Tags**, with their lists under Organize. A birthday or a wedding date on a person is what makes "Emma's 5th birthday" and "when Dad was my age" searchable. The Tags list renames, merges and deletes a tag across every photo, so a typo on forty photos is one fix.
+- **Tag the Moment and Name the Faces.** Who is in a day's photos, what the event was, where it happened; the faces one by one with the photo peek, the recent names, Always offer.
+- **People, Places and Events**, with their lists under Organize: a picture for each, a search field, and a tap that finds everything about that person, place or event across your photos, Memories and Time Capsules. A birthday or a wedding date on a person's own screen is what makes "Emma's 5th birthday" and "when Dad was my age" searchable.
 - **Stories and tags on photos**, written into the files themselves.
 - **Edit Photo and Rotate.** Crop and adjust a photo, and turn it a quarter at a time. Edit Photo always saves a copy; the original is never touched.
 - **Memories**, as many as you like: make, edit, narrate in your own voice, reorder, combine. **Scrapbook pages and Collage pages**, Save page to Photos, and **Share as Video** for anyone, anywhere.
 - **Time Capsules**: seal, look inside, Keep a copy in iCloud Drive or any folder in Files, the weekly checks and repairs, Keepsakes, Bring in, Export, Share with Livo. The page inside opens in any browser.
 - **Make a Gift**: the dedication, the video Livo makes for you (with a small "with Livo" line at the end), the whole sealed gift, the folder of photos for a frame or a TV, plain print-size photos, and sending by AirDrop, Messages, Mail or Files.
+- **Share a Memory** by a link or as a single page that opens in any browser, so the family taps and nothing more; a family comment you add stays under the story. (The link is made through a OneDrive account you have signed in to.)
 - **Receiving, always**: opening a capsule or a gift someone sent you, Watch, Add to My Livo, Save to Photos as an album. Nobody has to buy anything to receive what you made.
 - **Backup & Restore** to this phone and to Files or iCloud Drive; **Activity**, what Livo is doing in the background, with Pause and Stop; the **Trash**; Getting Started, this Guide, Settings and all five palettes.
 
@@ -868,8 +920,7 @@ Made once, shared with your Apple family, never a subscription. It adds three ki
 **For the family's archive (Curator Tools)** — for the one person who keeps thirty years of everyone's photos:
 
 - **Scan Prints**: the shoebox in, with the camera, a stack of prints at a time, named as you go.
-- **OneDrive**: photos from OneDrive folders brought in; backups and a copy of every capsule kept in your own OneDrive; capsules sent as links.
-- **Family Share** setup: sharing your own photos with the family from your own OneDrive, read-only to the others, with a catalog so the family's phones find photos by name. Seeing and receiving what the family shares is free.
+- **OneDrive**: photos from OneDrive folders brought in through a catalog where you tick the folders; backups and a copy of every capsule kept in your own OneDrive; capsules sent as links.
 - **Buckets**: a shelf for photos you want out of sight but not gone. The thirty near-identical shots of a burst, the photos from a past relationship you are not ready to see every day but would not delete forever, the paperwork photographed for a form. They leave the Gallery and search, and come back with a tap. Moving photos into a Bucket is part of Plus; opening a Bucket and taking photos out is free.
 - The **full selection bar**, with every action one tap away.
 - **Reference and Saved-image Kinds**, thumbs-down and Hide Thumbs Down, Picks and To Review: the triage tools for a very large library.
@@ -890,13 +941,13 @@ Everything that makes a gift worth sending, and everything needed to open one, i
 
 # Topic: Curator Tools
 
-*Guide topic 20 · version 8 · updated 2026-11-20 · https://livoenterprises.com/guide/curator.html*
+*Guide topic 20 · version 9 · updated 2026-12-03 · https://livoenterprises.com/guide/curator.html*
 
 Livo is for everyone with photos on an iPhone. Curator Tools, part of Livo Plus, is for the one person in the family who keeps the archive.
 
 ### Two versions, one app
 
-**Livo** is free, with no limits, and it is the whole loop: bring in your Camera Roll, name the people, name the event and add a line of story, make a Memory, seal a capsule, pass it on, make a gift. It works with your Camera Roll and iCloud, keeps copies in iCloud Drive and Files, backs up and restores, receives what your family shares with you, and sends by AirDrop, Messages and Mail. Nothing to sign up for, and no limit on how much you make.
+**Livo** is free, with no limits, and it is the whole loop: bring in your Camera Roll, name the people, name the event and add a line of story, make a Memory, seal a capsule, pass it on, make a gift. It works with your Camera Roll and iCloud, keeps copies in iCloud Drive and Files, backs up and restores, shares a Memory by a link or a page the family only has to tap, and sends by AirDrop, Messages and Mail. Nothing to sign up for, and no limit on how much you make.
 
 **Curator Tools** is for the person who maintains the family's photos: who has the shoebox of prints to scan, who has photos in many formats from many years, cameras, phones, drives, cards and cloud accounts, and who is trying to bring all of it into one place, name it, and make it available to the family for generations. Curator Tools is the set of tools for that. It is part of **Livo Plus**, the one purchase, shared with your Apple family, never a subscription; see [Free, and Livo Plus](https://livoenterprises.com/guide/livo-and-livo-plus.html) for the whole plan, including what Plus adds for giving.
 
@@ -904,12 +955,11 @@ Livo is for everyone with photos on an iPhone. Curator Tools, part of Livo Plus,
 
 - **Scan Prints**: printed photos in with the camera, a box at a time, with the words on them read for search. See [Scan Prints](https://livoenterprises.com/guide/scan-prints.html).
 - **OneDrive**: photos from OneDrive folders, backups copied off the phone, a second copy of every capsule in your own OneDrive, and capsules sent as links. See [OneDrive and your accounts](https://livoenterprises.com/guide/onedrive-and-your-accounts.html).
-- **Family Share** setup: sharing your own photos with the family from your own OneDrive. Seeing and receiving what the family shares is free, in Organize › Family. See [Family Share](https://livoenterprises.com/guide/family-share.html).
-- **Buckets** under Organize: a shelf for photos you want out of sight but not gone (a burst's thirty near-identical shots, the photos from a past relationship you are not ready to see every day). Moving photos into a Bucket is part of Livo Plus; opening a Bucket and taking photos out stays free. See [People, Places, Life Events, Tags and Buckets](https://livoenterprises.com/guide/people-places-and-more.html).
+- **Buckets** under Organize: a shelf for photos you want out of sight but not gone (a burst's thirty near-identical shots, the photos from a past relationship you are not ready to see every day). Moving photos into a Bucket is part of Livo Plus; opening a Bucket and taking photos out stays free. See [People, Places, Events and Buckets](https://livoenterprises.com/guide/people-places-and-more.html).
 - **More Kinds**: Reference and Saved images beside Selfie, Screenshot and Scan, with text recognition on them and **Read text again** in a photo's Info.
 - **More marks**: thumbs-down and Hide Thumbs Down, Picks, To Review.
 - **Deeper search**: the longer grammar (commas, "and", the Story pill).
-- **Clean up and review**: Duplicate Check, Fix Dates from File Names, Earliest Dates, the Life Events clean-up, Find Missing Photos, Fix Live Photo Links and Read Apple’s Keywords and Ratings.
+- **Clean up and review**: Duplicate Check, Fix Dates from File Names, Earliest Dates, Find Missing Photos, Fix Live Photo Links and Read Apple’s Keywords and Ratings.
 - **Housekeeping**: Media Sources, Where my photos are, Send to Photos, Check a backup drive.
 - The **full selection bar** in the Gallery, with every action a tap away.
 
@@ -919,11 +969,11 @@ Curator Tools never hides or locks anything you made. Without Livo Plus, a Bucke
 
 ### Getting to it
 
-**Curator Tools** is a row in Organize (the book icon). With Livo Plus it opens the tools. Without Plus it first shows what Plus is and what stays free, with the button to buy. There is no switch to turn on in Settings: Livo Plus is the one switch. **Family**, **Receive from Family** and **Backup & Restore** are rows of their own in Organize, and are free.
+**Curator Tools** is a row in Organize (the book icon). With Livo Plus it opens the tools. Without Plus it first shows what Plus is and what stays free, with the button to buy. There is no switch to turn on in Settings: Livo Plus is the one switch. **Backup & Restore** is a row of its own in Organize, and is free.
 
 ### The Curator Tools screen
 
-[Open Organize › Curator Tools](https://livoenterprises.com/go/organize/curator). The tools are on one screen, in four groups. Each link below opens that screen and marks the row for a moment; it never taps the row for you. These linked steps need a Livo build from 20 November 2026 or later (Settings › About › Build).
+[Open Organize › Curator Tools](https://livoenterprises.com/go/organize/curator). The tools are on one screen, in groups. Each link below opens that screen and marks the row for a moment; it never taps the row for you. These linked steps need a Livo build from 20 November 2026 or later (Settings › About › Build).
 
 #### Sources
 
@@ -933,9 +983,9 @@ Where photos come from and where they live: [Scan Prints](https://livoenterprise
 
 [Backup & Restore](https://livoenterprises.com/go/organize/backup), with the date of your last backup under its name. It is free, and is a row of its own in Organize. Check a backup drive is inside it. See [Backing up and restoring](https://livoenterprises.com/guide/backup-and-restore.html).
 
-#### Family
+#### Family folders, set aside
 
-[Family](https://livoenterprises.com/go/organize/family) shows what the family shared, with a count of what is new. [Receive from Family](https://livoenterprises.com/go/how/receive-family) adds it to your Gallery. Both are free, and are rows of their own in Organize. [Family Share](https://livoenterprises.com/go/organize/curator/family/setup) sets up your own sharing, and is part of Livo Plus. Share to Family itself is in every share sheet, for the photos you have selected. See [Family Share](https://livoenterprises.com/guide/family-share.html).
+The older tools for sharing a whole library through family folders are set aside, because the family only needs to tap a link or open a page. They stay here for anyone already using them. See [Family Share](https://livoenterprises.com/guide/family-share.html), and [Sending to someone](https://livoenterprises.com/guide/sending-to-someone.html) for what replaced them.
 
 #### Clean up and review
 
@@ -944,7 +994,6 @@ Each one looks first and asks before it changes anything.
 - [Duplicate Check](https://livoenterprises.com/go/organize/curator/cleanup/duplicates) reports the photos Livo has more than once, with a button to clean them up.
 - [Fix Dates from File Names](https://livoenterprises.com/go/organize/curator/cleanup/fix-dates) re-reads file names to correct dates already in Livo.
 - [Earliest Dates](https://livoenterprises.com/go/organize/curator/cleanup/earliest-dates) asks OneDrive again and uses the earliest date of each item.
-- [Life Events clean-up](https://livoenterprises.com/go/organize/curator/cleanup/life-events) finds an anniversary recorded once for each person and offers to merge them, and finds Life Events that are missing their person.
 - [Find Missing Photos](https://livoenterprises.com/go/organize/curator/cleanup/find-missing) scans for photos whose original is in neither Photos nor OneDrive, then looks for them. **Automatic** links only the exact same file (same size and the same first 64 KB) and shows what it found before it changes anything; **Manual** goes through the photos one at a time, Livo’s copy beside each candidate. Story, tags and people always stay. Livo looks in Photos and in every signed-in OneDrive account. A photo found only in the other place is switched to it, and the old link is kept as a spare. Manual is for Camera Roll photos; OneDrive photos are matched automatically.
 - [Fix Live Photo Links](https://livoenterprises.com/go/organize/curator/cleanup/live-links) clears a Live Photo link from a OneDrive photo that should never have had one (a LIVE badge playing the wrong clip).
 - [Read Apple’s Keywords and Ratings](https://livoenterprises.com/go/organize/curator/cleanup/apple-keywords) adds what you set in Photos to the Camera Roll photos already in Livo: keywords become tags, a caption becomes the story where Livo has none, and four or five stars become a thumbs-up. Nothing in Photos is changed.
@@ -981,9 +1030,9 @@ As each print is added, Livo reads the printed and handwritten words on it — a
 
 # Topic: OneDrive and your accounts
 
-*Guide topic 22 · version 7 · updated 2026-11-17 · https://livoenterprises.com/guide/onedrive-and-your-accounts.html*
+*Guide topic 22 · version 8 · updated 2026-12-03 · https://livoenterprises.com/guide/onedrive-and-your-accounts.html*
 
-With Livo Plus and a Microsoft account, you get photos from OneDrive, backups off the phone, a second copy of every capsule, and Family Share.
+With Livo Plus and a Microsoft account, you get photos from OneDrive, backups off the phone, a second copy of every capsule, and links to share a Memory.
 
 Part of [Curator Tools](https://livoenterprises.com/guide/curator.html), in Livo Plus. Livo itself needs no account of any kind; everything on this page appears with Livo Plus.
 
@@ -1009,69 +1058,61 @@ None of them is ever imported as photos. Livo deletes only what you approve (a b
 
 ---
 
-# Topic: Family Share
+# Topic: Family Share, set aside
 
-*Guide topic 23 · version 8 · updated 2026-11-27 · https://livoenterprises.com/guide/family-share.html*
+*Guide topic 23 · version 9 · updated 2026-12-03 · https://livoenterprises.com/guide/family-share.html*
 
-Each family member has a Livo Family Share folder in their own OneDrive. You write in yours; the family reads it. Nothing goes through a Livo server.
+The Curator uses Livo. The family only taps a link or opens a page.
 
-Setting up your own sharing is part of [Curator Tools](https://livoenterprises.com/guide/curator.html), in Livo Plus. Receiving what the family shares with you is free, and so is Organize › Family. Without Plus, a capsule or a gift still reaches anyone by AirDrop, Messages, Mail or an iCloud Drive link; see [Sending to someone](https://livoenterprises.com/guide/sending-to-someone.html).
+### What changed
 
-### Setting up
+Livo is made for the one person who keeps the family's photos, the Curator. The family are viewers. They are asked to do no more than a text message asks: tap a link, or open a page. They do not install Livo, sign in, or download a library. So the older way of sharing, a whole library through family folders, is set aside. See [Sending to someone](https://livoenterprises.com/guide/sending-to-someone.html) for the ways that replaced it: **Share a Link**, **Share as a Page**, the capsule and its page.
 
-[Open Settings › OneDrive Accounts › Family Share](https://livoenterprises.com/go/settings/family-share). It is also on the [Curator Tools screen](https://livoenterprises.com/go/organize/curator/family/setup). The screen looks at your OneDrive and tells you, in three parts, what is **already in place**, what **Livo will do** when you tap Set Up (make your Livo Family Share folder, share it with the family as view-only, write the family list into it), and **what you do** next. One person — the organizer — can sign in every family account on one phone and set them all up at once, then sign the others out; or each person does their own. Livo never removes anyone from a folder's sharing.
+### The older tools
 
-### Sharing
-
-**Share to Family** is in every Livo share sheet — a Memory video, a capsule, a photo or video from the viewer, a Gallery selection. Tap it and the upload runs in the background ([Organize › Activity](https://livoenterprises.com/go/organize/activity) shows it; the Gallery line shows the progress); if the phone sleeps or the network drops, it carries on where it left off. When it is done, **Tell the Family** opens Messages or Mail with a ready note and a link.
-
-A Memory video shared this way is a plain video the family can play in the OneDrive app, Livo or not. A capsule is what they import into their own Livo.
-
-### What the family shared
-
-[Open Organize › Family](https://livoenterprises.com/go/organize/family). One section per family member, newest first, with **NEW** on what arrived since you last looked, and "In your Livo" on what you already have. **Add to Livo** on a photo or video puts it in your Camera Roll and your Gallery with the sender's date, story, people and place. **Add to My Livo** on a capsule brings it in as described in [Sending to someone](https://livoenterprises.com/guide/sending-to-someone.html). **Play** and **View** just look.
-
-The Organize book and the Gallery's **≡** menu carry a badge when the family has shared something new; **Receive from Family** (under **≡**, then **Add Photos**) brings in everything new at once. While Livo is closed, a quiet notification may tell you the family shared something. [Show me where](https://livoenterprises.com/go/how/receive-family).
-
-If more than one of your Microsoft accounts is signed in, Livo reads every one: each section header says which account it came through, an entry reachable through two accounts is listed once, and an account that needs a new sign-in is named and skipped.
+Livo's family-folder tools are still in the app for anyone who already uses them, under [Curator Tools](https://livoenterprises.com/guide/curator.html). They let each family member keep a **Livo Family Share** folder in their own OneDrive, shared view-only with the rest of the family, with **Share to Family** in the share sheet. We are not building on them, and we do not suggest them to new families.
 
 ### Clearing your folder
 
-Settings › OneDrive Accounts › Family Share › **Clear Family Share** deletes the files Livo shared from your own folder, after asking. It deletes only files on Livo's own list and says "Removed 8 of 8 listed; 2 other files left alone" if there were others. It never touches anyone else's folder.
+If you used them, Settings › OneDrive Accounts › Family Share › **Clear Family Share** deletes the files Livo shared from your own folder, after asking. It deletes only files on Livo's own list and says "Removed 8 of 8 listed; 2 other files left alone" if there were others. It never touches anyone else's folder.
 
 ---
 
-# Topic: People, Places, Life Events, Tags and Buckets
+# Topic: People, Places, Events and Buckets
 
-*Guide topic 24 · version 7 · updated 2026-11-17 · https://livoenterprises.com/guide/people-places-and-more.html*
+*Guide topic 24 · version 8 · updated 2026-12-03 · https://livoenterprises.com/guide/people-places-and-more.html*
 
 Everything you name lives in Organize, the book icon, and nothing is named without your tap.
 
+### One layout for People, Places and Events
+
+[People](https://livoenterprises.com/go/organize/people), [Places](https://livoenterprises.com/go/organize/places) and [Events](https://livoenterprises.com/go/organize/events) are lists that look alike: a picture for each, its name, how many photos it has, a **+** to add one, and a search field at the top. The picture is a hero you can choose: for a person, from their faces and photos; for a place or an event, from its photos.
+
+**Tap a row to search for it.** A person or a place shows its photos in the Gallery; an event shows its Memories. The search runs across your photos, your Memories (Memory Lane shows only the matching ones) and your Time Capsules: the capsules that hold the photos found, and those whose name or maker matches. Capsules that were sent to you are not searched. A **Back to** button above the bottom bar, with the name on it, takes you back to the very row you left.
+
+Tap the small **(i)** at the end of a row to edit it.
+
 ### People
 
-[Open Organize › People](https://livoenterprises.com/go/organize/people). Each person has a name, nicknames (so "Nana" and "Margaret" find the same person), a relationship to you, and their life events. Set yourself with **Set as "This is Me"** so Livo Search understands "me" and "I". **Name more faces** opens the next Moment where that person still has faces to name. Two entries for one person? Select both and **Merge**: the photos move one at a time, and Undo puts everything back.
+Each person has a name, nicknames (so "Nana" and "Margaret" find the same person), a relationship to you, and their life events: a dated fact such as a birth or a wedding. Livo Search uses them: "when Anna was born", "our anniversary". They are entered on the person's own screen. Set yourself with **Set as "This is Me"** so Livo Search understands "me" and "I". **Name more faces** opens the next Moment where that person still has faces to name. Two entries for one person? Select both and **Merge**: the photos move one at a time, and Undo puts everything back.
 
 ### Places
 
-[Open Organize › Places](https://livoenterprises.com/go/organize/places). A place has a name, nicknames, and a city, state and country. **Look Up Place** fills the address from the map. Livo can suggest places from the photos' own GPS (**Places to Review**); nothing is applied until you confirm. Merging places works like merging people. **Places to Review** runs by itself after an import finishes, and nothing is tagged until you confirm. Places are listed A to Z.
+A place has a name, nicknames, and a city, state and country. **Look Up Place** fills the address from the map. Livo can suggest places from the photos' own GPS (**Places to Review**); nothing is applied until you confirm. Merging places works like merging people. **Places to Review** runs by itself after an import finishes, and nothing is tagged until you confirm.
 
 ### Events
 
-[Open Organize › Events](https://livoenterprises.com/go/organize/events). Every event you have made, by year, each with its name, dates, people, places and other names; tap one to edit it. See [Events and the story](https://livoenterprises.com/guide/describing-a-moment.html).
-
-### Life Events
-
-[Open Organize › Life Events](https://livoenterprises.com/go/organize/life-events). A dated fact about a person — a birth, a wedding. Livo Search uses them: "when Anna was born", "our anniversary".
-
-Two entries for one event? Swipe an event and tap **Merge into…**, then pick the one to keep. Photos and people move over, and the merged event goes to the Trash, where restoring it undoes the merge.
+Every event you have made, each with its name, dates, people, places and other names; tap one to search for its Memories, or the **(i)** to edit it. See [Events and the story](https://livoenterprises.com/guide/describing-a-moment.html).
 
 ### Tags
 
-[Open Organize › Tags](https://livoenterprises.com/go/organize/tags). Every tag with its photo count, by name or by count. Swipe a tag, or tap it, for **Rename**, **Merge into…** or **Delete**. Renaming a tag to a name another tag already has merges them, and asks first. Delete asks too, and removes the tag from your photos without touching the photos or their stories. What Livo Search has learned about a renamed or merged tag follows it.
+There is no separate list of tags to manage. Livo Search finds photos by any tag you have used, and you add a tag or take it off on one photo or on a selection; see [Events and the story](https://livoenterprises.com/guide/describing-a-moment.html). To fix a misspelled tag, change it on the photos that carry it.
 
 ### Buckets (Livo Plus)
 
-[Open Organize › Buckets](https://livoenterprises.com/go/organize/buckets). Moving photos into a Bucket is part of Livo Plus; opening a Bucket and taking photos out of it is free. A Bucket is a hidden shelf: photos moved there leave the Gallery, Moments, Memories, search and every export until you move them back. Not the Trash — nothing is deleted. Swipe a Bucket to **Rename** or **Delete** it. Deleting a Bucket asks first, and every photo still in it goes back to the Gallery. To move photos from one Bucket to another, open the Bucket, select them, and tap the lock button, as in the Gallery.
+[Open Organize › Buckets](https://livoenterprises.com/go/organize/buckets). Buckets use the same layout as People, Places and Events, without the picture: each row has a small square with a lock, the name and how many items it holds. **Add a bucket…** is the first row, and the search field finds a bucket by name.
+
+Moving photos into a Bucket is part of Livo Plus; opening a Bucket and taking photos out of it is free. A Bucket is a hidden shelf: photos moved there leave the Gallery, Moments, Memories, search and every export until you move them back. Not the Trash: nothing is deleted. Tap a Bucket to open it. Swipe a Bucket to **Rename** or **Delete** it. Deleting a Bucket asks first, and every photo still in it goes back to the Gallery. To move photos from one Bucket to another, open the Bucket, select them, and tap the lock button, as in the Gallery.
 
 ### Trash
 
@@ -1153,7 +1194,7 @@ In Organize › Settings, scroll to the About section at the bottom and tap **Se
 
 # Topic: Ask an AI, try the demo, find missing photos, keep a second backup
 
-*Guide topic 27 · version 5 · updated 2026-11-27 · https://livoenterprises.com/guide/help-demo-and-keeping-safe.html*
+*Guide topic 27 · version 6 · updated 2026-12-03 · https://livoenterprises.com/guide/help-demo-and-keeping-safe.html*
 
 Four helpers, each a few taps from Getting Started or Organize.
 
@@ -1184,7 +1225,7 @@ The demo is an invented family. Nobody in it is a real person, and every name be
 - **People** (Organize › People): Emma (daughter), Noah (son), Olivia (spouse), Grace (mother), Robert (father), Tom (brother) and Maya (friend).
 - **Places** (Organize › Places): Our House (Charlotte, North Carolina), Freedom Park (Charlotte), Grandma and Grandpa's House (Asheville, North Carolina, also called "Grandma's house"), Lake House (Mooresville, North Carolina, also called "the lake house"), Folly Beach (South Carolina) and Beaufort Waterfront (Beaufort, South Carolina).
 - **Events** (Organize › Events): Emma's First Summer (June to August 2016), Summer at the Lake (July 8 to 15, 2023), Beach Week (June 15 to 22, 2024), Thanksgiving 2024 (November 28, 2024), Christmas 2025 (December 24 and 25, 2025) and Snow Day (January 18, 2026).
-- **Life Events** (Organize › Life Events): Our Wedding (June 18, 2011), Noah's Birthday (September 2, 2013) and Emma's Birthday (March 14, 2016).
+- **Life events** (on a person's own screen in Organize › People): Our Wedding (June 18, 2011), Noah's Birthday (September 2, 2013) and Emma's Birthday (March 14, 2016).
 - **Memories** (Memory Lane): Summer at the Lake, Thanksgiving 2024 and Christmas 2025. Each has its own music, and each opens with a few lines of story.
 - **Photos and clips:** 34 photos and 4 short clips, all of the invented family.
 
@@ -1213,7 +1254,7 @@ Search reads plain words, so there is more than one way to say each of these. If
 
 An AI assistant that has Livo's prompt knows the demo family, so you can ask it things like **"Who is in the demo?"**, **"What places and events are in it?"** or **"Write me a search for Emma and Noah at the lake house."** It gives you the search as a line to copy and as a link that opens it in Livo. To set it up, open [Getting Started](https://livoenterprises.com/go/getting-started), tap **Ask an AI about Livo**, tap **Copy the prompt** and paste it into your assistant.
 
-The assistant knows the demo family only. It cannot see your own photos, names or places. For those, open Organize › People, Places, Events or Life Events to see the exact names, then use them in your search.
+The assistant knows the demo family only. It cannot see your own photos, names or places. For those, open Organize › People, Places or Events to see the exact names, then use them in your search.
 
 ### Find missing photos
 
@@ -1466,7 +1507,7 @@ For anything about your data, write to [privacy@livoenterprises.com](mailto:priv
 
 # About Livo
 
-*Version 7 · updated 2026-11-17*
+*Version 8 · updated 2026-12-03*
 
 Livo: short for life, and for living it well.
 
@@ -1480,7 +1521,9 @@ Livo Enterprises believes technology should serve life, not crowd it. So we hold
 
 A **LivoCapsule** is how a life is handed on. It gathers your photos, videos, names and stories and seals them into one gift: a video that plays with one tap, a page that opens in any web browser, and the files themselves with the names and stories written inside them. Years from now, a grandchild you may never meet can open it and hear the laughter, see the faces and learn the stories. A moment that is stored is only kept. A moment that is shared keeps living.
 
-Livo is free, with no limits, and everything in that loop is in it: bring in your photos, say who is in them and what happened, make a Memory, seal a capsule, make a gift, open anything anyone sends you. **Livo Plus**, the one purchase, adds the printed forms of a gift (the book, the poster, prints with names) and **Curator Tools**, for the person who keeps the family's archive: scanning prints, bringing photos in from OneDrive and many years of devices, setting up sharing with the family through their own storage, and the deeper organizing tools. See [Free, and Livo Plus](https://livoenterprises.com/guide/livo-and-livo-plus.html).
+LivoCapsule is built for one person in a family, the **Curator**: the one who holds the photos, the prints and the videos, and wants them sorted, explained and handed on while the people who know the stories are still here. It works the way that person already works: from the Camera Roll, a OneDrive of old folders or a box of prints; a day at a time; with a story said aloud. It lets them create memories that can be passed on for generations, and it lets them **own their data**: no Livo account, no Livo server, names and stories written into plain files, and checked copies kept on drives the Curator holds. The family are viewers. They tap a link.
+
+Livo is free, with no limits, and everything in that loop is in it: bring in your photos, say who is in them and what happened, make a Memory, seal a capsule, make a gift, open anything anyone sends you. **Livo Plus**, the one purchase, adds the printed forms of a gift (the book, the poster, prints with names) and **Curator Tools**, for the person who keeps the family's archive: scanning prints, bringing photos in from OneDrive and many years of devices, sharing Memories with the family by a link or a page they only have to tap, and the deeper organizing tools. See [Free, and Livo Plus](https://livoenterprises.com/guide/livo-and-livo-plus.html).
 
 ### Two promises
 
@@ -1508,12 +1551,13 @@ Livo is free, with no limits, and everything in that loop is in it: bring in you
 - **Time Capsule (capsule):** one or more Memories sealed into a set of files you can hand on. Capsules live under the Capsules surface.
 - **Event:** something that happened, such as "Family beach trip 2024", covering one or more Moments. **Life Event:** a dated fact about a person, such as a birth or a wedding.
 - **Kind:** what a photo is rather than who is in it. One of six: Selfie, Daily Life, Appointment (a visit that comes around again: the doctor, the vet, a school meeting), Reference, Saved image, Random.
-- **Tags:** words on photos that you can search and filter by, renamed or merged in Organize › Tags.
+- **Tags:** words on photos that you can search and filter by; added or taken off on one photo or on a selection.
 - **Bucket (Livo Plus):** a hidden shelf. Photos moved there leave the Gallery, search and exports until you move them back. Nothing is deleted.
 - **Trash:** where deleted photos, Memories, capsules, people and places wait until you restore them or empty it. It never empties itself.
 - **Curator Tools:** the Livo Plus tools for the one person who keeps the family's archive.
 - **Livo Plus:** one purchase, made once and shared with your Apple family, never a subscription.
-- **Family Share and the Family Library:** how each person in the family shares photos from their own OneDrive and receives what others share. Setting up sharing is Livo Plus; seeing and receiving what the family shares is free.
+- **Share a Link and Share as a Page:** how a Memory reaches the family. They only tap: no app, no account. **Family Share** (family folders in OneDrive) is set aside.
+- **Curator:** the one person in a family who keeps the photos and the stories. Livo is made for them; the family are viewers.
 - **Activity:** the list of what Livo is doing in the background, with Pause and Stop.
 
 ---
@@ -1549,11 +1593,11 @@ for iPhone · free · coming to the App Store
 
 ### LivoCapsule
 
-Free, for making gifts and capsules of your family’s photos that anyone can keep and open — with [Livo Plus](https://livoenterprises.com/livocapsule.html#plus), one purchase, for the printed gift and for the person who keeps the whole family’s photos.
+Free, for making memories your family can keep for generations: gather the photos the way you already do, tell what happened, and share it with a link or a page anyone can open. Everything is plain files you own. With [Livo Plus](https://livoenterprises.com/livocapsule.html#plus), one purchase, for the printed gift and for the person who keeps the whole family’s photos.
 
 [See how it works](https://livoenterprises.com/livocapsule.html) [All products →](https://livoenterprises.com/products.html)
 
-Name the people, fast Make a gift with your voice in it Opens anywhere, forever
+Name the people, fast Tell the story in your voice Yours to keep, forever
 
 ### Why Livo
 
@@ -1652,7 +1696,7 @@ Every Livo product is held to the same [two promises](https://livoenterprises.co
 
 for iPhone · free · coming to the App Store
 
-Name the people in your photos, tell what happened, and hand it on as a gift — a video with the story and your voice, a page that opens in any browser, and the photos themselves with the names written in. Like the time capsule it’s named for, it’s made to be kept and opened generations later. Free, with no limits; [Livo Plus](https://livoenterprises.com/livocapsule.html#plus), a one-time purchase, adds the gift book, poster and prints, and Curator, the tools for the person who keeps the family’s photos.
+For the one person who keeps a family’s photos. Gather them the way you already work, name the people, tell what happened, and make memories to hand on for generations: a link or a page the family only has to tap, a video with the story and your voice, and a capsule of plain files that you own and that opens in any browser. Like the time capsule it’s named for, it’s made to be kept and opened generations later. Free, with no limits; [Livo Plus](https://livoenterprises.com/livocapsule.html#plus), a one-time purchase, adds the gift book, poster and prints, and Curator, the tools for the person who keeps the family’s photos.
 
 [See how it works](https://livoenterprises.com/livocapsule.html) Email to express your interest (support@livoenterprises.com)
 
@@ -1677,15 +1721,29 @@ If you write to say you’re interested, we’ll use your email only to tell you
 
 ## LivoCapsule
 
-Make a gift your mother can keep. Name the people, tell what happened, and hand it over as a video, a web page and the photos themselves — no app, no account, nothing that expires.
+Make memories your family can keep for generations. Gather the photos the way you already do, name the people, tell what happened, and share it with a tap — a link or a page that opens anywhere. No app, no account, nothing that expires, and every file is yours.
 
 for iPhone · free · coming to the App Store Email to express your interest (support@livoenterprises.com)
 
 Your phone already knows when and where a picture was taken, and it can find the faces. What it cannot know is who those people are, what was happening, and why it mattered. That is the part only you can add, and it is the part that gets lost when the phone is replaced, the account is closed, or the person who knew the names is gone.
 
-LivoCapsule is for adding that part quickly, and for passing it on in a form that lasts. A Memory becomes a gift: a short video with the story and your voice, a page that opens in any web browser, and the original photos with the names and the story written into them. Give it by AirDrop in the living room, send the video by Messages, or put the whole thing on a USB stick for a photo frame. The person who receives it keeps it. There is no link to expire and no service to outlive.
+LivoCapsule is for one person in the family, the Curator, who holds the photos, the prints and the videos and wants them sorted, explained and handed on while the people who know the stories are still here. It is for adding that part quickly, and for passing it on in a form that lasts. A Memory can become a gift: a short video with the story and your voice, a page that opens in any web browser, and the original photos with the names and the story written into them. Give it by AirDrop in the living room, send the video by Messages, or put the whole thing on a USB stick for a photo frame. The person who receives it keeps it. There is no link to expire and no service to outlive.
 
 The name comes from the time capsule: the box a family fills with the things that matter, seals, and puts away so that people generations later can open it and see who came before them. A Livo Time Capsule is the same idea for the photos, voices and stories on your phone, and a gift is a capsule with a dedication on the front.
+
+### It fits how you already work
+
+Nobody sits down to “manage an archive.” You have a Camera Roll, a OneDrive of old folders, a shoebox of prints, and an afternoon with the relative who knows who everyone is. Livo meets you there.
+
+- Start where your photos already are. Bring in the Camera Roll, scan the shoebox with the camera, or pick OneDrive folders from a catalog and add them. Your photos stay where you keep them; Livo adds the names and the stories.
+- Work a day at a time. Livo groups photos into Moments. Name who is in a day, give it a name and a line of story, or say it aloud while the person who remembers is sitting beside you.
+- Gather a Memory when you are ready. Your selection follows you from day to day, so one Memory can draw on many years, and it stays editable.
+- Share the way families already do. Send a link in a text message, or a single page that opens in any browser. The family taps; nobody installs an app or makes an account. A page can ask “Do you remember this?” and the answers come back to you, to add to the story.
+- Keep it where you choose. Seal a capsule and keep checked copies on drives and folders you hold. Livo shows when each place was last fully verified, and tells you while something can still be repaired.
+
+### Yours, in files that outlast the app
+
+There is no Livo account and no Livo server. The names, the place and the story are written into the photo files themselves, where Apple Photos, Windows and other apps can read them. A capsule is a folder of plain files with a checklist of every one and a page that opens in any web browser. You can copy it to any drive, and it will still read when the phone, the app and the company are gone. That is what owning your data means to us: not a promise to be careful with it, but a form you can open without us.
 
 ### What it does
 
@@ -1703,7 +1761,7 @@ Pick the photos that tell the story, put them in order, add the words or your vo
 
 Makes a gift
 
-Add a dedication — to, from, the occasion, a message in your words or your voice — and Livo makes the video and seals the gift. You choose full size to keep, or a smaller one to send. Then AirDrop it, message the video, share a link, or save the photos for a frame.
+Add a dedication — to, from, the occasion, a message in your words or your voice — and Livo makes the video and seals the gift. You choose full size to keep, or a smaller one to send. Then AirDrop it, message the video, send a link the family only has to tap, or save the photos for a frame.
 
 Seals a capsule
 
@@ -1723,7 +1781,7 @@ Your photos stay in your photo library. LivoCapsule changes nothing in it withou
 
 Finds what you mean
 
-Livo Search understands plain requests, such as “Anna at the lake” or “when Tom was born,” and shows what it understood as chips you can correct with a tap. It only finds photos and never changes anything, and it works entirely on the phone.
+Livo Search understands plain requests, such as “Anna at the lake” or “when Tom was born,” and shows what it understood as chips you can correct with a tap. Tap a person, place or event to search for it across your photos, Memories and Time Capsules. It only finds, never changes anything, and works entirely on the phone.
 
 ### What is inside
 
@@ -1743,13 +1801,14 @@ Everything you need to name your photos, make something from them, keep it safe 
 
 - Bring in your photos and videos from the Camera Roll and iCloud Photos, with the duplicate clean-up. Your photos stay where they are.
 - Moments, the Gallery, Filter and Livo Search: by a name, a place, an event, a date, or words Livo has read on screenshots and saved pictures.
-- Tag the Moment, Name the Faces, Edit Tags: who is in a day’s photos, what the event was, where it happened; the faces one by one, with the photo peek and the clean-up of tags.
-- People, Places, Events, Life Events and Tags. A birthday on a person is what makes “Emma’s 5th birthday” searchable; the Tags list fixes a typo on forty photos at once.
+- Tag the Moment and Name the Faces: who is in a day’s photos, what the event was, where it happened; the faces one by one, with the photo peek.
+- People, Places and Events. Each has a picture of its own; tap one to find everything about it across your photos, Memories and Time Capsules. A birthday on a person is what makes “Emma’s 5th birthday” searchable.
 - Stories and tags, written into the photo files themselves.
 - Edit Photo and Rotate: crop and adjust a photo, and turn it. Edit Photo always saves a copy.
 - Memories, as many as you like, with narration in your own voice; Scrapbook and Collage pages; Share as Video for anyone, anywhere.
 - Time Capsules: seal, keep copies in iCloud Drive or any folder in Files, the weekly checks and repairs, Keepsakes, Bring in, Export, Share with Livo. The page inside opens in any browser.
 - Make a Gift: the dedication, the video Livo makes for you (with a small “with Livo” line), the whole sealed gift, the folder of photos for a frame or a TV, plain print-size photos, and sending by AirDrop, Messages, Mail or Files.
+- Share a Memory by a link or as a single page that opens in any browser: the family taps, and that is all. Family comments you add stay under the story.
 - Receiving, always: opening a capsule or a gift someone sent, Watch, Add to My Livo, Save to Photos as an album. Nobody buys anything to receive what you made.
 - Backup & Restore to the phone and to Files or iCloud Drive; Activity, what Livo is doing in the background; the Trash; the Guide; all five palettes.
 
@@ -1775,8 +1834,7 @@ For creating — three things Photos cannot do, nice when making and not needed 
 For the family’s archive (Curator) — for the one person who keeps thirty years of everyone’s photos.
 
 - Scan Prints: the shoebox in, with the camera, a stack at a time, named as you go.
-- OneDrive: photos from OneDrive folders brought in; backups and a copy of every capsule kept in your own OneDrive; capsules sent as links.
-- Family Share and the Family Library: what each person shares from their own OneDrive, read-only to the others, with a catalog so the family’s phones find photos by name.
+- OneDrive: photos from OneDrive folders brought in through a catalog where you tick the folders; backups and a copy of every capsule kept in your own OneDrive; capsules sent as links.
 - Buckets: a shelf for photos you want out of sight but not gone — the thirty near-identical shots of a burst, the photos from a past relationship you are not ready to see every day but would not delete forever, the paperwork photographed for a form. They leave the Gallery and search, and come back with a tap.
 - the full selection bar: browsing and triage for a very large library.
 - Reference and Saved-image Kinds, thumbs-down, Picks and To Review.
@@ -1792,11 +1850,11 @@ There are prints in a closet, albums at Mom’s, slides in the basement. Nobody 
 
 The drawer
 
-Thirty years of photos didn’t arrive on one phone. They came through film cameras, a point-and-shoot, three generations of iPhones, somebody’s Android, two laptops, a stack of memory cards and a OneDrive from work, each with its own formats and its own idea of the date. Curator brings OneDrive in, shows what came from where, and gives you Buckets and Life Events to put thirty years in order.
+Thirty years of photos didn’t arrive on one phone. They came through film cameras, a point-and-shoot, three generations of iPhones, somebody’s Android, two laptops, a stack of memory cards and a OneDrive from work, each with its own formats and its own idea of the date. Curator brings OneDrive in, shows what came from where, and gives you Buckets to put thirty years in order.
 
 The relatives
 
-The family isn’t all on iPhones and isn’t all in one house. Someone has to be the place the photos gather and are shared from. Curator’s Family Library and family folders, through your own OneDrive, make one person’s phone that place, with nothing passing through a company server.
+The family isn’t all on iPhones and isn’t all in one house, and most will never install anything. Someone has to be the place the photos gather and are shared from. That is you: you keep the archive, and the family gets a link or a page that opens in any browser, with nothing passing through a company server.
 
 The scale
 

@@ -1,8 +1,8 @@
 ---
 title: Free, and Livo Plus
 description: Exactly what is free forever in Livo, what the one purchase (Livo Plus) adds and why each piece is useful, and the rules that hold either way.
-version: 8
-updated: 2026-11-17
+version: 9
+updated: 2026-12-03
 order: 19
 app: guide
 screen: plus
@@ -15,13 +15,14 @@ Everything you need to name your photos, make something from them, keep it safe 
 
 - **Bring in your photos and videos** from the Camera Roll and iCloud Photos, with the duplicate clean-up. Your photos stay where you keep them, and Livo changes nothing without your approval.
 - **Moments, the Gallery, Filter and Livo Search.** Search by a name, a place, an event, a date, or words Livo has read on screenshots and saved pictures; tap the field to pick a person, place or event, and keep your favorite searches under the star (saved and pinned searches are free).
-- **Tag the Moment, Name the Faces, Edit Tags.** Who is in a day's photos, what the event was, where it happened; the faces one by one with the photo peek, the clean-up of tags, the recent names, Always offer.
-- **People, Places, Events, Life Events and Tags**, with their lists under Organize. A birthday or a wedding date on a person is what makes "Emma's 5th birthday" and "when Dad was my age" searchable. The Tags list renames, merges and deletes a tag across every photo, so a typo on forty photos is one fix.
+- **Tag the Moment and Name the Faces.** Who is in a day's photos, what the event was, where it happened; the faces one by one with the photo peek, the recent names, Always offer.
+- **People, Places and Events**, with their lists under Organize: a picture for each, a search field, and a tap that finds everything about that person, place or event across your photos, Memories and Time Capsules. A birthday or a wedding date on a person's own screen is what makes "Emma's 5th birthday" and "when Dad was my age" searchable.
 - **Stories and tags on photos**, written into the files themselves.
 - **Edit Photo and Rotate.** Crop and adjust a photo, and turn it a quarter at a time. Edit Photo always saves a copy; the original is never touched.
 - **Memories**, as many as you like: make, edit, narrate in your own voice, reorder, combine. **Scrapbook pages and Collage pages**, Save page to Photos, and **Share as Video** for anyone, anywhere.
 - **Time Capsules**: seal, look inside, Keep a copy in iCloud Drive or any folder in Files, the weekly checks and repairs, Keepsakes, Bring in, Export, Share with Livo. The page inside opens in any browser.
 - **Make a Gift**: the dedication, the video Livo makes for you (with a small "with Livo" line at the end), the whole sealed gift, the folder of photos for a frame or a TV, plain print-size photos, and sending by AirDrop, Messages, Mail or Files.
+- **Share a Memory** by a link or as a single page that opens in any browser, so the family taps and nothing more; a family comment you add stays under the story. (The link is made through a OneDrive account you have signed in to.)
 - **Receiving, always**: opening a capsule or a gift someone sent you, Watch, Add to My Livo, Save to Photos as an album. Nobody has to buy anything to receive what you made.
 - **Backup & Restore** to this phone and to Files or iCloud Drive; **Activity**, what Livo is doing in the background, with Pause and Stop; the **Trash**; Getting Started, this Guide, Settings and all five palettes.
 
@@ -47,8 +48,7 @@ Made once, shared with your Apple family, never a subscription. It adds three ki
 **For the family's archive (Curator Tools)** — for the one person who keeps thirty years of everyone's photos:
 
 - **Scan Prints**: the shoebox in, with the camera, a stack of prints at a time, named as you go.
-- **OneDrive**: photos from OneDrive folders brought in; backups and a copy of every capsule kept in your own OneDrive; capsules sent as links.
-- **Family Share** setup: sharing your own photos with the family from your own OneDrive, read-only to the others, with a catalog so the family's phones find photos by name. Seeing and receiving what the family shares is free.
+- **OneDrive**: photos from OneDrive folders brought in through a catalog where you tick the folders; backups and a copy of every capsule kept in your own OneDrive; capsules sent as links.
 - **Buckets**: a shelf for photos you want out of sight but not gone. The thirty near-identical shots of a burst, the photos from a past relationship you are not ready to see every day but would not delete forever, the paperwork photographed for a form. They leave the Gallery and search, and come back with a tap. Moving photos into a Bucket is part of Plus; opening a Bucket and taking photos out is free.
 - The **full selection bar**, with every action one tap away.
 - **Reference and Saved-image Kinds**, thumbs-down and Hide Thumbs Down, Picks and To Review: the triage tools for a very large library.

@@ -17,7 +17,7 @@ Read https://livoenterprises.com/ai/00-instructions.md first (the rules and a ma
 - [Making a Memory](https://livoenterprises.com/ai/making-a-memory.md): Making a Memory from marked or selected photos, the canvas, narration, the Memory video, and Scrapbook and Collage pages.
 - [Memory Lane](https://livoenterprises.com/ai/memory-lane.md): Your Memories as cards, the People, Places and Events rows, the Share menu, Make a Gift, and Order prints.
 - [Time Capsules](https://livoenterprises.com/ai/time-capsules-and-the-vault.md): Sealing Memories into a Time Capsule, what is inside one, where copies go, and how anyone can open it, with or without Livo.
-- [Sending to someone](https://livoenterprises.com/ai/sending-to-someone.md): Sending a Time Capsule to one person, and what happens when you receive a capsule or a gift.
+- [Sending to someone](https://livoenterprises.com/ai/sending-to-someone.md): Sharing a Memory by a link or a page the family only has to tap, sending a Time Capsule, and what happens when you receive a capsule or a gift.
 - [Making a gift](https://livoenterprises.com/ai/making-a-gift.md): Turning a Memory into a gift - a dedication, a video Livo makes for you, and every way to hand it over - and what the person receives.
 - [Order prints](https://livoenterprises.com/ai/order-prints.md): Print-size photos, the gift book, a poster, and a book made from any Memories and pages in your order, ready for a print service or your own printer.
 - [Keeping capsules safe](https://livoenterprises.com/ai/keeping-capsules-safe.md): How Livo keeps at least two copies of every Time Capsule, checks them, and tells you while a problem can still be fixed.
@@ -27,8 +27,8 @@ Read https://livoenterprises.com/ai/00-instructions.md first (the rules and a ma
 - [Curator Tools](https://livoenterprises.com/ai/curator.md): What Curator Tools is, who it is for, the tools it adds, and how it fits in Livo Plus.
 - [Scan Prints](https://livoenterprises.com/ai/scan-prints.md): Bringing printed photos into Livo with the camera, a box at a time, with the words on them read for search.
 - [OneDrive and your accounts](https://livoenterprises.com/ai/onedrive-and-your-accounts.md): Signing in, what "Needs sign-in" means, and the folders Livo keeps in your OneDrive.
-- [Family Share](https://livoenterprises.com/ai/family-share.md): Sharing Memories, photos and capsules with your whole family through your own OneDrive, and seeing what they share with you.
-- [People, Places, Life Events, Tags and Buckets](https://livoenterprises.com/ai/people-places-and-more.md): The lists behind your photos - People, Places, Events, Life Events and Tags in Livo; Buckets, part of Livo Plus.
+- [Family Share, set aside](https://livoenterprises.com/ai/family-share.md): Why the family no longer needs Livo, an account or a library to see what you share, and what the older family-folder tools are.
+- [People, Places, Events and Buckets](https://livoenterprises.com/ai/people-places-and-more.md): The lists behind your photos: People, Places and Events, each with a picture and a tap that searches for it; and Buckets, part of Livo Plus.
 - [Settings and Livo Plus](https://livoenterprises.com/ai/settings-and-your-look.md): Your name, the five palettes, how stories are shown, Livo Plus, what Livo Search has learned, and About.
 - [When something looks wrong](https://livoenterprises.com/ai/when-something-looks-wrong.md): What the captions mean, finding a photo that is not on this phone, Activity, and how to reach us.
 - [Ask an AI, try the demo, find missing photos, keep a second backup](https://livoenterprises.com/ai/help-demo-and-keeping-safe.md): Five things that are easy to miss: asking an AI assistant about Livo, trying Livo with demo photos (who and what is in the demo, and what to search for), finding photos Livo lost track of, and keeping a copy of your backups outside the app.
