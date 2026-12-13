@@ -1,8 +1,8 @@
 ---
 title: People, Places, Events and Buckets
-description: The lists behind your photos: People, Places and Events, each with a picture and a tap that searches for it; and Buckets, part of Livo Plus.
-version: 8
-updated: 2026-12-03
+description: The lists behind your photos: People, Places and Events, each with a picture and a tap that searches for it; and Buckets, part of Livo Curator.
+version: 9
+updated: 2026-12-13
 order: 24
 app: guide
 screen: organize
@@ -33,11 +33,11 @@ Every event you have made, each with its name, dates, people, places and other n
 
 There is no separate list of tags to manage. Livo Search finds photos by any tag you have used, and you add a tag or take it off on one photo or on a selection; see [Events and the story](/guide/describing-a-moment.html). To fix a misspelled tag, change it on the photos that carry it.
 
-## Buckets (Livo Plus)
+## Buckets (Livo Curator)
 
 [Open Organize › Buckets](livo://organize/buckets). Buckets use the same layout as People, Places and Events, without the picture: each row has a small square with a lock, the name and how many items it holds. **Add a bucket…** is the first row, and the search field finds a bucket by name.
 
-Moving photos into a Bucket is part of Livo Plus; opening a Bucket and taking photos out of it is free. A Bucket is a hidden shelf: photos moved there leave the Gallery, Moments, Memories, search and every export until you move them back. Not the Trash: nothing is deleted. Tap a Bucket to open it. Swipe a Bucket to **Rename** or **Delete** it. Deleting a Bucket asks first, and every photo still in it goes back to the Gallery. To move photos from one Bucket to another, open the Bucket, select them, and tap the lock button, as in the Gallery.
+Moving photos into a Bucket is part of Livo Curator; opening a Bucket and taking photos out of it is free. A Bucket is a hidden shelf: photos moved there leave the Gallery, Moments, Memories, search and every export until you move them back. Not the Trash: nothing is deleted. Tap a Bucket to open it. Swipe a Bucket to **Rename** or **Delete** it. Deleting a Bucket asks first, and every photo still in it goes back to the Gallery. To move photos from one Bucket to another, open the Bucket, select them, and tap the lock button, as in the Gallery.
 
 ## Trash
 

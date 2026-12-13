@@ -29,7 +29,7 @@ for iPhone · free · coming to the App Store
 
 ### LivoCapsule
 
-Free, for making memories your family can keep for generations: gather the photos the way you already do, tell what happened, and share it with a link or a page anyone can open. Everything is plain files you own. With [Livo Plus](https://livoenterprises.com/livocapsule.html#plus), one purchase, for the printed gift and for the person who keeps the whole family’s photos.
+Free, for making memories your family can keep for generations: gather the photos the way you already do, tell what happened, and share it with a link or a page anyone can open. Everything is plain files you own. With [Livo Curator](https://livoenterprises.com/livocapsule.html#plus), one purchase, for the printed gift and for the person who keeps the whole family’s photos.
 
 [See how it works](https://livoenterprises.com/livocapsule.html) [All products →](https://livoenterprises.com/products.html)
 
@@ -132,7 +132,7 @@ Every Livo product is held to the same [two promises](https://livoenterprises.co
 
 for iPhone · free · coming to the App Store
 
-For the one person who keeps a family’s photos. Gather them the way you already work, name the people, tell what happened, and make memories to hand on for generations: a link or a page the family only has to tap, a video with the story and your voice, and a capsule of plain files that you own and that opens in any browser. Like the time capsule it’s named for, it’s made to be kept and opened generations later. Free, with no limits; [Livo Plus](https://livoenterprises.com/livocapsule.html#plus), a one-time purchase, adds the gift book, poster and prints, and Curator, the tools for the person who keeps the family’s photos.
+For the one person who keeps a family’s photos. Gather them the way you already work, name the people, tell what happened, and make memories to hand on for generations: a link or a page the family only has to tap, a video with the story and your voice, and a capsule of plain files that you own and that opens in any browser. Like the time capsule it’s named for, it’s made to be kept and opened generations later. Free, with no limits; [Livo Curator](https://livoenterprises.com/livocapsule.html#plus), a one-time purchase, adds the gift book, poster and prints, and Curator, the tools for the person who keeps the family’s photos.
 
 [See how it works](https://livoenterprises.com/livocapsule.html) Email to express your interest (support@livoenterprises.com)
 
@@ -227,9 +227,9 @@ Livo-Capsule_grandmas-80th_20261108-101500_3f9a2c1e.zip
 
 START HERE…htmlopens in any browser: the Memory, its people, places and stories …the video.mp4the Memory video, with the dedication, the story and your voice README.txtwhat this is, in plain English manifest.jsonan inventory, with a checksum for every file creation.jsonthe Memory: title, story, order of photos audio/…m4ayour narration, if you recorded one media/…jpg …movthe originals, untouched, with the names and story in their caption fields people/…jsonwho is in the photos locations/…jsonwhere they were taken
 
-### Free, and Livo Plus
+### Free, and Livo Curator
 
-LivoCapsule is one app with one optional purchase. Livo is free, with no limits, and for most families it is the whole thing. Livo Plus is a single one-time purchase that adds three kinds of thing: the printed and finished forms of a gift, tools for creating, and Curator, the tools for the one person who keeps the whole family’s photos.
+LivoCapsule is one app with one optional purchase. Livo is free, with no limits, and for most families it is the whole thing. Livo Curator is a single one-time purchase that adds three kinds of thing: the printed and finished forms of a gift, tools for creating, and Curator, the tools for the one person who keeps the whole family’s photos.
 
 #### Free, forever
 
@@ -248,7 +248,7 @@ Everything you need to name your photos, make something from them, keep it safe 
 - Receiving, always: opening a capsule or a gift someone sent, Watch, Add to My Livo, Save to Photos as an album. Nobody buys anything to receive what you made.
 - Backup & Restore to the phone and to Files or iCloud Drive; Activity, what Livo is doing in the background; the Trash; the Guide; all five palettes.
 
-#### Livo Plus, one purchase
+#### Livo Curator, one purchase
 
 Made once, shared with your Apple family, never a subscription. It adds three kinds of thing.
 
@@ -278,7 +278,7 @@ For the family’s archive (Curator) — for the one person who keeps thirty yea
 
 #### Who Curator is for
 
-The archive half of Livo Plus is for the person who hits one of these moments.
+The archive half of Livo Curator is for the person who hits one of these moments.
 
 The shoebox
 
@@ -302,7 +302,7 @@ Most of all, Curator is for the person who has decided this is a project. They�
 
 ### Buying it
 
-Livo is free, with no count of photos, Memories, capsules or gifts. Livo Plus is one purchase: no subscription, no trial that expires, and it supports Apple’s Family Sharing, so one purchase covers your family’s devices. Nothing you have made is ever locked: with or without Plus, everything you have already made stays yours to see, edit and export, and the tools Curator made (Buckets, OneDrive copies) stay readable when Curator is off.
+Livo is free, with no count of photos, Memories, capsules or gifts. Livo Curator is one purchase: no subscription, no trial that expires, and it supports Apple’s Family Sharing, so one purchase covers your family’s devices. Nothing you have made is ever locked: with or without Livo Curator, everything you have already made stays yours to see, edit and export, and the tools Curator made (Buckets, OneDrive copies) stay readable when Curator is off.
 
 Coming to the App Store Email to express your interest (support@livoenterprises.com)
 

@@ -1,39 +1,40 @@
 ---
 title: Where things are
-description: The Gallery, Memory Lane, Capsules, the book (Organize) and Search, in one page.
-version: 10
-updated: 2026-12-03
+description: The Gallery, Memory Lane, Capsules, Search and the book (Organize), in one page.
+version: 11
+updated: 2026-12-13
 order: 2
 app: guide
 screen: tour
-lede: Livo has three surfaces along the bottom, a Search button, and a book of everything else.
+lede: Livo has five buttons along the bottom: Gallery, Memory Lane, Capsules, Search and Organize.
 ---
+
 ## Gallery
 
 [Open the Gallery](livo://gallery)
 
-Your photos by Moment, newest first. Tap the **≡** menu at the top right, then **Add Photos**, to bring more in from your Camera Roll. Swipe a photo to the right to mark it. Pinch to make the photos larger or smaller. Tap the tag icon on a Moment to say who is in it and what happened; tap the face icon to name the faces Livo found. Select photos to tag, share, make a Memory of them, or add them to an Event. The search field at the top finds photos from a few words, and Filter narrows the Gallery by people, places, events, dates and more. The Gallery keeps its place when you go to another surface and come back.
+Every photo and video, in date order. **Tap a photo** to open it; swipe left and right to move between photos. Tap **Select** to tick several, then tag them, share them or tap **Make a Memory**. Drag the handle on the right edge to jump through the years. Pinch to make the photos larger or smaller. The **≡** menu holds **Add Photos**, **Filter** and **Display**. The Gallery keeps its place when you go elsewhere and come back. See [Moments and the Gallery](/guide/moments-and-the-gallery.html).
 
 ## Memory Lane
 
 [Open Memory Lane](livo://memory-lane)
 
-The Memories you make: a set of photos in order, a story, and your voice if you record one. Along the top, **People**, **Places** and **Events** are three ways to browse everything you have named. Open a Memory to watch it, edit it, share it as a video, make a gift of it, or seal it into a capsule. The book button on the top row orders prints: a book made from any Memories and pages you choose.
+The Memories you make: photos in order, a name, a story, and your voice if you record one. They show as a grid of pictures by year. **Tap a Memory** to open it, edit it or share it as a video or a page. **Events** at the top groups Memories under a name, such as a trip. With Livo Curator, **Review** takes you through your Memories one at a time, and the shield button seals the finished ones. See [Memory Lane](/guide/memory-lane.html).
 
 ## Capsules
 
 [Open Capsules](livo://vault)
 
-Your Time Capsules: sealed Memories, kept as files you can hand on. Tap **Seal** to make one. Each capsule is copied to the places you chose under **Keep a copy** and checked for you now and then; a row says when it was last checked and in how many places, and Livo tells you if a copy needs attention while it can still be repaired. A capsule that was made as a gift shows its video and its book here, ready to send again.
-
-## The book (Organize)
-
-[Open Organize](livo://organize)
-
-Everything else: Getting Started, the Guide, Curator Tools, People, Places, Events, Buckets, Activity, Trash, Backup & Restore and Settings. Tap a person, a place or an event to search for it; a **Back to** button brings you back to that row. See [People, Places, Events and Buckets](/guide/people-places-and-more.html). [Curator Tools](livo://organize/curator) is part of Livo Plus (without it, the row shows what Plus is) and holds Scan Prints, Media Sources, OneDrive Accounts and the clean-up tools. See [Curator Tools](/guide/curator.html).
+Your Time Capsules: Memories sealed into plain files that open on any computer, with no Livo needed. A capsule someone sends you arrives here; you can keep it, check it and pass it on. Sealing your own Memories into capsules is part of Livo Curator. Each capsule is copied to the storage location you choose and checked for you now and then. See [Time Capsules](/guide/time-capsules-and-the-vault.html).
 
 ## Search
 
 [Open Livo Search](livo://search)
 
-Tap **Search** in the bottom bar and the cursor goes to the search field at the top of the Gallery. Type or say a name, a place, an event, a word from a story, or a date. Livo shows what it understood as chips under the field; tap a chip to change what a word means, or its ✕ to drop it. Search also finds the Memories and the Time Capsules that match. See [Finding photos](/guide/finding-photos.html).
+Tap **Search** and type or say a name, a place, a word from a story, or a date. Livo shows what it understood as chips under the field; tap a chip to change what a word means, or its ✕ to drop it. See [Finding photos](/guide/finding-photos.html).
+
+## The book (Organize)
+
+[Open Organize](livo://organize)
+
+Everything else: Getting Started, the Guide, Curator Tools, People, Places, Events, Buckets, Activity, Trash, Backup & Restore and Settings. See [People, Places, Events and Buckets](/guide/people-places-and-more.html). [Curator Tools](livo://organize/curator) opens for everyone; without Livo Curator each tool shows what it does and how to unlock it. See [Curator Tools and the review](/guide/curator.html).

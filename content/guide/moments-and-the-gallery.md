@@ -1,61 +1,78 @@
 ---
 title: Moments and the Gallery
-description: Choosing a Moment, marking photos, selecting them, and what the bar at the bottom does.
-version: 8
-updated: 2026-12-03
+description: Opening a photo, selecting photos, the Gallery menu, the scroll handle, and what a Moment is.
+version: 9
+updated: 2026-12-13
 order: 4
 app: guide
 screen: gallery
-lede: A Moment is one day's photos. The Gallery shows them one Moment at a time, so naming and sorting stay small.
+lede: The Gallery is every photo and video in Livo, in date order. Tap one to open it. Tap Select to choose several.
 ---
 
-## Choosing a Moment
+## Looking at photos
 
-Tap the calendar at the top left to see your Moments, newest first, and pick one. The ‹ and › arrows beside the date move to the earlier and the later Moment. Tap **All Moments** to see the whole library at once (a big library takes a few seconds; the card says so); picking a Moment turns it off again. When you leave the Gallery for another surface and come back, it is where you left it, filter and all.
+Open the [Gallery](livo://gallery). It is the first button on the bar at the bottom.
 
-## The Moment header
+- **Tap a photo** to open it. It fills the screen.
+- **Swipe left or right** in the open photo to go to the next or the one before.
+- **Double-tap** the open photo to zoom in. Double-tap again to go back.
+- **Pinch in** to see the whole photo with its edges. Pinch out to zoom.
+- **Swipe up** for the photo's details. **Swipe down** to close it. The round button at the top left also closes it.
+- The **tag** button at the top right shows the photo's bars: thumbs up and down, Details, Share and Edit.
 
-Beside the date are two small icons. The **tag** opens Tag the Moment, where you say who is in the photos, what the event was and where it happened. The **face** opens Name the Faces, which shows every face Livo found in the Moment so you can name them. See [Tag the Moment](/guide/tag-the-moment.html) and [Naming the faces](/guide/naming-the-faces.html). The Moment's menu also offers **Make a Memory of these**.
+When you close a photo after swiping to others, the Gallery is at the photo you stopped on.
 
-## Marked photos
+A photo whose original is kept in iCloud shows at once and sharpens a moment later. The full original is fetched only when you zoom in or share it.
 
-Swipe a photo to the right to mark it (a thumbs up); swipe it right again to take the mark off. The **N Marked** pill shows how many marked photos the library has; tap it to see only them. Marked photos are the set a new Memory is made from; see [Making a Memory](/guide/making-a-memory.html).
+## Moving through the Gallery
+
+- **Scroll** with your finger, as in Photos.
+- **Drag the handle** on the right edge to jump. A bubble names the month you are at.
+- **Pinch** the grid to make the photos larger or smaller (3, 4, 5 or 7 across on an iPhone). Livo remembers your choice.
+
+## Quick marks on a photo
+
+These work on a photo in the grid, without opening it.
+
+- **Swipe right** on a photo: thumbs up. Swipe right again to take it off.
+- **Swipe left** on a photo: thumbs down.
+- **Press and hold** a photo: Favorite, on or off.
 
 ## Selecting photos
 
-Tap a photo to select it; keep dragging to select more. A row appears under the header: **Select All**, **Clear**, **+ Event** (put the selection in an event), **Make a Memory** and **Share**. The bar at the bottom offers **Tag** (people, places and tags on all of them at once), **Info** (one photo), **Delete** (which asks first and moves the photos to the Trash), and **…** for the rest: Rotate, Set Date, Stitch for videos, Find Moment, and the Curator Tools with Livo Plus.
+Tap **Select** at the top right. Now a tap ticks a photo, and a slide of your finger across photos ticks the whole run. Double-tap still opens a photo, so you can look before you tick. Tap **Cancel** to stop selecting.
 
-## Selecting across Moments
+Your ticks stay while you search, filter or move to another part of the Gallery, so you can gather photos from several places.
 
-Your selection follows you from Moment to Moment, and it is still there after you close Livo, so one Memory can come from many days. A line shows "N photos selected from M Moments, for one Memory", with **Make a Memory**, **Add to…** (into a Memory you already have) and **Clear**. Tap the line to see the selected photos together in the Gallery, with the icon bar; the face icon there names faces across all of them. **Delete**, **Move to Bucket** and **Set Date** act only on the selected photos you can see on screen.
+While photos are ticked you have:
 
-## Is it in a capsule?
+- **All** (tick every photo showing) and **Clear** (untick everything).
+- **Make a Memory**, and **Add to…** to put the ticked photos into a Memory you already have. See [Making a Memory](/guide/making-a-memory.html).
+- A share menu: **Share…**, **Send to Photos…** and **Send as a Photos Album…**.
+- A bar at the bottom for the ticked photos: **Tag**, **Set Date**, **Move to Trash** and more under **…**, including **Find Its Memories**, which shows the Memories a photo is in.
 
-A small box icon marks a photo that is in a sealed capsule. The Moments list can show only the Moments with no capsule yet, and a Moment you do not need to seal can be marked **No capsule needed**.
+The line "N photos selected, for one Memory" shows how many are ticked. Tap it to see them all together.
 
-## Opening a photo
+Move to Trash, Set Date and the thumbs-down buttons act only on the ticked photos you can see on the screen. Ticks elsewhere are left alone, and Livo says so before it acts.
 
-Tap a selected photo, or double-tap any photo, to see it full screen. Swipe left or right to move between photos. Pinch to zoom, or double-tap to fill the screen and double-tap again to see the whole photo; drag to move around a zoomed photo. Swipe up to open the photo's Details, and swipe down to close. A LIVE pill plays a Live Photo. The buttons under a photo include Info, Rotate, Edit Photo and, on a video, Edit Segments (Livo Plus); see [Editing photos and videos](/guide/editing-photos-and-videos.html). The tag icon at the top opens the Details strip for that one photo. If the full-size picture cannot be shown, the caption under it says why; see [When something looks wrong](/guide/when-something-looks-wrong.html).
+## The Gallery menu
 
-## Touch shortcuts
+Tap **≡** at the top of the Gallery.
 
-In the Gallery:
+- **Add Photos**: Add from Camera Roll. With Livo Curator, also Scan Prints, and Add from OneDrive once a OneDrive account is signed in.
+- **Refresh** reloads the Gallery.
+- **Filter** narrows the Gallery by date, person, place, tag, kind of photo and more. It reads **Filter (On)** while a filter is set. See [Finding photos](/guide/finding-photos.html).
+- **Display** chooses how the Gallery is laid out: **All** (every photo under year headings), **Years** or **Months**.
+- **Select Moments** (Livo Curator) lists your Moments by year and month, so you can go to one.
+- **Activity** shows work running in the background.
+- **Getting Started** and **Gallery Help**.
 
-- **Pinch to change the size of the photos.** Spread two fingers apart for fewer, larger photos; pinch them together for more, smaller ones. On an iPhone the steps are 1, 2, 3, 4, 5 or 7 photos across. Livo keeps the size you chose.
-- **Tap** a photo to select it. **Double-tap** to open it full screen.
-- **Swipe a photo to the right** to mark it (a thumbs up). The same swipe takes the mark off.
-- **Swipe a photo to the left** to give it a thumbs down; the same swipe takes it off.
-- **Press and hold** a photo to make it a favorite; press and hold again to undo. Searching for *favorites* finds them.
-- **Slide to select.** Once one photo is selected, slide your finger across the photos to select every photo from where you started to where your finger is. Sliding back shortens the run. A slide that starts on a selected photo takes its run out of the selection. While you are selecting, the left and right swipes do not mark.
+## What a Moment is
 
-With a photo open full screen:
+A Moment is the photos taken together: on the same day, or within a few hours of each other. Livo makes Moments by itself from the dates on your photos. A trip is several Moments.
 
-- **Swipe left or right** for the next or the previous photo.
-- **Pinch** to zoom, and **drag** to move around a zoomed photo. A video does not zoom.
-- **Double-tap** to fill the screen; double-tap again for the whole photo.
-- **Swipe up** to open the photo's Details. **Swipe down** to close.
-- **Press and hold** to make it a favorite.
+Moments matter most when you make Memories. With Livo Curator, Livo can make one Memory for each Moment in one step. See [Curator Tools and the review](/guide/curator.html).
 
-## The badges on a photo
+## Marks on a photo
 
-A small mark in the corner tells you what a photo is: video, LIVE, stitched, used in a Memory, or **Aa** when Livo has read text on it. Livo Plus adds marks for a scanned print and a photo in a Bucket.
+A photo in the grid can carry small marks: a heart (Favorite), thumbs up, thumbs down, an hourglass (it is in a Memory that is not finished yet), and a box (it is in a Time Capsule).

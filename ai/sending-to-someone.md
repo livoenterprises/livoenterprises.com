@@ -1,6 +1,6 @@
 # Sending to someone
 
-*Guide topic 13 · version 4 · updated 2026-12-03 · https://livoenterprises.com/guide/sending-to-someone.html*
+*Guide topic 13 · version 5 · updated 2026-12-13 · https://livoenterprises.com/guide/sending-to-someone.html*
 
 The family you give to only has to tap. A link or a page opens in any browser: no app to install, no account to make.
 
@@ -32,7 +32,7 @@ Every shared version shows the Memory Date worded as it is on the Memory's hero,
 
 A capsule's page can carry a **Get the capsule for Livo** link, for family who have Livo: the capsule is placed in your OneDrive and the link fetches it. The switch starts off.
 
-For a gift, with a dedication and a video that plays with one tap, see [Making a gift](https://livoenterprises.com/guide/making-a-gift.html). With Livo Plus, a capsule can also go as a OneDrive link.
+For a gift, with a dedication and a video that plays with one tap, see [Making a gift](https://livoenterprises.com/guide/making-a-gift.html). With Livo Curator, a capsule can also go as a OneDrive link.
 
 ## Receiving a capsule
 

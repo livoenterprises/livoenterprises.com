@@ -1,6 +1,6 @@
 # Bringing in your photos
 
-*Guide topic 3 · version 10 · updated 2026-12-03 · https://livoenterprises.com/guide/bringing-in-your-photos.html*
+*Guide topic 3 · version 11 · updated 2026-12-13 · https://livoenterprises.com/guide/bringing-in-your-photos.html*
 
 Livo reads your Camera Roll and keeps a small copy of each photo. Your photos stay where they are. Livo changes, moves or deletes nothing unless you approve it.
 
@@ -20,7 +20,7 @@ The **≡** menu carries a small red number when there is something new to bring
 
 ## Other ways photos arrive
 
-A Time Capsule or a gift someone sent you puts its photos in your Camera Roll and in Livo in one step; see [Sending to someone](https://livoenterprises.com/guide/sending-to-someone.html). With Livo Plus ([Curator Tools](https://livoenterprises.com/guide/curator.html)), photos can also come from OneDrive and from printed photos you scan with the camera. In the Gallery, **≡ › Add Photos › Add from OneDrive** opens Scan and Catalog: tick the OneDrive folders you want, scan them, then **Add to Livo**. It also brings in TIFF, M4V and 3GP files. [Open Scan Prints](https://livoenterprises.com/go/organize/curator/sources/scan-prints) to scan a printed photo, [open OneDrive Accounts](https://livoenterprises.com/go/organize/curator/sources/accounts) to connect OneDrive and choose folders to add, or [open Where My Photos Are](https://livoenterprises.com/go/organize/curator/sources/media-sources) to see where each photo is kept.
+A Time Capsule or a gift someone sent you puts its photos in your Camera Roll and in Livo in one step; see [Sending to someone](https://livoenterprises.com/guide/sending-to-someone.html). With Livo Curator ([Curator Tools](https://livoenterprises.com/guide/curator.html)), photos can also come from OneDrive and from printed photos you scan with the camera. In the Gallery, **≡ › Add Photos › Add from OneDrive** opens Scan and Catalog: tick the OneDrive folders you want, scan them, then **Add to Livo**. It also brings in TIFF, M4V and 3GP files. [Open Scan Prints](https://livoenterprises.com/go/organize/curator/sources/scan-prints) to scan a printed photo, [open OneDrive Accounts](https://livoenterprises.com/go/organize/curator/sources/accounts) to connect OneDrive and choose folders to add, or [open Where My Photos Are](https://livoenterprises.com/go/organize/curator/sources/media-sources) to see where each photo is kept.
 
 ## Cleaning up
 

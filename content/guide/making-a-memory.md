@@ -1,40 +1,65 @@
 ---
 title: Making a Memory
-description: Making a Memory from marked or selected photos, the canvas, narration, the Memory video, and Scrapbook and Collage pages.
-version: 6
-updated: 2026-12-03
+description: Making a Memory from photos you select, the editor, Edit Photos, narration, music, and Memories that Livo makes for you.
+version: 7
+updated: 2026-12-13
 order: 10
 app: guide
 screen: canvas
-lede: A Memory is a set of photos in order, a story, and your voice if you want it. It is what gets sealed, shared and given.
+lede: A Memory is a set of photos in order, a name, a story, and your voice if you want it. It is what gets shared, given and sealed.
 ---
 
-## Starting one
+## Make one from photos you choose
 
-Three ways. Mark the photos you want (swipe a photo to the right in the Gallery) and tap **New Memory** on the marked row. Or select photos and tap **Make a Memory** on the selection row; the selection follows you from Moment to Moment, so a Memory can draw on many days (see [Moments and the Gallery](/guide/moments-and-the-gallery.html)), and **Add to…** puts the selected photos into a Memory you already have. Or open a Moment's menu and tap **Make a Memory of these**. The canvas opens with the photos in the order they were taken; the first is the hero.
+1. Open the [Gallery](livo://gallery) and tap **Select**.
+2. Tap the photos you want, or slide your finger across them. You can search or filter first; your ticks stay.
+3. Tap **Make a Memory**.
+4. Give it a name and a line or two of story, then tap **Save**.
 
-## The canvas
+If you leave the name alone, the Memory is named for its day: "Friday, 12/11/2026".
 
-Write the **Story** (type or dictate). Long-press a photo to make it the hero; swipe a photo left to take it out; **Add from Library** brings more in. The **Memory Date** is the date the Memory is about; Livo sets it from the earliest photo, and you can change it. Every shared version shows it worded as it is on the Memory's hero. **Save** keeps it; a new Memory then asks whether to clear your marks. There is no limit on how many Memories you make.
+To add the ticked photos to a Memory you already have, tap **Add to…** in place of Make a Memory.
 
-If some photos are no longer on this phone, Save says so and offers **Find Them** (see [When something looks wrong](/guide/when-something-looks-wrong.html)) or **Save Anyway**, using Livo's small copies.
+## Let Livo make them (Livo Curator)
+
+With Livo Curator, Livo can make one Memory for every Moment that does not have one. Open [Memory Lane](livo://memory-lane), tap **Review**, then **Make Memories for New Moments**. Each new Memory is marked "to finish" with an hourglass, and you finish them one at a time. Thumbs-down photos, screenshots and saved images are left out. See [Curator Tools and the review](/guide/curator.html).
+
+## The editor
+
+Open a Memory in Memory Lane and tap **Edit**.
+
+- **The name** is at the top. **The story** is the box under it: "Tell the story of this memory".
+- **Edit Photos** opens the Memory's photos as a grid (below).
+- **+** (Add photos) finds more photos to add.
+- **Reorder** changes the order by hand. **Sort by Date** puts them back in date order.
+- **Save** keeps your changes.
+
+## Edit Photos
+
+Tick one or more photos, then use the bar at the bottom:
+
+- **View** opens the photo full screen. A thumbs-down given there takes the photo out of this Memory, with **Undo**.
+- **Hero** makes the ticked photo the Memory's first photo, the one shown in Memory Lane. A star marks it.
+- **Moment** opens the rest of that photo's Moment, so you can add what was left out.
+- **Clip** chooses which part of a video plays.
+- **Rotate** turns a photo.
+- **Remove** takes the ticked photos out of the Memory. They stay in your library.
+
+## Your voice and the music
+
+- On the Memory's screen, tap the **microphone** to record yourself telling the story. Tap it again to change the recording.
+- The Memory's video plays your photos with music and your narration. Choose **Share as Video** in the Share menu.
+
+## Combine, split, finish
+
+- **Combine with…** (press and hold a Memory in Memory Lane) joins two Memories into one.
+- **Split** (on the Memory's screen) moves photos you choose into a new Memory.
+- **Finished** (the tick) says the Memory is done. A Memory that is still "to finish" is not sealed into a Time Capsule.
 
 ## Scrapbook pages and Collage pages
 
 The canvas can also make a **Scrapbook page** or a **Collage page** from the same photos: one page, laid out the way you want it, with a name of its own. They sit in Memory Lane beside your Memories. Open a page and tap its share button for **Save page to Photos** (the page drawn at print size, into an album called "Livo: Pages") or **Share the page**; nothing goes to Photos unless you tap. Each page can also go into a printed book; a scrapbook of several pages is simply several Scrapbook pages, chosen in order. See [Order prints](/guide/order-prints.html).
 
-## Family comments
+## Keeping it
 
-When a relative tells you who someone was or what happened, add it on the Memory's **Edit** screen as a family comment. It shows under the story when you are not editing. The switch **Include family comments when sharing** starts off. See [Sending to someone](/guide/sending-to-someone.html).
-
-## Narration
-
-On the Memory's screen, tap **Record** to tell the story in your own voice. Listen back, then **Keep**, **Record Again** or **Discard**. The recording is kept with the Memory and travels in its Time Capsule and in a gift.
-
-## The Memory video
-
-**Share › Share as Video** renders the Memory as a video: the hero with the title as the first frame, each photo in turn with the names of the people in it and the story, your narration over it. The share sheet offers Save Video, AirDrop, Messages, Mail and Files. The file is named after the Memory and the date, and it plays anywhere. When you make a gift of a Memory, Livo makes this video for you; see [Making a gift](/guide/making-a-gift.html).
-
-## Editing later
-
-Every Memory stays editable: open it from Memory Lane, tap **Edit**. Editing never changes your marked photos. **Reorder Photos** puts them in any order you like.
+A Memory lives in Memory Lane until you move it to the Trash. To keep it outside Livo, share it as a video or a page, or seal it in a Time Capsule (Livo Curator). See [Time Capsules](/guide/time-capsules-and-the-vault.html).

@@ -1,12 +1,12 @@
 # Finding photos
 
-*Guide topic 8 · version 5 · updated 2026-12-03 · https://livoenterprises.com/guide/finding-photos.html*
+*Guide topic 8 · version 6 · updated 2026-12-13 · https://livoenterprises.com/guide/finding-photos.html*
 
 Filter narrows the Gallery by what you pick. Livo Search finds photos from a few words, and shows what it understood.
 
 ## Filter
 
-[Open the Filter](https://livoenterprises.com/go/gallery/filter) from the funnel at the top left of the Gallery. Pick people (any of them, or all of them together), places, events, tags, a year, month or day, and switches such as Marked Only, Faces Not All Named, No Faces, No Place, Photos or Videos, and Hide Selfies or Hide Screenshots. Livo Plus ([Curator Tools](https://livoenterprises.com/guide/curator.html)) adds more: Hide Thumbs Down, From Family Only, Scanned Prints Only and the other Kinds. The filter keeps the Moment you are in and skips Moments with nothing in them; a banner at the top says what is on, and its ✕ clears it. The same filter also narrows Memory Lane.
+[Open the Filter](https://livoenterprises.com/go/gallery/filter) from the funnel at the top left of the Gallery. Pick people (any of them, or all of them together), places, events, tags, a year, month or day, and switches such as Marked Only, Faces Not All Named, No Faces, No Place, Photos or Videos, and Hide Selfies or Hide Screenshots. Livo Curator ([Curator Tools](https://livoenterprises.com/guide/curator.html)) adds more: Hide Thumbs Down, From Family Only, Scanned Prints Only and the other Kinds. The filter keeps the Moment you are in and skips Moments with nothing in them; a banner at the top says what is on, and its ✕ clears it. The same filter also narrows Memory Lane.
 
 ## Livo Search
 

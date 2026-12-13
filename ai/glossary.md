@@ -7,10 +7,10 @@
 - **Event:** something that happened, such as "Family beach trip 2024", covering one or more Moments. **Life Event:** a dated fact about a person, such as a birth or a wedding.
 - **Kind:** what a photo is rather than who is in it. One of six: Selfie, Daily Life, Appointment (a visit that comes around again: the doctor, the vet, a school meeting), Reference, Saved image, Random.
 - **Tags:** words on photos that you can search and filter by; added or taken off on one photo or on a selection.
-- **Bucket (Livo Plus):** a hidden shelf. Photos moved there leave the Gallery, search and exports until you move them back. Nothing is deleted.
+- **Bucket (Livo Curator):** a hidden shelf. Photos moved there leave the Gallery, search and exports until you move them back. Nothing is deleted.
 - **Trash:** where deleted photos, Memories, capsules, people and places wait until you restore them or empty it. It never empties itself.
-- **Curator Tools:** the Livo Plus tools for the one person who keeps the family's archive.
-- **Livo Plus:** one purchase, made once and shared with your Apple family, never a subscription.
+- **Curator Tools:** the Livo Curator tools for the one person who keeps the family's archive.
+- **Livo Curator:** one purchase, made once and shared with your Apple family, never a subscription.
 - **Share a Link and Share as a Page:** how a Memory reaches the family. They only tap: no app, no account. **Family Share** (family folders in OneDrive) is set aside.
 - **Curator:** the one person in a family who keeps the photos and the stories. Livo is made for them; the family are viewers.
 - **Activity:** the list of what Livo is doing in the background, with Pause and Stop.

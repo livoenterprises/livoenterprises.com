@@ -2,7 +2,7 @@
 
 **Bottom bar:** Gallery, Memory Lane, Capsules, and a Search button. **The book icon** at the top of every surface opens Organize.
 
-**Gallery.** Your photos by Moment, newest first. The **+** brings photos in. Its choices are **Add from Camera Roll**, **Add from OneDrive** (Livo Plus), **Receive from Family** (free) and **Scan Prints** (Livo Plus).
+**Gallery.** Your photos by Moment, newest first. The **+** brings photos in. Its choices are **Add from Camera Roll**, **Add from OneDrive** (Livo Curator), **Receive from Family** (free) and **Scan Prints** (Livo Curator).
 
 **Memory Lane.** Your Memories, with People, Places and Events along the top.
 
@@ -10,7 +10,7 @@
 
 **Organize (the book icon).** Getting Started, Guide, Curator Tools, People, Places, Events, Buckets, Activity, Trash, Backup & Restore and Settings. People, Places and Events share one layout (a chosen picture, a + to add, a search field); tap a row to search for it, and a Back to button returns to that row. Buckets use the same layout with no picture. There are no Life Events or Tags screens: life events are on a person's own screen, and tags are added on a photo or a selection.
 
-**Curator Tools (inside Organize, part of Livo Plus; without Plus the row shows what Plus is).** One screen of tools:
+**Curator Tools (inside Organize, part of Livo Curator; without Livo Curator the row shows what Livo Curator is).** One screen of tools:
 
 - **Sources:** Scan Prints, Media Sources, OneDrive Accounts. (Add from Camera Roll and Add from OneDrive are in the Gallery's Add Photos menu.)
 - **Safekeeping:** Backup & Restore, with the date of the last backup under its name.

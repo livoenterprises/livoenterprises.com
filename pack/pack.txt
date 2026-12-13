@@ -1,6 +1,6 @@
-version: 18
-built: 2026-12-03
-livo_build: 20261123_2100_FileNameDateVersusPhotoDate
+version: 19
+built: 2026-12-13
+livo_build: 20261214_1200_DarkPaletteButtonContrast
 guide_url: https://livoenterprises.com/guide/
 pack_url: https://livoenterprises.com/livo-guide-pack.md
 site_url: https://livoenterprises.com

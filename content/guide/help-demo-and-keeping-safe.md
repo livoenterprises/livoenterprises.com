@@ -1,8 +1,8 @@
 ---
 title: Ask an AI, try the demo, find missing photos, keep a second backup
 description: Five things that are easy to miss: asking an AI assistant about Livo, trying Livo with demo photos (who and what is in the demo, and what to search for), finding photos Livo lost track of, and keeping a copy of your backups outside the app.
-version: 6
-updated: 2026-12-03
+version: 7
+updated: 2026-12-13
 order: 27
 app: guide
 lede: Four helpers, each a few taps from Getting Started or Organize.
@@ -21,12 +21,12 @@ An assistant cannot see your library. It can tell you where things are and how t
 
 ## Try the demo
 
-New to Livo and not ready to bring in your own photos? Open [Getting Started](livo://getting-started) and tap **Try the demo**, then **Start the demo**. Livo fills with a full demo library: photos, Memories with music, capsules, people and places. Everything works, so you can name faces, search, make a Memory or seal a capsule and see what Livo does.
+New to Livo and not ready to bring in your own photos? Open [Getting Started](livo://getting-started) and tap **Try the demo**, then **Start the Demo**. Livo fills with a small invented family library: 40 photos and 4 short clips, with the people, places and events already named, and three Memories with their music.
 
-- The demo is offered only on a fresh Livo. It replaces everything, so Livo will not start it when your own photos are already in.
-- While the demo runs, the doors that bring photos in are closed (Add from Camera Roll, Add from OneDrive, Receive from Family, Scan Prints and capsule import), and each one tells you why. That way nothing of yours can get mixed in.
-- A line under the Gallery header says this is the demo library. Tap it to open the demo screen.
-- When you are done, tap **Clear the demo and start fresh**. Livo removes the demo photos, Memories and capsules, and keeps your name, your look and your settings. Nothing on your phone is touched.
+- The demo is offered only while Livo is empty. It will not start when your own photos are already in.
+- **The demo starts as free Livo.** Review Memories and the Curator Tools show what they do and a way to unlock them. In the demo the unlock is a demonstration: tap **Unlock Livo Curator (demonstration)** and they open. Nothing is bought and nothing is charged.
+- While the demo runs, the doors that bring photos in are closed (Add from Camera Roll, Add from OneDrive, Scan Prints and receiving a capsule), and each one tells you why. That way nothing of yours can get mixed in.
+- When you are done, open Getting Started, tap **Demo running** and clear the demo. Livo removes the demo photos, Memories and capsules, and keeps your name, your look and your settings. Nothing on your phone is touched, and you are back in free Livo.
 
 ## Who and what is in the demo
 
@@ -35,18 +35,17 @@ The demo is an invented family. Nobody in it is a real person, and every name be
 - **People** (Organize › People): Emma (daughter), Noah (son), Olivia (spouse), Grace (mother), Robert (father), Tom (brother) and Maya (friend).
 - **Places** (Organize › Places): Our House (Charlotte, North Carolina), Freedom Park (Charlotte), Grandma and Grandpa's House (Asheville, North Carolina, also called "Grandma's house"), Lake House (Mooresville, North Carolina, also called "the lake house"), Folly Beach (South Carolina) and Beaufort Waterfront (Beaufort, South Carolina).
 - **Events** (Organize › Events): Emma's First Summer (June to August 2016), Summer at the Lake (July 8 to 15, 2023), Beach Week (June 15 to 22, 2024), Thanksgiving 2024 (November 28, 2024), Christmas 2025 (December 24 and 25, 2025) and Snow Day (January 18, 2026).
-- **Life events** (on a person's own screen in Organize › People): Our Wedding (June 18, 2011), Noah's Birthday (September 2, 2013) and Emma's Birthday (March 14, 2016).
 - **Memories** (Memory Lane): Summer at the Lake, Thanksgiving 2024 and Christmas 2025. Each has its own music, and each opens with a few lines of story.
-- **Photos and clips:** 34 photos and 4 short clips, all of the invented family.
+- **Photos and clips:** 40 photos and 4 short clips, all of the invented family.
 
 ## What to try in the demo
 
-1. **Look around the Gallery.** Photos are grouped by Moment, one day at a time, newest first. Tap the calendar to pick a Moment. Double-tap a photo to open it full screen. Swipe a photo to the right to mark it with a thumbs up. Pinch to make the photos larger or smaller.
-2. **Open a Memory.** Go to Memory Lane and double-tap Summer at the Lake. Play it, change its music, or open the Share menu and choose Share as Video.
-3. **See who is where.** Open Organize › People, choose Emma, and see every photo she is in. Do the same for a place or an event.
-4. **Tag something.** Select a photo and tap Tag, or use Name the Faces on a Moment, to see how names and places get added. Nothing you do here touches your own photos.
+1. **Look around the Gallery.** Tap a photo to open it full screen, and swipe left and right to move between photos. Swipe a photo in the grid to the right to give it a thumbs up. Pinch to make the photos larger or smaller.
+2. **Open a Memory.** Go to Memory Lane and tap Summer at the Lake. Open the Share menu and choose Share as Video.
+3. **See who is where.** Open Organize › People and choose Emma. Do the same for a place.
+4. **Tag something.** In the Gallery tap Select, tick a photo and tap Tag, to see how names and places get added. Nothing you do here touches your own photos.
 5. **Search.** Tap Search and type any of the lines below. Under the search box Livo shows chips for how it read each part. Tap a chip to change it, or its × to drop it.
-6. **Make something.** Make a Gift or a Scrapbook from a Memory, or seal a capsule. The demo runs the whole app, with Livo Plus tools turned on while it runs.
+6. **Try the Curator's review.** In Memory Lane tap Review, use the demonstration unlock, then tap Make Memories for New Moments and step through a Memory with the bar at the bottom.
 
 ## Searches to try in the demo
 
@@ -55,7 +54,6 @@ The demo is an invented family. Nobody in it is a real person, and every name be
 - **Places:** *Grandma's house*, *the lake house*, *Folly Beach*, *Asheville*, *Charlotte*, *South Carolina*, *Emma not at the lake*.
 - **Events and Memories:** *Beach Week*, *Snow Day*, *Thanksgiving 2024*, *Christmas 2025*, *Summer at the Lake*.
 - **Dates:** *2024*, *summer 2023*, *June 2024*, *Christmas 2025*, *Thanksgiving*.
-- **Life Events and ages:** *our wedding*, *Noah's birthday*, *Emma's birthday*, *when Emma was a baby*.
 - **Kinds:** *videos*, *has a story*, *untagged*.
 
 Search reads plain words, so there is more than one way to say each of these. If a line finds nothing, look at the chips under the box to see how Livo read it. For what else Search understands, see the topic [Let an AI assistant write your search](/guide/search-with-an-assistant.html) or ask an assistant, as described at the top of this page.
@@ -70,7 +68,7 @@ The assistant knows the demo family only. It cannot see your own photos, names o
 
 Sometimes Livo knows a photo but can no longer find its original, because it was deleted from Photos or moved in OneDrive. Livo keeps a smaller saved copy, with your story and tags, so nothing is lost, but the full-size photo is gone.
 
-Go to Organize › Curator Tools › Clean up and review › **Find Missing Photos** (Curator Tools is part of Livo Plus).
+Go to Organize › Curator Tools › **Find Missing Photos** (part of Livo Curator).
 
 1. **Scan.** Livo counts the photos missing from both Photos and OneDrive. Nothing is changed.
 2. **Choose how to search.** Livo always asks before it starts, and says what it will change.

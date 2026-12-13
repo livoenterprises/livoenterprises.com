@@ -1,8 +1,8 @@
 ---
 title: About Livo
 description: What Livo is, where the name comes from, the two promises it makes, and what it is not.
-version: 8
-updated: 2026-12-03
+version: 9
+updated: 2026-12-13
 web: about-livo.html
 nav: LivoCapsule
 app: about
@@ -21,7 +21,7 @@ A **LivoCapsule** is how a life is handed on. It gathers your photos, videos, na
 
 LivoCapsule is built for one person in a family, the **Curator**: the one who holds the photos, the prints and the videos, and wants them sorted, explained and handed on while the people who know the stories are still here. It works the way that person already works: from the Camera Roll, a OneDrive of old folders or a box of prints; a day at a time; with a story said aloud. It lets them create memories that can be passed on for generations, and it lets them **own their data**: no Livo account, no Livo server, names and stories written into plain files, and checked copies kept on drives the Curator holds. The family are viewers. They tap a link.
 
-Livo is free, with no limits, and everything in that loop is in it: bring in your photos, say who is in them and what happened, make a Memory, seal a capsule, make a gift, open anything anyone sends you. **Livo Plus**, the one purchase, adds the printed forms of a gift (the book, the poster, prints with names) and **Curator Tools**, for the person who keeps the family's archive: scanning prints, bringing photos in from OneDrive and many years of devices, sharing Memories with the family by a link or a page they only have to tap, and the deeper organizing tools. See [Free, and Livo Plus](/guide/livo-and-livo-plus.html).
+Livo is free, with no limits, and everything in that loop is in it: bring in your photos, say who is in them and what happened, make a Memory, seal a capsule, make a gift, open anything anyone sends you. **Livo Curator**, the one purchase, adds the printed forms of a gift (the book, the poster, prints with names) and **Curator Tools**, for the person who keeps the family's archive: scanning prints, bringing photos in from OneDrive and many years of devices, sharing Memories with the family by a link or a page they only have to tap, and the deeper organizing tools. See [Free, and Livo Curator](/guide/livo-and-livo-plus.html).
 
 ## Two promises
 
@@ -33,7 +33,7 @@ Livo is free, with no limits, and everything in that loop is in it: bring in you
 - Not a cloud: no Livo server, no Livo account, no password to lose.
 - Not a photo-recognition app: Livo never guesses who someone is. It makes naming fast, by hand.
 - Not a replacement for Photos: it adds to your library, and writes names and stories into exported files in fields other apps can read.
-- Not a subscription: Livo is free, Livo Plus is one purchase, and nothing you have made is ever locked away.
+- Not a subscription: Livo is free, Livo Curator is one purchase, and nothing you have made is ever locked away.
 
 ## More
 

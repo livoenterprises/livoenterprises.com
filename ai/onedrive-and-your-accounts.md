@@ -1,10 +1,10 @@
 # OneDrive and your accounts
 
-*Guide topic 22 · version 8 · updated 2026-12-03 · https://livoenterprises.com/guide/onedrive-and-your-accounts.html*
+*Guide topic 22 · version 9 · updated 2026-12-13 · https://livoenterprises.com/guide/onedrive-and-your-accounts.html*
 
-With Livo Plus and a Microsoft account, you get photos from OneDrive, backups off the phone, a second copy of every capsule, and links to share a Memory.
+With Livo Curator and a Microsoft account, you get photos from OneDrive, backups off the phone, a second copy of every capsule, and links to share a Memory.
 
-Part of [Curator Tools](https://livoenterprises.com/guide/curator.html), in Livo Plus. Livo itself needs no account of any kind; everything on this page appears with Livo Plus.
+Part of [Curator Tools](https://livoenterprises.com/guide/curator.html), in Livo Curator. Livo itself needs no account of any kind; everything on this page appears with Livo Curator.
 
 ## Signing in
 

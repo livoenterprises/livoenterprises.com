@@ -1,6 +1,6 @@
 # Time Capsules
 
-*Guide topic 12 · version 6 · updated 2026-12-03 · https://livoenterprises.com/guide/time-capsules-and-the-vault.html*
+*Guide topic 12 · version 7 · updated 2026-12-13 · https://livoenterprises.com/guide/time-capsules-and-the-vault.html*
 
 A Time Capsule is a folder of your photos with their names and stories written into the files, plus a page that opens in any web browser, now or in thirty years.
 
@@ -14,7 +14,7 @@ The photos and videos at full quality, with the names, the place and the story w
 
 ## Keep a copy
 
-Until you choose a place, a capsule is only on this phone, in the Files app under On My iPhone › Livo › TimeCapsules. Under **Keep a copy** on the Capsules screen, add a folder from the Files app (iCloud Drive, or another app's folder) and every capsule you seal is copied there too, and checked now and then. See [Keeping capsules safe](https://livoenterprises.com/guide/keeping-capsules-safe.html). With Livo Plus, OneDrive is a place as well.
+Until you choose a place, a capsule is only on this phone, in the Files app under On My iPhone › Livo › TimeCapsules. Under **Keep a copy** on the Capsules screen, add a folder from the Files app (iCloud Drive, or another app's folder) and every capsule you seal is copied there too, and checked now and then. See [Keeping capsules safe](https://livoenterprises.com/guide/keeping-capsules-safe.html). With Livo Curator, OneDrive is a place as well.
 
 ## The page beside the capsule
 
@@ -26,7 +26,7 @@ Each capsule shows its name, the date and time it was sealed, and its state: **C
 
 ## A gift's video and book
 
-A capsule that was made as a gift has a section called **The gift** with **The video** and **The book (PDF)**; an older capsule with a video has **Inside**. Each pulls the file out of the capsule and opens the share sheet under a name a person would keep ("For Grandma - Birthday - the book.pdf"), so the capsule is where the video and the book live, and nothing is stored twice. **Give it again…** (Livo Plus) reopens the whole "Your gift is ready" screen for that gift, and **+ › Make a Gift…** at the top of Capsules starts a new one from any Memory. See [Making a gift](https://livoenterprises.com/guide/making-a-gift.html).
+A capsule that was made as a gift has a section called **The gift** with **The video** and **The book (PDF)**; an older capsule with a video has **Inside**. Each pulls the file out of the capsule and opens the share sheet under a name a person would keep ("For Grandma - Birthday - the book.pdf"), so the capsule is where the video and the book live, and nothing is stored twice. **Give it again…** (Livo Curator) reopens the whole "Your gift is ready" screen for that gift, and **+ › Make a Gift…** at the top of Capsules starts a new one from any Memory. See [Making a gift](https://livoenterprises.com/guide/making-a-gift.html).
 
 ## Bringing one in
 

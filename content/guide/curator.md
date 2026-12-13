@@ -1,63 +1,58 @@
 ---
-title: Curator Tools
-description: What Curator Tools is, who it is for, the tools it adds, and how it fits in Livo Plus.
-version: 9
-updated: 2026-12-03
+title: Curator Tools and the review
+description: What Livo Curator is for, Review Memories step by step, sealing what is finished, and the Curator Tools.
+version: 10
+updated: 2026-12-13
 order: 20
 app: guide
 screen: curator
-lede: Livo is for everyone with photos on an iPhone. Curator Tools, part of Livo Plus, is for the one person in the family who keeps the archive.
+lede: Livo is for everyone with photos on an iPhone. Livo Curator is for the one person in the family who keeps the archive and wants to pass it on.
 ---
 
-## Two versions, one app
+## The idea
 
-**Livo** is free, with no limits, and it is the whole loop: bring in your Camera Roll, name the people, name the event and add a line of story, make a Memory, seal a capsule, pass it on, make a gift. It works with your Camera Roll and iCloud, keeps copies in iCloud Drive and Files, backs up and restores, shares a Memory by a link or a page the family only has to tap, and sends by AirDrop, Messages and Mail. Nothing to sign up for, and no limit on how much you make.
+A library of tens of thousands of photos is too much to pass on as it is. The Curator's job is to turn it into Memories worth keeping: the right photos, a name, a story, the people and the place. Livo Curator makes that manageable, one Memory at a time. It is one purchase, never a subscription; see [Free, and Livo Curator](/guide/livo-and-livo-plus.html).
 
-**Curator Tools** is for the person who maintains the family's photos: who has the shoebox of prints to scan, who has photos in many formats from many years, cameras, phones, drives, cards and cloud accounts, and who is trying to bring all of it into one place, name it, and make it available to the family for generations. Curator Tools is the set of tools for that. It is part of **Livo Plus**, the one purchase, shared with your Apple family, never a subscription; see [Free, and Livo Plus](/guide/livo-and-livo-plus.html) for the whole plan, including what Plus adds for giving.
+## Review Memories
 
-## What Curator Tools adds
+Open [Memory Lane](livo://memory-lane) and tap **Review** (the checklist).
 
-- **Scan Prints**: printed photos in with the camera, a box at a time, with the words on them read for search. See [Scan Prints](/guide/scan-prints.html).
-- **OneDrive**: photos from OneDrive folders, backups copied off the phone, a second copy of every capsule in your own OneDrive, and capsules sent as links. See [OneDrive and your accounts](/guide/onedrive-and-your-accounts.html).
-- **Buckets** under Organize: a shelf for photos you want out of sight but not gone (a burst's thirty near-identical shots, the photos from a past relationship you are not ready to see every day). Moving photos into a Bucket is part of Livo Plus; opening a Bucket and taking photos out stays free. See [People, Places, Events and Buckets](/guide/people-places-and-more.html).
-- **More Kinds**: Reference and Saved images beside Selfie, Screenshot and Scan, with text recognition on them and **Read text again** in a photo's Info.
-- **More marks**: thumbs-down and Hide Thumbs Down, Picks, To Review.
-- **Deeper search**: the longer grammar (commas, "and", the Story pill).
-- **Clean up and review**: Duplicate Check, Fix Dates from File Names, Earliest Dates, Find Missing Photos, Fix Live Photo Links and Read Apple’s Keywords and Ratings.
-- **Housekeeping**: Media Sources, Where my photos are, Send to Photos, Check a backup drive.
-- The **full selection bar** in the Gallery, with every action a tap away.
+1. **Make Memories for New Moments.** Tap this first, and again whenever you add photos. Livo makes one Memory for each Moment that has none. Each is marked "to finish" with an hourglass.
+2. **Start the review.** Tap **Start with the Most Recent**, or choose a year, a month or one Memory. The review goes from the newest to the oldest. **Skip finished Memories** is on to begin with.
+3. **Work along the bar** at the bottom of each Memory:
+   - **Shape**: put it in an **Event**, **Split** it, **Combine** it with another, or **Move to Trash**.
+   - **Similar**: look at shots taken seconds apart and keep the best. A shot you drop leaves the Memory.
+   - **Faces**: name the people in its photos.
+   - **Place**: give one place to every photo that has none.
+   - **Name & Story**: the Memory's name and its story.
+   - **Finished**: marks it done and goes on to the next.
+   - **Next**: goes on without marking it.
 
-## Nothing is hidden or locked
+A step shows a tick when there is nothing left to do in it. You can stop at any time; the hourglass shows which Memories are still to finish, and **Only Memories to Finish** in Memory Lane's sort menu shows just those.
 
-Curator Tools never hides or locks anything you made. Without Livo Plus, a Bucket still opens and photos still come out of it, OneDrive photos already brought in are still in the Gallery, and capsules already copied to OneDrive are still copied. Without Plus, a tap on Curator Tools shows what Plus is and what stays free, never an error, and changes nothing.
+## Sealing what is finished
 
-## Getting to it
+In Memory Lane, the **shield with a number** counts the finished Memories that are new or changed since they were sealed. Tap it to seal them, each in its own Time Capsule. A Memory that is still to finish is not sealed. See [Time Capsules](/guide/time-capsules-and-the-vault.html).
 
-**Curator Tools** is a row in Organize (the book icon). With Livo Plus it opens the tools. Without Plus it first shows what Plus is and what stays free, with the button to buy. There is no switch to turn on in Settings: Livo Plus is the one switch. **Backup & Restore** is a row of its own in Organize, and is free.
+## Curator Tools
 
-## The Curator Tools screen
+[Open Organize › Curator Tools](livo://organize/curator). The screen opens for everyone. Without Livo Curator, each tool shows what it does and a button to unlock it. **Backup & Restore** is on the same screen and is free.
 
-[Open Organize › Curator Tools](livo://organize/curator). The tools are on one screen, in groups. Each link below opens that screen and marks the row for a moment; it never taps the row for you. These linked steps need a Livo build from 20 November 2026 or later (Settings › About › Build).
-
-### Sources
-
-Where photos come from and where they live: [Scan Prints](livo://organize/curator/sources/scan-prints), [Media Sources](livo://organize/curator/sources/media-sources) and [OneDrive Accounts](livo://organize/curator/sources/accounts). Add from Camera Roll and Add from OneDrive stay in the Gallery’s **≡** menu, under **Add Photos**.
-
-### Safekeeping
-
-[Backup & Restore](livo://organize/backup), with the date of your last backup under its name. It is free, and is a row of its own in Organize. Check a backup drive is inside it. See [Backing up and restoring](/guide/backup-and-restore.html).
-
-### Family folders, set aside
-
-The older tools for sharing a whole library through family folders are set aside, because the family only needs to tap a link or open a page. They stay here for anyone already using them. See [Family Share](/guide/family-share.html), and [Sending to someone](/guide/sending-to-someone.html) for what replaced them.
-
-### Clean up and review
-
-Each one looks first and asks before it changes anything.
-
+- [Scan Prints](livo://organize/curator/sources/scan-prints): printed photos in with the camera, a box at a time. See [Scan Prints](/guide/scan-prints.html).
+- **Similar Shots**: gathers shots taken within a minute of each other across the library, so you can keep the best of each group.
 - [Duplicate Check](livo://organize/curator/cleanup/duplicates) reports the photos Livo has more than once, with a button to clean them up.
 - [Fix Dates from File Names](livo://organize/curator/cleanup/fix-dates) re-reads file names to correct dates already in Livo.
 - [Earliest Dates](livo://organize/curator/cleanup/earliest-dates) asks OneDrive again and uses the earliest date of each item.
 - [Find Missing Photos](livo://organize/curator/cleanup/find-missing) scans for photos whose original is in neither Photos nor OneDrive, then looks for them. **Automatic** links only the exact same file (same size and the same first 64 KB) and shows what it found before it changes anything; **Manual** goes through the photos one at a time, Livo’s copy beside each candidate. Story, tags and people always stay. Livo looks in Photos and in every signed-in OneDrive account. A photo found only in the other place is switched to it, and the old link is kept as a spare. Manual is for Camera Roll photos; OneDrive photos are matched automatically.
 - [Fix Live Photo Links](livo://organize/curator/cleanup/live-links) clears a Live Photo link from a OneDrive photo that should never have had one (a LIVE badge playing the wrong clip).
 - [Read Apple’s Keywords and Ratings](livo://organize/curator/cleanup/apple-keywords) adds what you set in Photos to the Camera Roll photos already in Livo: keywords become tags, a caption becomes the story where Livo has none, and four or five stars become a thumbs-up. Nothing in Photos is changed.
+
+With a OneDrive account signed in, the screen also shows **Manage OneDrive**, **Earliest Dates** and **Fix Live Photo Links**. See [OneDrive and your accounts](/guide/onedrive-and-your-accounts.html).
+
+## In the Gallery
+
+Livo Curator also adds **Select Moments** to the Gallery's menu, more switches in **Filter** (Hide Thumbs Down, To Review, Already Reviewed, Similar Shots, In a Memory, In a Capsule), and **Move to Bucket** on the selection bar.
+
+## Nothing is hidden or locked
+
+Livo Curator never hides or locks anything you made. Without it, a Bucket still opens and photos still come out of it, OneDrive photos already brought in are still in the Gallery, and capsules already sealed still open and can still be passed on.

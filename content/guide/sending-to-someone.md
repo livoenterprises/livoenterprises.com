@@ -1,8 +1,8 @@
 ---
 title: Sending to someone
 description: Sharing a Memory by a link or a page the family only has to tap, sending a Time Capsule, and what happens when you receive a capsule or a gift.
-version: 4
-updated: 2026-12-03
+version: 5
+updated: 2026-12-13
 order: 13
 app: guide
 screen: send
@@ -37,7 +37,7 @@ Every shared version shows the Memory Date worded as it is on the Memory's hero,
 
 A capsule's page can carry a **Get the capsule for Livo** link, for family who have Livo: the capsule is placed in your OneDrive and the link fetches it. The switch starts off.
 
-For a gift, with a dedication and a video that plays with one tap, see [Making a gift](/guide/making-a-gift.html). With Livo Plus, a capsule can also go as a OneDrive link.
+For a gift, with a dedication and a video that plays with one tap, see [Making a gift](/guide/making-a-gift.html). With Livo Curator, a capsule can also go as a OneDrive link.
 
 ## Receiving a capsule
 

@@ -1,15 +1,15 @@
 ---
 title: OneDrive and your accounts
 description: Signing in, what "Needs sign-in" means, and the folders Livo keeps in your OneDrive.
-version: 8
-updated: 2026-12-03
+version: 9
+updated: 2026-12-13
 order: 22
 app: guide
 screen: onedrive
-lede: With Livo Plus and a Microsoft account, you get photos from OneDrive, backups off the phone, a second copy of every capsule, and links to share a Memory.
+lede: With Livo Curator and a Microsoft account, you get photos from OneDrive, backups off the phone, a second copy of every capsule, and links to share a Memory.
 ---
 
-Part of [Curator Tools](/guide/curator.html), in Livo Plus. Livo itself needs no account of any kind; everything on this page appears with Livo Plus.
+Part of [Curator Tools](/guide/curator.html), in Livo Curator. Livo itself needs no account of any kind; everything on this page appears with Livo Curator.
 
 ## Signing in
 

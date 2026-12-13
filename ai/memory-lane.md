@@ -1,32 +1,56 @@
 # Memory Lane
 
-*Guide topic 11 · version 6 · updated 2026-12-03 · https://livoenterprises.com/guide/memory-lane.html*
+*Guide topic 11 · version 7 · updated 2026-12-13 · https://livoenterprises.com/guide/memory-lane.html*
 
-Memory Lane is where what you have made lives, and the quickest way to browse everyone and everywhere you have named.
+Memory Lane is where your Memories live: a grid of pictures, newest year first. Tap one to open it.
 
-## People, Places and Events
+## The grid
 
-Along the top of [Memory Lane](https://livoenterprises.com/go/memory-lane) are three rows: **People**, **Places** and **Events**, everything you have named, with a photo count on each. Tap one to see its photos in the Gallery. **See all** opens the full list.
+Open [Memory Lane](https://livoenterprises.com/go/memory-lane), the second button on the bar at the bottom. Each picture is one Memory, with its name underneath, under a band for its year.
 
-## Live and Sealed
+- **Tap a Memory** to open it. Inside, swipe left or right to go to the next Memory. Closing it returns you to the same place in the grid.
+- **Drag the handle** on the right edge to jump through the years. A bubble names the month.
+- **Press and hold** a Memory for its menu: **Open**, **Rename**, **Combine with…**, **Mark Finished** or **Mark To Finish**, and **Move to Trash**.
 
-**Live** shows your Memories, Scrapbook pages and Collage pages as cards: the date, the first lines of the story, the hero photo. Double-tap a card to open it; swipe left for **Rename**, **Combine with…** and Delete (Delete moves it to the Trash). Press and hold a card for **Make a Gift…**. A sort button switches between oldest first, the default, and newest first, and Livo remembers your choice. **Combine with…** adds another Memory's photos to the end of this one, skipping any it already has; the other Memory is not changed or deleted. A gold **Sealed** mark means a Time Capsule holds this Memory. **Sealed** lists the capsules themselves; tap one to look inside, read-only.
+Small marks on a picture tell you where the Memory stands: an **hourglass** (still to finish), a **text mark** (no story yet), a **shield with a tick** (sealed in a Time Capsule) or a **shield with an exclamation mark** (changed since it was sealed).
 
-## Opening a Memory
+## The row of buttons
 
-The review screen shows the story in full, with **Edit**, **Play** for the narration, and the **Share** menu. Swipe left or right to move between Memories; pull down to close. The "Sealed in" chips open the capsule that holds it.
+Above the grid, from left to right:
 
-## Share
+- **New Memory** (sparkles) tells you how to make one and takes you to the Gallery. See [Making a Memory](https://livoenterprises.com/guide/making-a-memory.html).
+- **Book** orders a printed book from your Memories (Livo Curator). See [Order prints](https://livoenterprises.com/guide/order-prints.html).
+- **The shield with a number** (Livo Curator) seals every finished Memory that is new or changed, each in its own Time Capsule. The number is how many are waiting.
+- **Review** (the checklist) opens Review Memories (Livo Curator). See [Curator Tools and the review](https://livoenterprises.com/guide/curator.html).
+- **Select** lets you tick several Memories. A bar at the bottom then offers **Combine**, **Event**, **Finished** and **Trash**.
+- **List / Grid** switches between the grid and a list of larger cards.
+- **Sort** chooses **Newest first** or **Oldest first**, and **Only Memories to Finish**.
 
-- **Share a Link** and **Share as a Page**: a link or a single page the family only has to tap, with no app and no account; see [Sending to someone](https://livoenterprises.com/guide/sending-to-someone.html).
-- **Share as Video**: the Memory as a plain video file, for anyone; see [Making a Memory](https://livoenterprises.com/guide/making-a-memory.html).
-- **Make a Gift…**: a dedication, the video made for you, and a sealed gift with every way to deliver it; see [Making a gift](https://livoenterprises.com/guide/making-a-gift.html).
-- **Share with Livo**: the Memory's Time Capsule, for someone who has Livo. If the Memory is not sealed yet, Livo asks **Seal It First?**, seals it, and then opens the share sheet.
+At the top of the screen, the **Filter** button narrows Memory Lane to the Memories that hold matching photos, and **Events** (the calendar) opens your Events.
 
-## Order prints
+## Inside a Memory
 
-The book button on the top row (beside New Memory) opens **Order prints** (part of Livo Plus): a book made from any Memories, Scrapbook pages and Collage pages you choose, in your order, as a PDF for a print shop or your own printer. See [Order prints](https://livoenterprises.com/guide/order-prints.html).
+- The picture at the top is the Memory's first photo. Tap it to see the photos full screen.
+- **Edit** opens the editor: the name, the story, the photos and the look.
+- The **microphone** records your voice telling the story.
+- **Split** moves some of the photos into a new Memory. **Event** puts the Memory in an Event. The **bin** is "Don't keep this Memory". The **tick** marks it Finished.
+- **Share** (the square with an arrow) opens the Share menu.
 
-## Filtering
+## The Share menu
 
-The Gallery's Filter also narrows Memory Lane; the banner under the Live/Sealed row says what is on, and its ✕ clears it. A Memory that came from someone else's capsule is marked "From" and the sender's name.
+- **Share as Video** makes a video of the photos with the music and your narration.
+- **Share as a Page…** makes a page anyone can open in a browser.
+- **Share the Photos**, **Send to Photos…** and **Send as a Photos Album…** send the photos themselves.
+- **Share with Livo** seals the Memory in a Time Capsule and sends that, for someone who also uses Livo (Livo Curator).
+- **Make a Gift…** makes a book, a poster or prints (Livo Curator). See [Making a gift](https://livoenterprises.com/guide/making-a-gift.html).
+- **Share a Link…** appears only with Livo Curator and a OneDrive account signed in.
+
+See [Sending to someone](https://livoenterprises.com/guide/sending-to-someone.html) for which to choose.
+
+## Events
+
+An Event is a name for something that happened, such as a trip or a holiday, and it holds Memories. A Memory in an Event shows the Event's name in front of its own: "Tahoe Trip - Friday, 12/11/2026". Tap **Events** at the top of Memory Lane to make one, rename one, or choose its Memories.
+
+## Moving a Memory to the Trash
+
+Move to Trash removes the Memory, not your photos. You can bring it back from [Trash](https://livoenterprises.com/go/organize/trash) in Organize.
