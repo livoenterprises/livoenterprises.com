@@ -19,7 +19,7 @@ The [Livo guide](/guide/) walks through the app one topic at a time. The same pa
 
 ### Where are my Time Capsules?
 
-In Capsules (the shield on the bottom bar), and in the Files app under On My iPhone › Livo › TimeCapsules. They are ordinary files. Copy them anywhere. Under Capsules › Keep a copy you can add folders of your own (iCloud Drive, or another app in Files), and every sealed capsule is copied there too. With Livo Curator and a OneDrive sign-in, your OneDrive's Livo Vault folder is a place as well.
+In Capsules (the shield on the bottom bar), and in the Files app under On My iPhone › Livo › TimeCapsules. They are ordinary files. Copy them anywhere. Under Capsules › Storage Locations you can add folders of your own (iCloud Drive, or another app in Files), and every sealed capsule is copied there too. With Livo Curator and a OneDrive sign-in, your OneDrive's Livo Vault folder is a place as well.
 
 ### Can someone without Livo open a capsule?
 
@@ -35,7 +35,7 @@ No. Livo Enterprises has no servers. Livo reads your Camera Roll and iCloud Phot
 
 ### Is Livo free?
 
-Yes. Livo is free, with no limit on photos, Memories, capsules or gifts: bring in photos, name people, events and places, write stories, search, make Memories and their videos, make gifts, seal capsules, keep copies in iCloud Drive, open anything anyone sends you, and back up. **Livo Curator** is the one purchase. It adds, for giving: the gift book, the collage poster, print-size photos with the names, Order prints, Give it again, and gift videos without the "with Livo" line; for creating: Edit Segments, Stitch videos and Save Frame as Photo; and for the family's archive, **Curator Tools**: Scan Prints, OneDrive, setting up Family Share, moving photos into Buckets and the deeper tools. Backup & Restore, Family and Receive from Family are free. It never takes anything away, and nothing you have made is ever locked. The whole list is in the guide: [Free, and Livo Curator](/guide/livo-and-livo-plus.html).
+Yes. Livo is free, with no limit on photos, Memories or gifts: bring in photos, name people, events and places, write stories, search, make Memories and their videos, make gifts with the gift book, poster and prints, Stitch and edit videos, share a Memory as a page (Quick Share), as a page with the original files (Full Share), as a video or as photos, receive and keep anything anyone sends you, and back up. **Livo Curator** is the one purchase, for the person who keeps the family's archive: Review Memories, sealing Time Capsules and more storage locations, **Curator Tools** (Scan Prints and the deeper tools), Buckets, and everything that signs in to Microsoft (OneDrive, Share a Link, Family Share). It never takes anything away, and nothing you have made is ever locked. The whole list is in the guide: [Free, and Livo Curator](/guide/livo-and-livo-plus.html).
 
 ### What is a gift?
 

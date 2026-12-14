@@ -1,8 +1,8 @@
 ---
 title: Naming the faces
 description: How Livo helps you name everyone in a Moment, quickly and by hand.
-version: 4
-updated: 2026-11-10
+version: 5
+updated: 2026-12-14
 order: 6
 app: guide
 screen: faces
@@ -11,7 +11,7 @@ lede: Livo finds the faces; you say who they are. It never guesses a name.
 
 ## Opening it
 
-[Open the Gallery](livo://gallery), pick a Moment, and tap the **face icon** beside the date. Livo finds the faces in that Moment's photos (the first time takes a moment) and shows each one as a small chip, in the order the photos were taken.
+[Open the Gallery](livo://gallery), pick a Moment, and tap the **face icon** beside the date. You can also open **Name the Faces** from the Gallery's **≡** menu, which works on the photos showing now. It is free for everyone. Livo finds the faces in that Moment's photos (the first time takes a moment) and shows each one as a small chip, in the order the photos were taken.
 
 ## Name, then tap
 

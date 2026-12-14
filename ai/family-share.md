@@ -1,16 +1,16 @@
 # Family Share, set aside
 
-*Guide topic 23 · version 9 · updated 2026-12-03 · https://livoenterprises.com/guide/family-share.html*
+*Guide topic 23 · version 10 · updated 2026-12-14 · https://livoenterprises.com/guide/family-share.html*
 
 The Curator uses Livo. The family only taps a link or opens a page.
 
 ## What changed
 
-Livo is made for the one person who keeps the family's photos, the Curator. The family are viewers. They are asked to do no more than a text message asks: tap a link, or open a page. They do not install Livo, sign in, or download a library. So the older way of sharing, a whole library through family folders, is set aside. See [Sending to someone](https://livoenterprises.com/guide/sending-to-someone.html) for the ways that replaced it: **Share a Link**, **Share as a Page**, the capsule and its page.
+Livo is made for the one person who keeps the family's photos, the Curator. The family are viewers. They are asked to do no more than a text message asks: tap a link, or open a page. They do not install Livo, sign in, or download a library. So the older way of sharing, a whole library through family folders, is set aside. See [Sending to someone](https://livoenterprises.com/guide/sending-to-someone.html) for the ways that replaced it: **Quick Share**, **Full Share**, the capsule and its page, and **Share a Link** for a Livo Curator with OneDrive.
 
 ## The older tools
 
-Livo's family-folder tools are still in the app for anyone who already uses them, under [Curator Tools](https://livoenterprises.com/guide/curator.html). They let each family member keep a **Livo Family Share** folder in their own OneDrive, shared view-only with the rest of the family, with **Share to Family** in the share sheet. We are not building on them, and we do not suggest them to new families.
+Livo's family-folder tools are still in the app for a Livo Curator who already uses them, under [Curator Tools](https://livoenterprises.com/guide/curator.html); they need a Microsoft sign-in. They let each family member keep a **Livo Family Share** folder in their own OneDrive, shared view-only with the rest of the family, with **Share to Family** in the share sheet. We are not building on them, and we do not suggest them to new families.
 
 ## Clearing your folder
 

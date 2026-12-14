@@ -1,55 +1,47 @@
 ---
 title: Free, and Livo Curator
 description: Exactly what is free in Livo, what the one purchase (Livo Curator) adds, and the rules that hold either way.
-version: 10
-updated: 2026-12-13
+version: 11
+updated: 2026-12-14
 order: 19
 app: guide
 screen: plus
-lede: Livo is free. Livo Curator is one purchase, made once, for the person who keeps the family's archive. It was called Livo Plus until December 2026.
+lede: Livo is free for everyone, and that includes making gifts and sharing Memories. Livo Curator is one purchase, made once, for the person who keeps the family's archive. It was called Livo Plus until December 2026.
 ---
 
-## Free
+## Free: every Livo User
 
-Everything you need to enjoy your photos and pass Memories on:
+A Livo User is anyone who has Livo, and it costs nothing. Everything you need to enjoy your photos and pass Memories on is here:
 
 - Bring in your Camera Roll.
 - The Gallery, Filter and Search.
-- Open, tag and describe photos: people, places, tags and a story. Name the Faces.
-- Make, edit and share Memories: as a video, as a page anyone can open, or as the photos.
+- Open, tag and describe photos: people, places, tags and a story. [Name the Faces](/guide/naming-the-faces.html) from a Moment, or from the Gallery's **≡** menu.
+- Make and edit Memories, and share them: **Quick Share** (a page anyone can open), **Full Share** (the page and the original files), as a video, or as the photos. See [Sending to someone](/guide/sending-to-someone.html).
+- **Make a Gift**: the dedication and video, the gift book, the collage poster, print-size photos with the names, and **Order prints**. See [Making a gift](/guide/making-a-gift.html).
+- Edit Photo, Rotate, **Stitch** videos together, **Edit Segments** and **Save Frame as Photo**.
 - Memory Lane and Events.
 - Receive a Time Capsule someone sends you, keep it in one storage location, have it checked, and pass it on as a file.
 - Backup & Restore, to the phone and to a folder in Files.
 - Trash, Settings, the Guide, and Ask an AI about Livo.
 
-There is no limit on how many photos or Memories you have. A video you share from free Livo ends with "Made with Livo".
+There is no limit on how many photos, Memories or gifts you have. Every video Livo makes ends with "Made with Livo", whoever made it.
 
 ## Livo Curator
 
-One purchase, made once. Not a subscription. It adds:
+One purchase, made once. Not a subscription. A Livo Curator can do everything a Livo User can, and adds what the person who builds and keeps the family's archive needs:
 
-**For the family's archive**
-
-- **Review Memories**: Livo makes a Memory for every Moment, then takes you through them one at a time to shape, name, describe and finish. See [Curator Tools and the review](/guide/curator.html).
-- **Sealing Time Capsules** from your own Memories, each Memory in its own capsule, and a second and later storage location (up to five).
+- **Review Memories** and **Make Memories for New Moments**: Livo makes a Memory for every Moment, then takes you through them one at a time to shape, name, describe and finish. See [Curator Tools and the review](/guide/curator.html).
+- **Sealing Time Capsules** from your own Memories, each in its own capsule, and a second and later storage location (up to five). **Share with Livo** in a Memory's Share menu seals the Memory and sends the capsule.
 - **Curator Tools**: Scan Prints, Similar Shots, Duplicate Check, Fix Dates from File Names, Find Missing Photos and Read Apple's Keywords and Ratings.
-- **Select Moments** in the Gallery, and the extra Filter switches (Hide Thumbs Down, To Review, In a Memory, In a Capsule and more).
+- **Select Moments** in the Gallery, the full selection bar, and the extra Filter switches (Hide Thumbs Down, To Review, In a Memory, In a Capsule and more).
 - **Buckets**: moving photos onto a hidden shelf. Opening a Bucket and taking photos out is free.
-- **OneDrive**, once you sign in to a OneDrive account: Add from OneDrive, copies of backups and capsules in your own OneDrive, and Share a Link.
+- **Anything that signs in to Microsoft**: Add from OneDrive, copies of backups and capsules in your own OneDrive, Share a Link, and Family Share. A Livo User can still use the OneDrive app on the phone and send things through the Files app; what needs Livo Curator is signing in to OneDrive inside Livo.
 
-**For giving**
-
-- **Make a Gift**: a book, a poster, or prints with names. See [Making a gift](/guide/making-a-gift.html).
-- **Order prints** from Memory Lane. See [Order prints](/guide/order-prints.html).
-- **Share with Livo**, which seals a Memory and sends the capsule.
-
-**For creating**
-
-- **Stitch videos** together, save a frame of a video as a photo, and edit a video's segments.
+When a Livo User sends a Memory to the family's Curator as a **Full Share**, the Curator can bring it in and seal it as a capsule. See [Sending to someone](/guide/sending-to-someone.html).
 
 ## Buying, and getting it back
 
-Tap anything marked with a lock. Livo shows what it is, what you can do without buying, and the price from the App Store. In Settings, **What's free, and what Livo Curator adds** shows the same list, and **Restore Purchases** brings the purchase back on a new phone.
+Tap anything marked with a lock. Livo shows what Livo Curator adds, what you can do without buying, and the price from the App Store. A few Curator-only choices, such as Share with Livo, are simply not shown to a Livo User. In Settings, **What's free, and what Livo Curator adds** shows the same list, and **Restore Purchases** brings the purchase back on a new phone.
 
 ## The rules, either way
 

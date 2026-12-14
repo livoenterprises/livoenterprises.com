@@ -1,20 +1,16 @@
 # Settings and Livo Curator
 
-*Guide topic 25 · version 12 · updated 2026-12-13 · https://livoenterprises.com/guide/settings-and-your-look.html*
+*Guide topic 25 · version 13 · updated 2026-12-14 · https://livoenterprises.com/guide/settings-and-your-look.html*
 
 Settings is short on purpose. Most of what you need day to day is under Organize.
 
 ## Your name
 
-[Settings › Your Name](https://livoenterprises.com/go/settings/your-name) is the name stamped on the Time Capsules you seal, signed on the stories you write, and filled in as "From" when you make a gift. It also makes you a Person in your People list, marked "This is Me".
+[Settings › Your Name](https://livoenterprises.com/go/settings/your-name) is the name stamped on the Time Capsules you seal and filled in as "From" when you make a gift. It also makes you a Person in your People list, marked "This is Me".
 
 ## Your look
 
-[Settings › Appearance](https://livoenterprises.com/go/settings/appearance) offers five palettes: **Charcoal** (the darkest), **Slate** and **Spring** (dark, with white lettering), **Daylight** (a warm off-white page with dark lettering and a teal accent, for daytime and for anyone who finds dark screens hard to read) and **Evening** (deep teal with cream, the look Livo starts with). Photos are always shown on black whichever you choose.
-
-## Story Display
-
-**Show Names Instead of "I"** changes how a story reads on screen only; the story you wrote is never rewritten.
+[Settings › Appearance](https://livoenterprises.com/go/settings/appearance) offers five palettes: **Charcoal** (the darkest), **Slate** (medium, a warm dark grey), **Spring** (light, a soft pastel yellow with dark lettering), **Daylight** (a warm off-white page with dark lettering and a teal accent, for daytime and for anyone who finds dark screens hard to read) and **Evening** (deep teal with cream, the look Livo starts with). Photos are always shown on black whichever you choose.
 
 ## Livo Curator is the one switch
 
@@ -30,4 +26,4 @@ There is no Curator switch in Settings. With Livo Curator, the Curator Tools in 
 
 ## What is free
 
-Livo is free, with no count of photos, Memories, capsules or gifts. **Livo Curator** is the one purchase: it adds the gift book, poster and print-size photos with names, Order prints, Give it again, gift videos without the "with Livo" line, Stitch videos, Edit Segments, Save Frame as Photo, and Curator Tools. It never takes anything away, and nothing you have made is ever locked. The whole list: [Free, and Livo Curator](https://livoenterprises.com/guide/livo-and-livo-plus.html).
+Livo is free, with no count of photos, Memories or gifts, and it includes making gifts, Order prints, Stitch, Edit Segments, Save Frame, Name the Faces, Quick Share and Full Share. **Livo Curator** is the one purchase, for the person who keeps the family's archive: Review Memories, sealing capsules and more storage locations, Curator Tools, Buckets, and everything that signs in to Microsoft. It never takes anything away, and nothing you have made is ever locked. The whole list: [Free, and Livo Curator](https://livoenterprises.com/guide/livo-and-livo-plus.html).

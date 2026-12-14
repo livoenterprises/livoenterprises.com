@@ -1,12 +1,12 @@
 # Naming the faces
 
-*Guide topic 6 · version 4 · updated 2026-11-10 · https://livoenterprises.com/guide/naming-the-faces.html*
+*Guide topic 6 · version 5 · updated 2026-12-14 · https://livoenterprises.com/guide/naming-the-faces.html*
 
 Livo finds the faces; you say who they are. It never guesses a name.
 
 ## Opening it
 
-[Open the Gallery](https://livoenterprises.com/go/gallery), pick a Moment, and tap the **face icon** beside the date. Livo finds the faces in that Moment's photos (the first time takes a moment) and shows each one as a small chip, in the order the photos were taken.
+[Open the Gallery](https://livoenterprises.com/go/gallery), pick a Moment, and tap the **face icon** beside the date. You can also open **Name the Faces** from the Gallery's **≡** menu, which works on the photos showing now. It is free for everyone. Livo finds the faces in that Moment's photos (the first time takes a moment) and shows each one as a small chip, in the order the photos were taken.
 
 ## Name, then tap
 

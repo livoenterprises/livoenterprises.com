@@ -29,7 +29,7 @@ for iPhone · free · coming to the App Store
 
 ### LivoCapsule
 
-Free, for making memories your family can keep for generations: gather the photos the way you already do, tell what happened, and share it with a link or a page anyone can open. Everything is plain files you own. With [Livo Curator](https://livoenterprises.com/livocapsule.html#plus), one purchase, for the printed gift and for the person who keeps the whole family’s photos.
+Free, for making memories your family can keep for generations: gather the photos the way you already do, tell what happened, and share it with a link or a page anyone can open. Everything is plain files you own. With [Livo Curator](https://livoenterprises.com/livocapsule.html#plus), one purchase, for the person who keeps the whole family’s photos and seals them into capsules.
 
 [See how it works](https://livoenterprises.com/livocapsule.html) [All products →](https://livoenterprises.com/products.html)
 
@@ -132,7 +132,7 @@ Every Livo product is held to the same [two promises](https://livoenterprises.co
 
 for iPhone · free · coming to the App Store
 
-For the one person who keeps a family’s photos. Gather them the way you already work, name the people, tell what happened, and make memories to hand on for generations: a link or a page the family only has to tap, a video with the story and your voice, and a capsule of plain files that you own and that opens in any browser. Like the time capsule it’s named for, it’s made to be kept and opened generations later. Free, with no limits; [Livo Curator](https://livoenterprises.com/livocapsule.html#plus), a one-time purchase, adds the gift book, poster and prints, and Curator, the tools for the person who keeps the family’s photos.
+For the one person who keeps a family’s photos. Gather them the way you already work, name the people, tell what happened, and make memories to hand on for generations: a link or a page the family only has to tap, a video with the story and your voice, and a capsule of plain files that you own and that opens in any browser. Like the time capsule it’s named for, it’s made to be kept and opened generations later. Free, with no limits; [Livo Curator](https://livoenterprises.com/livocapsule.html#plus), a one-time purchase, adds sealing, Review Memories, OneDrive and the Curator tools for the person who keeps the family’s photos.
 
 [See how it works](https://livoenterprises.com/livocapsule.html) Email to express your interest (support@livoenterprises.com)
 
@@ -229,51 +229,37 @@ START HERE…htmlopens in any browser: the Memory, its people, places and storie
 
 ### Free, and Livo Curator
 
-LivoCapsule is one app with one optional purchase. Livo is free, with no limits, and for most families it is the whole thing. Livo Curator is a single one-time purchase that adds three kinds of thing: the printed and finished forms of a gift, tools for creating, and Curator, the tools for the one person who keeps the whole family’s photos.
+LivoCapsule is one app with one optional purchase. Livo is free, with no limits, and for most families it is the whole thing: everyone who has it is a Livo User and can enjoy photos, make Memories and gifts, and pass them along. Livo Curator is a single one-time purchase for the Curator, the one person who keeps the whole family’s photos and seals them into Time Capsules.
 
-#### Free, forever
+#### Free, for every Livo User
 
-Everything you need to name your photos, make something from them, keep it safe and pass it on. No account, no sign-in, no counts.
+Everything you need to name your photos, make something from them and give it. No account, no sign-in, no counts.
 
 - Bring in your photos and videos from the Camera Roll and iCloud Photos, with the duplicate clean-up. Your photos stay where they are.
 - Moments, the Gallery, Filter and Livo Search: by a name, a place, an event, a date, or words Livo has read on screenshots and saved pictures.
-- Tag the Moment and Name the Faces: who is in a day’s photos, what the event was, where it happened; the faces one by one, with the photo peek.
-- People, Places and Events. Each has a picture of its own; tap one to find everything about it across your photos, Memories and Time Capsules. A birthday on a person is what makes “Emma’s 5th birthday” searchable.
+- Tag the Moment and Name the Faces: who is in a day’s photos, what the event was, where it happened; the faces one by one, with the photo peek. Livo finds the faces; you say who they are.
+- People, Places and Events. Each has a picture of its own; tap one to find everything about it across your photos, Memories and Time Capsules.
 - Stories and tags, written into the photo files themselves.
-- Edit Photo and Rotate: crop and adjust a photo, and turn it. Edit Photo always saves a copy.
+- Edit Photo, Rotate, Edit Segments, Stitch videos and Save Frame as Photo.
 - Memories, as many as you like, with narration in your own voice; Scrapbook and Collage pages; Share as Video for anyone, anywhere.
-- Time Capsules: seal, keep copies in iCloud Drive or any folder in Files, the weekly checks and repairs, Keepsakes, Bring in, Export, Share with Livo. The page inside opens in any browser.
-- Make a Gift: the dedication, the video Livo makes for you (with a small “with Livo” line), the whole sealed gift, the folder of photos for a frame or a TV, plain print-size photos, and sending by AirDrop, Messages, Mail or Files.
-- Share a Memory by a link or as a single page that opens in any browser: the family taps, and that is all. Family comments you add stay under the story.
-- Receiving, always: opening a capsule or a gift someone sent, Watch, Add to My Livo, Save to Photos as an album. Nobody buys anything to receive what you made.
-- Backup & Restore to the phone and to Files or iCloud Drive; Activity, what Livo is doing in the background; the Trash; the Guide; all five palettes.
+- Make a Gift: the dedication, the video Livo makes for you, the whole sealed gift, the folder of photos for a frame or a TV, the 8×8 gift book, the 16×20 collage poster, print-size photos with the names, and Order prints.
+- Quick Share: a Memory as one page that opens in any browser, with the names and story, the size of the pictures and the seconds of video your choice, and buttons that bring the family’s memories back to you. Full Share: that page and a zip of the original files, in one share.
+- Receiving, always: opening a capsule or a gift someone sent, keeping it in a storage location, having it checked, and passing it on as a file. Nobody buys anything to receive what you made.
+- Backup & Restore to the phone and to Files or iCloud Drive; Activity; the Trash; the Guide; all five palettes.
+
+A video Livo makes ends with “Made with Livo”, for everyone.
 
 #### Livo Curator, one purchase
 
-Made once, shared with your Apple family, never a subscription. It adds three kinds of thing.
+Made once, shared with your Apple family, never a subscription. A Livo Curator can do everything a Livo User can, and adds the tools for the one person who keeps thirty years of everyone’s photos.
 
-For giving — the finished forms of a gift, for the people who like something in the hand or on the wall.
-
-- The gift book: an 8×8 PDF with the dedication on the cover, a page per photo with the names under each, the people at the back; plus the pages as pictures for print services that want images. Sealed into the gift, so whoever receives it can print it too.
-- The collage poster, 16×20, for a frame or a canvas.
-- Print-size photos with the names strip: “Anna and Laurie · November 2019” under each, so nobody writes on the back.
-- Order prints: a book from any Memories and pages, in your order.
-- Give it again: every delivery choice for a gift you already made.
-- Gift videos without the “with Livo” line.
-
-For creating — three things Photos cannot do, nice when making and not needed to name, seal or give.
-
-- Edit Segments: cut a long recording, a transferred videotape or an hour of a party, into pieces, each dated so it lands in the Moment of its own day.
-- Stitch videos: several clips joined into one, in your order, for a Memory or a gift.
-- Save Frame as Photo: a still from any moment of a video, as a photo of its own.
-
-For the family’s archive (Curator) — for the one person who keeps thirty years of everyone’s photos.
-
+- Review Memories and Make Memories for New Moments: Livo makes a Memory for every Moment, then takes you through them one at a time.
+- Sealing Time Capsules, each Memory in its own capsule, with a second and later storage location (up to five), and Share with Livo, which seals a Memory and sends the capsule. A Livo User’s Full Share is what a Curator brings in to seal.
 - Scan Prints: the shoebox in, with the camera, a stack at a time, named as you go.
-- OneDrive: photos from OneDrive folders brought in through a catalog where you tick the folders; backups and a copy of every capsule kept in your own OneDrive; capsules sent as links.
-- Buckets: a shelf for photos you want out of sight but not gone — the thirty near-identical shots of a burst, the photos from a past relationship you are not ready to see every day but would not delete forever, the paperwork photographed for a form. They leave the Gallery and search, and come back with a tap.
-- the full selection bar: browsing and triage for a very large library.
-- Reference and Saved-image Kinds, thumbs-down, Picks and To Review.
+- OneDrive, everything that signs in to Microsoft: photos from OneDrive folders brought in through a catalog where you tick the folders; backups and a copy of every capsule kept in your own OneDrive; capsules and Memories sent as links.
+- Buckets: a shelf for photos you want out of sight but not gone — the thirty near-identical shots of a burst, the paperwork photographed for a form. They leave the Gallery and search, and come back with a tap.
+- The other Curator Tools: Similar Shots, Duplicate Check, Fix Dates from File Names, Find Missing Photos, Read Apple’s Keywords and Ratings.
+- The full selection bar and Select Moments, for a very large library, with Reference and Saved-image Kinds, thumbs-down, Picks and To Review.
 - Media Sources, Where my photos are, Send to Photos, and Check a backup drive, which proves a mirror of your photos on an external drive is complete.
 
 #### Who Curator is for
@@ -298,11 +284,11 @@ At eight hundred photos, Moments and People are enough. At twenty thousand you w
 
 The job
 
-Most of all, Curator is for the person who has decided this is a project. They’ll spend evenings on it for months. Everyone knows they’re the one to send photos to, and the one who’ll have the answer when someone asks “do we have a picture of Grandpa in uniform?” That person wants tools, not simplicity, and is glad to pay once for them. Free Livo is for the photos on your phone. Curator is for the person who has become the keeper of everyone’s.
+Most of all, Curator is for the person who has decided this is a project. They’ll spend evenings on it for months. Everyone knows they’re the one to send photos to, and the one who’ll have the answer when someone asks “do we have a picture of Grandpa in uniform?” That person wants tools, not simplicity, and is glad to pay once for them. Livo is for the photos on your phone. Curator is for the person who has become the keeper of everyone’s.
 
 ### Buying it
 
-Livo is free, with no count of photos, Memories, capsules or gifts. Livo Curator is one purchase: no subscription, no trial that expires, and it supports Apple’s Family Sharing, so one purchase covers your family’s devices. Nothing you have made is ever locked: with or without Livo Curator, everything you have already made stays yours to see, edit and export, and the tools Curator made (Buckets, OneDrive copies) stay readable when Curator is off.
+Livo is free, with no count of photos, Memories or gifts. Livo Curator is one purchase: no subscription, no trial that expires, and it supports Apple’s Family Sharing, so one purchase covers your family’s devices. Nothing you have made is ever locked: with or without Livo Curator, everything you have already made stays yours to see, edit and export, and the tools Curator made (Buckets, OneDrive copies) stay readable when Curator is off.
 
 Coming to the App Store Email to express your interest (support@livoenterprises.com)
 

@@ -1,6 +1,6 @@
 # Getting started
 
-*Guide topic 1 · version 8 · updated 2026-12-13 · https://livoenterprises.com/guide/getting-started.html*
+*Guide topic 1 · version 9 · updated 2026-12-14 · https://livoenterprises.com/guide/getting-started.html*
 
 Most of your photos don't need to be passed on. Livo helps you gather the ones that matter and pass them on.
 
@@ -8,9 +8,9 @@ We take thousands of photos, and most of them don't need to outlast us. Deciding
 
 ## Two ways to use Livo
 
-**Livo User.** Everyone starts here, and it costs nothing. You can bring in your photos, make and share Memories, name the people and places, search, and try the demo. If someone sends you a capsule, you can open it, keep it, have it checked, and pass it on.
+**Livo User.** Everyone starts here, and it costs nothing. You can bring in your photos, make and share Memories, make gifts, name the people and places, search, and try the demo. If someone sends you a capsule, you can open it, keep it, have it checked, and pass it on.
 
-**Livo Curator.** One purchase, made once, for the person who builds the archive. It adds Review Memories, sealing your own Memories into capsules, more places to keep them, and the Curator Tools. A Livo Curator can do everything a Livo User can. See [Free, and Livo Curator](https://livoenterprises.com/guide/livo-and-livo-plus.html).
+**Livo Curator.** One purchase, made once, for the person who builds the archive. It adds Review Memories, sealing your own Memories into capsules, more places to keep them, the Curator Tools, and everything that signs in to Microsoft. A Livo Curator can do everything a Livo User can. See [Free, and Livo Curator](https://livoenterprises.com/guide/livo-and-livo-plus.html).
 
 Steps marked **(Livo Curator)** need the purchase. Every other step is for everyone.
 
@@ -40,7 +40,7 @@ Tap **Select**, tick the photos of one day or one occasion, and tap **Make a Mem
 
 ### 5. Share it
 
-Open the Memory and tap **Share**: as a video, as a page anyone can open, or as the photos themselves. See [Sending to someone](https://livoenterprises.com/guide/sending-to-someone.html).
+Open the Memory and tap **Share**: as a Quick Share page, a Full Share (the page and the original files), a video, or the photos themselves. See [Sending to someone](https://livoenterprises.com/guide/sending-to-someone.html).
 
 ## If someone sent you a capsule (everyone)
 

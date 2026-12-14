@@ -1,6 +1,6 @@
 # Memory Lane
 
-*Guide topic 11 · version 7 · updated 2026-12-13 · https://livoenterprises.com/guide/memory-lane.html*
+*Guide topic 11 · version 8 · updated 2026-12-14 · https://livoenterprises.com/guide/memory-lane.html*
 
 Memory Lane is where your Memories live: a grid of pictures, newest year first. Tap one to open it.
 
@@ -19,7 +19,7 @@ Small marks on a picture tell you where the Memory stands: an **hourglass** (sti
 Above the grid, from left to right:
 
 - **New Memory** (sparkles) tells you how to make one and takes you to the Gallery. See [Making a Memory](https://livoenterprises.com/guide/making-a-memory.html).
-- **Book** orders a printed book from your Memories (Livo Curator). See [Order prints](https://livoenterprises.com/guide/order-prints.html).
+- **Book** orders a printed book from your Memories. See [Order prints](https://livoenterprises.com/guide/order-prints.html).
 - **The shield with a number** (Livo Curator) seals every finished Memory that is new or changed, each in its own Time Capsule. The number is how many are waiting.
 - **Review** (the checklist) opens Review Memories (Livo Curator). See [Curator Tools and the review](https://livoenterprises.com/guide/curator.html).
 - **Select** lets you tick several Memories. A bar at the bottom then offers **Combine**, **Event**, **Finished** and **Trash**.
@@ -38,12 +38,12 @@ At the top of the screen, the **Filter** button narrows Memory Lane to the Memor
 
 ## The Share menu
 
+- **Make a Gift…** makes a book, a poster or prints. See [Making a gift](https://livoenterprises.com/guide/making-a-gift.html).
+- **Quick Share (a page)…** makes one page anyone can open in a browser, with the size of the pictures and the seconds of video your choice.
+- **Full Share (page and original files)…** sends that page and a zip of the full-size photos and videos together.
 - **Share as Video** makes a video of the photos with the music and your narration.
-- **Share as a Page…** makes a page anyone can open in a browser.
 - **Share the Photos**, **Send to Photos…** and **Send as a Photos Album…** send the photos themselves.
-- **Share with Livo** seals the Memory in a Time Capsule and sends that, for someone who also uses Livo (Livo Curator).
-- **Make a Gift…** makes a book, a poster or prints (Livo Curator). See [Making a gift](https://livoenterprises.com/guide/making-a-gift.html).
-- **Share a Link…** appears only with Livo Curator and a OneDrive account signed in.
+- With Livo Curator you also see **Share with Livo**, which seals the Memory in a Time Capsule and sends that for someone who also uses Livo, and, with a OneDrive account signed in, **Share a Link…**.
 
 See [Sending to someone](https://livoenterprises.com/guide/sending-to-someone.html) for which to choose.
 

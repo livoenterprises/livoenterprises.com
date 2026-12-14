@@ -17,7 +17,7 @@ Read https://livoenterprises.com/ai/00-instructions.md first (the rules and a ma
 - [Making a Memory](https://livoenterprises.com/ai/making-a-memory.md): Making a Memory from photos you select, the editor, Edit Photos, narration, music, and Memories that Livo makes for you.
 - [Memory Lane](https://livoenterprises.com/ai/memory-lane.md): Your Memories as a grid by year, opening and sharing a Memory, selecting several, the Review, and sealing what is new.
 - [Time Capsules](https://livoenterprises.com/ai/time-capsules-and-the-vault.md): Sealing Memories into a Time Capsule, what is inside one, where copies go, and how anyone can open it, with or without Livo.
-- [Sending to someone](https://livoenterprises.com/ai/sending-to-someone.md): Sharing a Memory by a link or a page the family only has to tap, sending a Time Capsule, and what happens when you receive a capsule or a gift.
+- [Sending to someone](https://livoenterprises.com/ai/sending-to-someone.md): Sharing a Memory as a page the family only has to tap (Quick Share), with the original files (Full Share), or as a video; sending a Time Capsule; and receiving one.
 - [Making a gift](https://livoenterprises.com/ai/making-a-gift.md): Turning a Memory into a gift - a dedication, a video Livo makes for you, and every way to hand it over - and what the person receives.
 - [Order prints](https://livoenterprises.com/ai/order-prints.md): Print-size photos, the gift book, a poster, and a book made from any Memories and pages in your order, ready for a print service or your own printer.
 - [Keeping capsules safe](https://livoenterprises.com/ai/keeping-capsules-safe.md): How Livo keeps at least two copies of every Time Capsule, checks them, and tells you while a problem can still be fixed.

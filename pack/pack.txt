@@ -1,6 +1,6 @@
-version: 20
-built: 2026-12-13
-livo_build: 20261214_1300_ScreenshotsLeftOutOfAutoMemories
+version: 21
+built: 2026-12-14
+livo_build: 20261214_1800_ShareScanFile
 guide_url: https://livoenterprises.com/guide/
 pack_url: https://livoenterprises.com/livo-guide-pack.md
 site_url: https://livoenterprises.com
