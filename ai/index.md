@@ -5,7 +5,7 @@ Read https://livoenterprises.com/ai/00-instructions.md first (the rules and a ma
 
 ## Topics
 
-- [Getting started](https://livoenterprises.com/ai/getting-started.md): The steps on Livo's Getting Started list, and the quickest way to your first Memory.
+- [Getting started](https://livoenterprises.com/ai/getting-started.md): What Livo is for, who does what, and the steps on Livo's Getting Started list.
 - [Where things are](https://livoenterprises.com/ai/where-things-are.md): The Gallery, Memory Lane, Capsules, Search and the book (Organize), in one page.
 - [Bringing in your photos](https://livoenterprises.com/ai/bringing-in-your-photos.md): Importing from the Camera Roll and iCloud Photos, what Livo keeps, the badge on the ≡ menu, and the other ways photos arrive.
 - [Moments and the Gallery](https://livoenterprises.com/ai/moments-and-the-gallery.md): Opening a photo, selecting photos, the Gallery menu, the scroll handle, and what a Moment is.

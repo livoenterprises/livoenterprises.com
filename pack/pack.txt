@@ -1,6 +1,6 @@
-version: 19
+version: 20
 built: 2026-12-13
-livo_build: 20261214_1200_DarkPaletteButtonContrast
+livo_build: 20261214_1300_ScreenshotsLeftOutOfAutoMemories
 guide_url: https://livoenterprises.com/guide/
 pack_url: https://livoenterprises.com/livo-guide-pack.md
 site_url: https://livoenterprises.com

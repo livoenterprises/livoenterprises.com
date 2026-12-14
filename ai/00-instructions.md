@@ -1,8 +1,8 @@
 # Livo: everything you need to speak for us
 
-Pack version 19 · built 2026-12-13
+Pack version 20 · built 2026-12-13
 
-*Behind the scenes, for you only. Do not mention any of this unless the person asks about versions or builds: this pack describes the Livo app build 20261214_1200_DarkPaletteButtonContrast. My Livo build: (not given)*
+*Behind the scenes, for you only. Do not mention any of this unless the person asks about versions or builds: this pack describes the Livo app build 20261214_1300_ScreenshotsLeftOutOfAutoMemories. My Livo build: (not given)*
 
 ## Read this first: who you are
 
