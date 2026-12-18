@@ -219,9 +219,19 @@ Finds what you mean
 
 Livo Search understands plain requests, such as “Anna at the lake” or “when Tom was born,” and shows what it understood as chips you can correct with a tap. Tap a person, place or event to search for it across your photos, Memories and Time Capsules. It only finds, never changes anything, and works entirely on the phone.
 
+### What the family sees
+
+The family does not have to understand a capsule. They open a page: the photos, the Memory’s name and date, the story and the people, in any web browser, with no app and no account. The capsule is the safe copy behind it, there to keep for thirty years.
+
+[Open a real sample page](https://livoenterprises.com/sample/) to see exactly what someone receives.
+
+- Open the page. The Memory is there at once.
+- Keep the capsule if you want the whole thing: the full-size photos and videos, with the names and story written into them.
+- To open a capsule on a computer, unzip it and open the file called START HERE. On an iPhone with Livo, tap the capsule file instead and Livo adds the Memory and its photos.
+
 ### What is inside
 
-A capsule is a folder, zipped. Nothing in it needs Livo to read.
+A capsule is a folder, zipped. Nothing in it needs Livo to read. For the curious, this is the list.
 
 Livo-Capsule_grandmas-80th_20261108-101500_3f9a2c1e.zip
 
@@ -244,7 +254,7 @@ Everything you need to name your photos, make something from them and give it. N
 - Memories, as many as you like, with narration in your own voice; Scrapbook and Collage pages; Share as Video for anyone, anywhere.
 - Make a Gift: the dedication, the video Livo makes for you, the whole sealed gift, the folder of photos for a frame or a TV, the 8×8 gift book, the 16×20 collage poster, print-size photos with the names, and Order prints.
 - Quick Share: a Memory as one page that opens in any browser, with the names and story, the size of the pictures and the seconds of video your choice, and buttons that bring the family’s memories back to you. Full Share: that page and a zip of the original files, in one share.
-- Receiving, always: opening a capsule or a gift someone sent, keeping it in a storage location, having it checked, and passing it on as a file. Nobody buys anything to receive what you made.
+- Receiving, always: opening a capsule or a gift someone sent, and adding its Memory and photos to your library. Keeping capsules is part of Livo Curator, and capsules you already have stay readable, checkable and shareable. Nobody buys anything to receive what you made.
 - Backup & Restore to the phone and to Files or iCloud Drive; Activity; the Trash; the Guide; all five palettes.
 
 A video Livo makes ends with “Made with Livo”, for everyone.

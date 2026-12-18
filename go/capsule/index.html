@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<!-- HAND-WRITTEN, from tools/build_gocapsule.py (the capsule link page). Edit this page directly; tools/build_go.py does not touch it. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A Livo Time Capsule was sent to you — Livo Enterprises</title>
+  <meta name="description" content="Download a Livo Time Capsule someone sent you, and what to do with it.">
+  <link rel="canonical" href="https://livoenterprises.com/go/capsule">
+  <meta property="og:site_name" content="Livo Enterprises">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="A Livo Time Capsule was sent to you — Livo Enterprises">
+  <meta property="og:description" content="Download a Livo Time Capsule someone sent you, and what to do with it.">
+  <meta property="og:url" content="https://livoenterprises.com/go/capsule">
+  <meta property="og:image" content="https://livoenterprises.com/assets/social-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/style.css?v=9">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="wordmark" href="/" style="display:inline-flex;align-items:center;gap:0.55rem"><img src="/assets/livo-enterprises-mark.svg" alt="" width="26" height="26" style="display:block;flex:none">Livo Enterprises</a>
+    <nav class="site" aria-label="Site">
+      <a href="/products.html">Products</a>
+      <a href="/about.html">About</a>
+      <a href="/blog/">Notes</a>
+      <a href="/support.html">Support</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero"><div class="inner">
+    <p class="small"><a href="/livocapsule.html">&larr; About Livo</a></p>
+    <h1>A Livo Time Capsule was sent to you</h1>
+    <p class="lede">A Memory, packed so anyone can open it, now or in thirty years.</p>
+  </div></section>
+  <div class="wrap">
+    <div id="cap-has" hidden>
+      <p><strong id="cap-name">A Livo Time Capsule</strong> was sent to you. A Time Capsule is a Memory (photos, videos, names and a story) packed into one file that is meant to last.</p>
+      <p><a id="cap-btn" class="btn" href="#" rel="noopener noreferrer">Download the capsule</a></p>
+      <p class="small">The button opens the capsule in OneDrive. Tap or click OneDrive&rsquo;s own <strong>Download</strong> button there. You should not need a Microsoft account to download it.</p>
+    </div>
+    <div id="cap-none" hidden>
+      <p>This page opens from a link someone sent you with a Livo Time Capsule. This copy has no capsule link in it, so ask them to send it again.</p>
+    </div>
+
+    <h2>What to do with it</h2>
+    <h3>On an iPhone with Livo</h3>
+    <p>Open this same link on the iPhone: Livo opens, shows what you were sent and asks before it adds anything. Nothing is added until you choose <strong>Add to My Livo</strong>. Livo is free to download from the App Store.</p>
+    <h3>On a computer, or any phone without Livo</h3>
+    <ol>
+      <li>Download the file. It ends in <code>.livocapsule</code>, which is a zip file.</li>
+      <li>If your computer does not open it, change the end of its name from <code>.livocapsule</code> to <code>.zip</code>, then unzip it.</li>
+      <li>Open the file called <strong>START HERE - open with any web browser.html</strong>. The whole Memory is there: the photos, the names, the story and the people. No app and no account.</li>
+      <li>Keep the file somewhere safe. It is a complete copy of the Memory, and the folder inside holds the full-size photos and videos.</li>
+    </ol>
+    <p><a href="/sample/">See a sample of what is inside</a> &middot; <a href="/livocapsule.html">About Livo</a></p>
+    <p class="small">The link to the capsule is kept after the # in this page&rsquo;s address, so it is never sent to this website and nothing about you is recorded. The capsule is on the sender&rsquo;s OneDrive; if they stop sharing it, the download stops working, so save a copy if you want to keep it.</p>
+    <script>
+    (function(){
+      function show(id,on){var e=document.getElementById(id); if(e) e.hidden=!on;}
+      try{
+        var f=(location.hash||"").replace(/^#/,""), q={};
+        f.split("&").forEach(function(p){var i=p.indexOf("="); if(i>0) q[p.slice(0,i)]=p.slice(i+1);});
+        var b=(q.u||"").replace(/-/g,"+").replace(/_/g,"/"); while(b.length%4) b+="=";
+        var link=atob(b), url=new URL(link), host=url.hostname.toLowerCase();
+        var ok=["1drv.ms","onedrive.live.com","onedrive.com","live.com","sharepoint.com"].some(function(h){return host===h||host.endsWith("."+h);});
+        if(url.protocol!=="https:"||!ok) throw 0;
+        var name=""; try{name=decodeURIComponent(q.n||"");}catch(e){}
+        if(name) document.getElementById("cap-name").textContent="\u201C"+name+"\u201D";
+        document.getElementById("cap-btn").href=url.href;
+        show("cap-has",true);
+      }catch(e){show("cap-none",true);}
+    })();
+    </script>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>&copy; 2026 Livo Enterprises LLC &middot; Technology for living well</span>
+    <span><a href="/guide/">Guide</a> &nbsp; <a href="/support.html">Support</a> &nbsp; <a href="/privacy.html">Privacy</a> &nbsp; <a href="/feed.xml">RSS</a> &nbsp; <a href="mailto:support@livoenterprises.com">Contact</a></span>
+  </div>
+</footer>
+</body>
+</html>

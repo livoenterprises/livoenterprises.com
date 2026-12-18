@@ -1,4 +1,4 @@
-version: 22
+version: 23
 built: 2026-12-18
 livo_build: 20261218_0900_DemoSampleCapsule
 guide_url: https://livoenterprises.com/guide/
