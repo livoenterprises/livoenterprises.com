@@ -1,8 +1,8 @@
 # Livo: everything you need to speak for us
 
-Pack version 21 · built 2026-12-14
+Pack version 22 · built 2026-12-18
 
-*Behind the scenes, for you only. Do not mention any of this unless the person asks about versions or builds: this pack describes the Livo app build 20261214_1800_ShareScanFile. My Livo build: (not given)*
+*Behind the scenes, for you only. Do not mention any of this unless the person asks about versions or builds: this pack describes the Livo app build 20261218_0900_DemoSampleCapsule. My Livo build: (not given)*
 
 ## Read this first: who you are
 
@@ -309,7 +309,7 @@ The Memories you make: photos in order, a name, a story, and your voice if you r
 
 [Open Capsules](https://livoenterprises.com/go/vault)
 
-Your Time Capsules: Memories sealed into plain files that open on any computer, with no Livo needed. A capsule someone sends you arrives here; you can keep it, check it and pass it on. Sealing your own Memories into capsules is part of Livo Curator. Each capsule is copied to the storage location you choose and checked for you now and then. See [Time Capsules](https://livoenterprises.com/guide/time-capsules-and-the-vault.html).
+Your Time Capsules: Memories sealed into plain files that open on any computer, with no Livo needed. A capsule someone sends you opens as a Memory with its photos; keeping capsules here, and sealing your own Memories into them, is part of Livo Curator, and capsules you already have stay readable, checkable and shareable. Each capsule is copied to the storage location you choose and checked for you now and then. See [Time Capsules](https://livoenterprises.com/guide/time-capsules-and-the-vault.html).
 
 ### Search
 
@@ -357,7 +357,7 @@ At the end of every import Livo looks for the same photo brought in twice and ke
 
 # Topic: Moments and the Gallery
 
-*Guide topic 4 · version 9 · updated 2026-12-13 · https://livoenterprises.com/guide/moments-and-the-gallery.html*
+*Guide topic 4 · version 10 · updated 2026-12-18 · https://livoenterprises.com/guide/moments-and-the-gallery.html*
 
 The Gallery is every photo and video in Livo, in date order. Tap one to open it. Tap Select to choose several.
 
@@ -388,7 +388,7 @@ These work on a photo in the grid, without opening it.
 
 - **Swipe right** on a photo: thumbs up. Swipe right again to take it off.
 - **Swipe left** on a photo: thumbs down.
-- **Press and hold** a photo: Favorite, on or off.
+- **Press and hold** a photo for its menu: **Favorite** (on or off), **Find Its Memories**, **Find Moment**, **Add to a Memory…** and **Share…**. **Add to a Memory…** has a search box and lists the Memories nearest in date first.
 
 ### Selecting photos
 
@@ -406,6 +406,10 @@ While photos are ticked you have:
 The line "N photos selected, for one Memory" shows how many are ticked. Tap it to see them all together.
 
 Move to Trash, Set Date and the thumbs-down buttons act only on the ticked photos you can see on the screen. Ticks elsewhere are left alone, and Livo says so before it acts.
+
+### Selecting and the hold-to-explain card
+
+The icons in the Gallery's selection bar do their work when tapped. Holding one no longer shows an explain card (it was removed after Select closed the app on one phone). The card is still on the photo viewer's icons and a few other places.
 
 ### The Gallery menu
 
@@ -584,7 +588,7 @@ With one photo selected, **Find Moment** jumps to the Moment it belongs to and s
 
 # Topic: Editing photos and videos
 
-*Guide topic 9 · version 9 · updated 2026-12-14 · https://livoenterprises.com/guide/editing-photos-and-videos.html*
+*Guide topic 9 · version 10 · updated 2026-12-18 · https://livoenterprises.com/guide/editing-photos-and-videos.html*
 
 Every edit in Livo makes a new photo or video next to the original. The original is never changed, and nothing is deleted.
 
@@ -607,11 +611,17 @@ Edit Segments is free, like Edit Photo and Rotate.
 For a long recording — a transferred videotape, an hour of a party — open the video full screen and tap the film button, **Edit Segments**. It is a mark-in, mark-out editor:
 
 1. Find where a recording starts: drag the filmstrip, nudge a second at a time, or play, fast-forward and rewind and watch for the break.
-2. Tap **Mark Segment Start**.
+2. Tap **Mark Start**. Once a start is marked the same button reads **Move Start**.
 3. Set **Date/time on tape** — read it off the picture if the tape shows one, or your best memory.
-4. Find where it ends and tap **Mark Segment End & Save**.
+4. Find where it ends and tap **End & Save**.
 
 Livo saves that stretch as a new video named with the date you typed, so it lands in the Moment of that date, not the day the tape was transferred. The next segment starts where this one ended, so you work along the tape in order. Each segment carries the segment badge; the Filter has **Edited Segments Only**. The long original is untouched.
+
+### Mark clips
+
+Open any video full screen, tap **…** and choose **Mark clips…**. The screen has the video, a slider, play and pause, nudges of −10 s, −1 s, −0.1 s, +0.1 s, +1 s and +10 s, and two buttons. **Mark Start** records the player's own position; **Mark End** (at least half a second later) keeps a clip. Name each clip in its row; **Play it** plays just that clip and **Go to start** jumps there; swipe a row to delete it. Your marks are kept for that video on this phone. **Send the clip list** shares a small file and a plain list of each clip's start and end. Marking changes nothing.
+
+**Cut the clips to my Camera Roll** cuts each marked stretch into its own video (re-encoded, so each starts and ends where you marked), saves it in an album named "Livo: Clips from" and the video's name, and removes the temporary file. Livo checks free space first and says plainly if there is not enough, and one clip failing never stops the others. The original is never changed.
 
 ### Save a frame as a photo
 
@@ -629,7 +639,7 @@ Trim a video in place, change its speed, add titles or music, or edit sound. A M
 
 # Topic: Making a Memory
 
-*Guide topic 10 · version 7 · updated 2026-12-13 · https://livoenterprises.com/guide/making-a-memory.html*
+*Guide topic 10 · version 8 · updated 2026-12-18 · https://livoenterprises.com/guide/making-a-memory.html*
 
 A Memory is a set of photos in order, a name, a story, and your voice if you want it. It is what gets shared, given and sealed.
 
@@ -646,7 +656,7 @@ To add the ticked photos to a Memory you already have, tap **Add to…** in plac
 
 ### Let Livo make them (Livo Curator)
 
-With Livo Curator, Livo can make one Memory for every Moment that does not have one. Open [Memory Lane](https://livoenterprises.com/go/memory-lane), tap **Review**, then **Make Memories for New Moments**. Each new Memory is marked "to finish" with an hourglass, and you finish them one at a time. Thumbs-down photos, screenshots and saved images are left out. See [Curator Tools and the review](https://livoenterprises.com/guide/curator.html).
+With Livo Curator, Livo can make one Memory for every Moment that does not have one. Open [Memory Lane](https://livoenterprises.com/go/memory-lane), tap **Review**, then **Make Memories for New Moments**. Each new Memory is marked "to finish" with an hourglass, and you finish them one at a time. Thumbs-down photos, screenshots and saved images are left out. A Moment with fewer than 5 photos is joined to the next Moment that day, and leftovers to the nearest Memory within two days; the Make Memories sheet has a stepper for that number (0 turns it off) and says how many small Moments were joined. See [Memory Lane](https://livoenterprises.com/guide/memory-lane.html) and [Curator Tools and the review](https://livoenterprises.com/guide/curator.html).
 
 ### The editor
 
@@ -692,7 +702,7 @@ A Memory lives in Memory Lane until you move it to the Trash. To keep it outside
 
 # Topic: Memory Lane
 
-*Guide topic 11 · version 8 · updated 2026-12-14 · https://livoenterprises.com/guide/memory-lane.html*
+*Guide topic 11 · version 9 · updated 2026-12-18 · https://livoenterprises.com/guide/memory-lane.html*
 
 Memory Lane is where your Memories live: a grid of pictures, newest year first. Tap one to open it.
 
@@ -702,7 +712,7 @@ Open [Memory Lane](https://livoenterprises.com/go/memory-lane), the second butto
 
 - **Tap a Memory** to open it. Inside, swipe left or right to go to the next Memory. Closing it returns you to the same place in the grid.
 - **Drag the handle** on the right edge to jump through the years. A bubble names the month.
-- **Press and hold** a Memory for its menu: **Open**, **Rename**, **Combine with…**, **Mark Finished** or **Mark To Finish**, and **Move to Trash**.
+- **Press and hold** a Memory for its menu: **Open**, **Rename**, **Review this Memory**, **Event…**, **Combine with…**, **Mark Finished** or **Mark To Finish**, and **Move to Trash**.
 
 Small marks on a picture tell you where the Memory stands: an **hourglass** (still to finish), a **text mark** (no story yet), a **shield with a tick** (sealed in a Time Capsule) or a **shield with an exclamation mark** (changed since it was sealed).
 
@@ -714,34 +724,43 @@ Above the grid, from left to right:
 - **Book** orders a printed book from your Memories. See [Order prints](https://livoenterprises.com/guide/order-prints.html).
 - **The shield with a number** (Livo Curator) seals every finished Memory that is new or changed, each in its own Time Capsule. The number is how many are waiting.
 - **Review** (the checklist) opens Review Memories (Livo Curator). See [Curator Tools and the review](https://livoenterprises.com/guide/curator.html).
-- **Select** lets you tick several Memories. A bar at the bottom then offers **Combine**, **Event**, **Finished** and **Trash**.
+- **Select** lets you tick several Memories. A bar at the bottom then offers **Select all**, **Combine**, **Event**, **Finished** and **Trash**. **Select all** ticks every Memory the grid shows right now, so a search, an Event or a Filter limits it; it becomes **Clear** once all are ticked. **Trash** asks first and gives the count, and the Memories can be brought back from Trash.
 - **List / Grid** switches between the grid and a list of larger cards.
-- **Sort** chooses **Newest first** or **Oldest first**, and **Only Memories to Finish**.
+- **Sort** chooses **Newest first** or **Oldest first**, and **Only Memories to Finish**. It also holds **Combine Small Memories…** (see below).
 
 At the top of the screen, the **Filter** button narrows Memory Lane to the Memories that hold matching photos, and **Events** (the calendar) opens your Events.
 
+### Looking Back
+
+At the top of Memory Lane, when no Filter or search is on, a **Looking Back** strip shows up to three tiles that each fade through their photos: **This Day** (photos from today's date in earlier years), a person or a place, and a Memory. Livo also offers tiles for seasons, holidays, birthdays and Growing Up. Tap a tile to play a full-screen slideshow; at the end Livo asks whether to make these photos a Memory, or offers **Open this Memory** when the tile already is one. Making a Memory from a tile is free for every Livo User. **Hide for now** folds the strip away until Livo is opened again.
+
+Press and hold a tile for its menu: **Play Slideshow**, **Make a Memory**, **Show in Gallery** (the photos on the tile, or everything of that person or place, in the Gallery under a Filter you can change), **Share** (the original photos of the tile, up to 30, through the share sheet), **Show Another** and **Show Instead**. Photos you gave a thumbs-down, screenshots, the Trash and Buckets are left out, and favorites and thumbs-up come first. Looking Back learns on this phone which people and places you enjoy most; see [Settings and your look](https://livoenterprises.com/guide/settings-and-your-look.html).
+
+### Combining small Memories
+
+When Livo makes Memories for you, a Moment with fewer than 5 photos is joined to the next Moment on the same day, and a group still under 5 joins the nearer Memory within two days. The number is a stepper on the Make Memories sheet (0 turns it off). For Memories you already have, open the sort menu and tap **Combine Small Memories…**. It only looks at Memories Livo made that are still to finish, never at one you made yourself or marked Finished, and it tells you how many will be joined before anything changes. The earliest Memory keeps its name and date; the emptied ones go to Trash, where you can restore them. **Split** undoes a join. **Combine with…** (from a Memory's menu) has a search box and lists the Memories nearest in date first, each saying how far ("same day", "1 day away").
+
 ### Inside a Memory
 
-- The picture at the top is the Memory's first photo. Tap it to see the photos full screen.
-- **Edit** opens the editor: the name, the story, the photos and the look.
-- The **microphone** records your voice telling the story.
-- **Split** moves some of the photos into a new Memory. **Event** puts the Memory in an Event. The **bin** is "Don't keep this Memory". The **tick** marks it Finished.
-- **Share** (the square with an arrow) opens the Share menu.
+- The Memory's name is large on its first photo, with a round **Play** button, and the lines beneath say who is in it, where it was and which Events it belongs to. Tap a photo to see the photos full screen.
+- At the top: **Back**, **Share** (opens the Share menu) and **Edit** (the name, the story, the photos and the look). The **tick** marks a Memory still to finish as Finished.
+- The **…** menu holds **Review this Memory** (the steps of Review Memories, for this one Memory), **Split this Memory** (moves some photos into a new Memory), **Event**, **Record Narration** (or Edit Narration), and, on a Memory still to finish, **Don't Keep this Memory**.
+- In the full-screen view of a Memory's photo, the round picture-stack icon at the top right is **Show in Gallery**: it closes the Memory and opens the Gallery's All view scrolled to that photo. It does not tick the photo.
 
 ### The Share menu
 
 - **Make a Gift…** makes a book, a poster or prints. See [Making a gift](https://livoenterprises.com/guide/making-a-gift.html).
-- **Quick Share (a page)…** makes one page anyone can open in a browser, with the size of the pictures and the seconds of video your choice.
+- **Quick Share (a page)…** makes one page anyone can open in a browser, with the size of the pictures and the seconds of video your choice. With Livo Curator and a OneDrive account signed in it also has a tick, off each time, **Include a link to the photos in OneDrive**.
 - **Full Share (page and original files)…** sends that page and a zip of the full-size photos and videos together.
 - **Share as Video** makes a video of the photos with the music and your narration.
 - **Share the Photos**, **Send to Photos…** and **Send as a Photos Album…** send the photos themselves.
-- With Livo Curator you also see **Share with Livo**, which seals the Memory in a Time Capsule and sends that for someone who also uses Livo, and, with a OneDrive account signed in, **Share a Link…**.
+- With Livo Curator you also see **Share with Livo**, which seals the Memory in a Time Capsule and sends that for someone who also uses Livo, and, with a OneDrive account signed in, **Share a Link…**. The OneDrive link goes only with Quick Share, when you tick it; Full Share never carries it.
 
 See [Sending to someone](https://livoenterprises.com/guide/sending-to-someone.html) for which to choose.
 
 ### Events
 
-An Event is a name for something that happened, such as a trip or a holiday, and it holds Memories. A Memory in an Event shows the Event's name in front of its own: "Tahoe Trip - Friday, 12/11/2026". Tap **Events** at the top of Memory Lane to make one, rename one, or choose its Memories.
+An Event is a name for something that happened, such as a trip or a holiday, and it holds Memories. A Memory in an Event shows the Event's name in front of its own: "Tahoe Trip - Friday, 12/11/2026". Tap **Events** at the top of Memory Lane to make one, rename one, or choose its Memories. An Event can switch on **Dates follow its photos**. A photo is in an Event only through the Memories it belongs to.
 
 ### Moving a Memory to the Trash
 
@@ -751,13 +770,13 @@ Move to Trash removes the Memory, not your photos. You can bring it back from [T
 
 # Topic: Time Capsules
 
-*Guide topic 12 · version 8 · updated 2026-12-14 · https://livoenterprises.com/guide/time-capsules-and-the-vault.html*
+*Guide topic 12 · version 9 · updated 2026-12-18 · https://livoenterprises.com/guide/time-capsules-and-the-vault.html*
 
 A Time Capsule is a folder of your photos with their names and stories written into the files, plus a page that opens in any web browser, now or in thirty years.
 
 ### Sealing
 
-Sealing is part of Livo Curator. Mark a Memory Finished and tap the shield in [Memory Lane](https://livoenterprises.com/go/memory-lane), or [open Capsules](https://livoenterprises.com/go/vault), the shield on the bottom bar, and tap **+ › Seal Memories…**. Pick the Memories to put in and seal; each Memory is sealed in its own capsule, named after it, and appears in the list at once. Without Livo Curator that row shows a lock and says what Livo Curator adds; receiving, keeping, checking and passing on a capsule are free. The first time, Livo asks for your name, which is stamped on every capsule you seal. **Stop** keeps what is already finished. If a photo or video cannot be fetched (it is gone from the Camera Roll, or it is only in iCloud and there is no connection), the capsule still seals: Livo says "Sealed with 11 of 12 items", names what was left out and why, and lets you **Keep It** or **Discard and Try Again**. The capsule's README lists anything not included.
+Sealing is part of Livo Curator. Mark a Memory Finished and tap the shield in [Memory Lane](https://livoenterprises.com/go/memory-lane), or [open Capsules](https://livoenterprises.com/go/vault), the shield on the bottom bar, and tap **+ › Seal Memories…**. Pick the Memories to put in and seal; each Memory is sealed in its own capsule, named after it, and appears in the list at once. Without Livo Curator that row shows a lock and says what Livo Curator adds; receiving a capsule (its Memory and photos) is free for every Livo User, while keeping capsules is Livo Curator. A capsule a Livo User already has stays readable, checkable and shareable. The first time, Livo asks for your name, which is stamped on every capsule you seal. A seal where nothing at all could be included (every photo is gone from the Camera Roll, say) is never kept: Livo removes it and says why. **Stop** keeps what is already finished. If a photo or video cannot be fetched (it is gone from the Camera Roll, or it is only in iCloud and there is no connection), the capsule still seals: Livo says "Sealed with 11 of 12 items", names what was left out and why, and lets you **Keep It** or **Discard and Try Again**. The capsule's README lists anything not included, and its page says, for example, "5 items (1 could not be included)". Capsules sealed before this wording keep the page they were sealed with.
 
 ### What is inside
 
@@ -773,7 +792,7 @@ Every capsule has its page. In each place a capsule is kept, the page sits besid
 
 ### The list
 
-Each capsule shows its name, the date and time it was sealed, and its state: **Checked 6 Nov · 2 places** when all is well; **Not checked yet**; **Needs attention**; **Re-seal**; **Lost**. The line at the top sums them up. Tap a capsule for its screen: look inside, **Send as a File**, Storage Locations, the checks and repairs, and Delete. Delete says which copies Livo knows of and offers **Delete and Remove Its Copies** or **Delete Here Only**.
+Each capsule shows its name, the date and time it was sealed, and its state: **Checked 6 Nov · 2 places** when all is well; **Not checked yet**; **Needs attention**; **Re-seal**; **Lost**. Statuses carry the time they were last worked out ("As of Dec 15, 3:12 PM"). The line at the top sums them up, for example "2 of 9 Time Capsules have a missing copy". Press and hold a capsule for **Open**, **Go to the Memory**, **Re-seal from the Memory…**, **Send as a File**, **Send a Link**, **Send to Livo**, **Quick Check** and **Add to My Livo**. The list says "1 Memory" or "N Memories" for what a capsule holds. Tap a capsule for its screen: look inside, **Send as a File**, Storage Locations, the checks and repairs, and Delete. Delete says which copies Livo knows of and offers **Delete and Remove Its Copies** or **Delete Here Only**.
 
 ### A gift's video and book
 
@@ -781,7 +800,7 @@ A capsule that was made as a gift has a section called **The gift** with **The v
 
 ### Bringing one in
 
-**Import** at the top of Capsules has two choices, and both take a capsule file (a .zip or .livocapsule) from Files. **Import** lists the capsule in Time Capsules, and offers to copy it into your library. **Bring In…** rebuilds the Memory straight into your library and adds nothing to Time Capsules. Its photos go into your Camera Roll and your Gallery, and the Memory appears in Memory Lane; see [Sending to someone](https://livoenterprises.com/guide/sending-to-someone.html).
+With Livo Curator, **Import** at the top of Capsules has two choices, and both take a capsule file (a .zip or .livocapsule) from Files. **Import** lists the capsule in Time Capsules, and offers to copy it into your library. **Bring In…** rebuilds the Memory straight into your library and adds nothing to Time Capsules. Without Livo Curator the menu is just **Bring In…**, and the capsule bar that says "N capsules found" is not shown, because only a Curator creates, imports and keeps capsules; a Livo User consumes what a Curator provides. Its photos go into your Camera Roll and your Gallery, and the Memory appears in Memory Lane; see [Sending to someone](https://livoenterprises.com/guide/sending-to-someone.html).
 
 ### Is everything in a capsule?
 
@@ -795,7 +814,7 @@ Re-sealing a Memory makes a new capsule and keeps the old one under Older Versio
 
 # Topic: Sending to someone
 
-*Guide topic 13 · version 6 · updated 2026-12-14 · https://livoenterprises.com/guide/sending-to-someone.html*
+*Guide topic 13 · version 7 · updated 2026-12-18 · https://livoenterprises.com/guide/sending-to-someone.html*
 
 The family you give to only has to tap. A page opens in any browser: no app to install, no account to make. All of this is free, except Share with Livo and Share a Link.
 
@@ -803,13 +822,13 @@ The family you give to only has to tap. A page opens in any browser: no app to i
 
 Open a Memory in [Memory Lane](https://livoenterprises.com/go/memory-lane) and tap **Share**. These are for everyone:
 
-- **Quick Share (a page).** One self-contained page, a single file that opens in any web browser: the photos, the Memory's name and date, the story, the people and their captions. You choose three things before it is made. **Size** (Small, Standard or Large) sets how big the pictures are, and Livo estimates how big the page will be: larger pictures look better but take longer to send and use more room where they land. **Video** sets how many seconds of each video go in the page (none, 10 or 30); a longer clip makes a bigger page. The page can also carry **Add your own memory** buttons that open an email or a text back to you, so the family's answers come to you; you type your email address or phone number when you make the page, and the page carries it as plain words. Send the file by Messages, Mail, AirDrop or Files. Livo Users can pass Quick Share pages among themselves; nobody needs Livo Curator.
-- **Full Share (page and original files).** The same page, plus a second file named "Media for" and the Memory's name, a zip with the full-size photos and videos, the names, places and story written into them, and a page of its own. Both come out in one share, so one message carries both. The page does not open the zip; it says that the full-size photos and videos are in the file that came with it. That second file is for someone who will keep or use the whole Memory: another Livo User, or the Curator, who brings it in and seals it as a capsule. Full Share does not seal anything, so it is free. The share sheet says how big it is: past about 24 MB it is large for Mail, and past about 95 MB use AirDrop or Files.
+- **Quick Share (a page).** One self-contained page, a single file that opens in any web browser: the photos, the Memory's name and date, the story, the people and their captions. You choose three things before it is made. **Size** (Small, Standard or Large) sets how big the pictures are, and Livo estimates how big the page will be: larger pictures look better but take longer to send and use more room where they land. **Video** sets how many seconds of each video go in the page (none, 10 or 30); a longer clip makes a bigger page. The page can also carry **Add your own memory** buttons that open an email or a text back to you, so the family's answers come to you; you type your email address or phone number when you make the page, and the page carries it as plain words. Send the file by Messages, Mail, AirDrop or Files. Livo Users can pass Quick Share pages among themselves; nobody needs Livo Curator. With Livo Curator and a OneDrive account signed in, Quick Share also offers a tick, **Include a link to the photos in OneDrive**, off each time the sheet opens. Ticked, the page gets a **See the photos** button that opens the Memory's OneDrive album, where anyone with the link can view and download the photos one at a time, with no sign-in. If the Memory has no album yet, Livo makes it when you tap Make the page, and if that fails the page is not made and the screen says why.
+- **Full Share (page and original files).** The same page, plus a second file named "Media for" and the Memory's name, a zip with the full-size photos and videos, the names, places and story written into them, and a page of its own. Both come out in one share, so one message carries both. The page does not open the zip; it says that the full-size photos and videos are in the file that came with it. That second file is for someone who will keep or use the whole Memory: another Livo User, or the Curator, who brings it in and seals it as a capsule. Full Share does not seal anything, so it is free, and it never carries the OneDrive link. The share sheet says how big it is: past about 24 MB it is large for Mail, and past about 95 MB use AirDrop or Files.
 - **Share as Video.** A video of the photos with music and your narration.
 - **Share the Photos**, **Send to Photos…** and **Send as a Photos Album…** send the photos themselves.
 - **Make a Gift…**, a Memory with a dedication; see [Making a gift](https://livoenterprises.com/guide/making-a-gift.html).
 
-With Livo Curator there are two more. **Share with Livo** seals the Memory in a Time Capsule and sends that; see below. **Share a Link…** asks your OneDrive for an album of the Memory's photos and a link anyone can open without signing in; it appears only when a OneDrive account is signed in.
+With Livo Curator there are two more. **Share with Livo** seals the Memory in a Time Capsule and sends that; see below. **Share a Link…** asks your OneDrive for an album of the Memory's photos and a link anyone can open without signing in; it appears only when a OneDrive account is signed in. OneDrive does not allow some characters in an album's name (/ \ : * ? " < > |), so Livo turns them into dashes: a Memory called "Friday, 01/02/1998" becomes the album "Friday, 01-02-1998". The Memory's own name does not change.
 
 #### Which one to choose
 
@@ -832,6 +851,8 @@ Every shared version shows the Memory Date worded as it is on the Memory's hero,
 
 ### Sending a capsule
 
+A capsule can go three ways: as a **file**, as a **link**, or straight **to another Livo**. Press and hold a capsule in [Capsules](https://livoenterprises.com/go/vault) for **Send as a File**, **Send a Link** and **Send to Livo**, as well as Open, Go to the Memory, Re-seal from the Memory…, Quick Check and Add to My Livo. A capsule link looks like livoenterprises.com/go/capsule and opens the capsule in Livo on the other phone.
+
 [Open Capsules](https://livoenterprises.com/go/vault), tap a capsule, then **Send as a File**. The capsule goes into the share sheet: AirDrop when you are in the room, Messages or Mail when it is small enough, or Files for an iCloud Drive link to something bigger. With Livo Curator, **Share › Share with Livo** on a Memory seals it first if it is not sealed yet. The file is named so that anyone can tell what to do with it: "Livo Capsule - Anna Lee - Friday Night - 2026-10-03 - UNZIP, then open START HERE.zip".
 
 
@@ -839,15 +860,17 @@ For a gift, with a dedication and a video that plays with one tap, see [Making a
 
 ### Receiving a capsule
 
-A capsule that arrives as a Livo capsule file (a OneDrive link's file ends in .livocapsule) opens in Livo when you tap it: "You received a Memory" from the sender, with its name, what is in it and when it was sealed. Tap **Add to My Livo**. The capsule goes into your Capsules; its photos go into your Camera Roll and your Gallery, in the Moment of the day they were taken; the people and places it names are matched to yours or created; and the Memory appears in Memory Lane with "From Anna". **Not Now** changes nothing.
+A capsule that arrives as a Livo capsule file (a OneDrive link's file ends in .livocapsule) opens in Livo when you tap it: "You received a Memory" from the sender, with its name, what is in it and when it was sealed. Tap **Add to My Livo**. Its photos go into your Camera Roll and your Gallery, in the Moment of the day they were taken; the people and places it names are matched to yours or created; and the Memory appears in Memory Lane with "From Anna". **Not Now** changes nothing. Opening the same capsule again says "You already have it".
 
-A capsule that arrives as an ordinary zip (a capsule sent with Send as a File, or a Full Share) does not open Livo when you tap it, because a zip is just a file. Save it to Files, then open Livo and tap **Capsules › Import**. **Bring In…** rebuilds the Memory straight into your library and adds nothing to Time Capsules; **Import** also lists the capsule in Time Capsules, and offers to copy it into your library.
+Keeping capsules is part of Livo Curator. For a Livo User, Add to My Livo makes the Memory and adds the photos straight from the capsule file and keeps no capsule: nothing is listed in Capsules, and the downloaded copy is removed afterwards. The card says so. With Livo Curator the capsule also goes into your Capsules, and Livo asks whether to keep it as a Keepsake. A capsule a Livo User already has stays readable, checkable and shareable.
+
+A capsule that arrives as an ordinary zip (a capsule sent with Send as a File, or a Full Share) does not open Livo when you tap it, because a zip is just a file. Save it to Files, then open Livo and tap **Capsules › Bring In…**. **Bring In…** rebuilds the Memory straight into your library and adds nothing to Time Capsules. With Livo Curator, **Import** is also there: it lists the capsule in Time Capsules, and offers to copy it into your library.
 
 A photo you already have is recognized and never added twice, even if it arrives again in another capsule. **Stop** while adding keeps the photos already added and makes no Memory; the capsule's own screen carries on where it stopped.
 
 ### Receiving a Full Share
 
-Unzip "Media for …" on a computer, or save it to Files on an iPhone and use **Capsules › Import › Bring In…**. The page that came with it shows the Memory at once, in any browser; the zip is the full-size files. A Curator who brings it in can seal it into a capsule.
+Unzip "Media for …" on a computer, or save it to Files on an iPhone and use **Capsules › Bring In…**. The page that came with it shows the Memory at once, in any browser; the zip is the full-size files. A Curator who brings it in can seal it into a capsule.
 
 ### Receiving a gift
 
@@ -930,7 +953,7 @@ Making print files pulls the full-size photos first, over Wi-Fi when they are in
 
 # Topic: Keeping capsules safe
 
-*Guide topic 16 · version 8 · updated 2026-12-14 · https://livoenterprises.com/guide/keeping-capsules-safe.html*
+*Guide topic 16 · version 9 · updated 2026-12-18 · https://livoenterprises.com/guide/keeping-capsules-safe.html*
 
 Two places at least, checked on a schedule, and you are told while it can still be fixed. That is the promise behind Capsules.
 
@@ -942,7 +965,7 @@ Livo writes only its own capsule files into a place you chose, and deletes nothi
 
 ### Checking
 
-Livo quick-checks each capsule's copies about once a week on its own, and while the app is closed it may check a few in the background. **Check** at the top of Capsules offers **Check All**. A capsule's own screen has Quick Check and Verify Every File, which reads each copy and proves it byte for byte.
+Livo quick-checks each capsule's copies about once a week on its own, and while the app is closed it may check a few in the background. **Check** at the top of Capsules offers **Check All**. A capsule's own screen has Quick Check and Verify Every File, which reads each copy and proves it byte for byte. Every status says when it was worked out ("As of …"), so you can tell a fresh answer from an old one.
 
 You only hear about trouble: one quiet notification when a copy needs attention, never a message that everything is fine.
 
@@ -1241,7 +1264,7 @@ Deleted photos, Memories, capsules, people and places wait in the Trash ([Organi
 
 # Topic: Settings and Livo Curator
 
-*Guide topic 25 · version 13 · updated 2026-12-14 · https://livoenterprises.com/guide/settings-and-your-look.html*
+*Guide topic 25 · version 14 · updated 2026-12-18 · https://livoenterprises.com/guide/settings-and-your-look.html*
 
 Settings is short on purpose. Most of what you need day to day is under Organize.
 
@@ -1260,6 +1283,10 @@ There is no Curator switch in Settings. With Livo Curator, the Curator Tools in 
 ### Livo Search
 
 **What Livo has learned** lists what you have taught Livo Search: the meanings you confirmed ("the cabin" is one of your places), your recent searches, what you open and share (which only orders suggestions), the searches you run often, and names you chose not to add. Swipe a line to forget it, or Clear a list. Livo never learns from a guess.
+
+### What you enjoy
+
+**Learn from how I use Livo** is on to begin with. When it is on, Livo counts on this phone which people and places you pick, open and share. Those counts stay on the phone and are never sent anywhere. They decide what Livo offers first: a **Picked most often** section (up to five people or places picked at least twice) when you tag, the order of People and Places words under the search box, and the choice of tiles in Looking Back. Turn the switch off and everything goes back to its old order; **Delete what Livo learned** clears the counts. Settings and Getting Started both show this section.
 
 ### About
 
@@ -1309,7 +1336,7 @@ In Organize › Settings, scroll to the About section at the bottom and tap **Se
 
 # Topic: Ask an AI, try the demo, find missing photos, keep a second backup
 
-*Guide topic 27 · version 7 · updated 2026-12-13 · https://livoenterprises.com/guide/help-demo-and-keeping-safe.html*
+*Guide topic 27 · version 8 · updated 2026-12-18 · https://livoenterprises.com/guide/help-demo-and-keeping-safe.html*
 
 Four helpers, each a few taps from Getting Started or Organize.
 
@@ -1351,6 +1378,7 @@ The demo is an invented family. Nobody in it is a real person, and every name be
 4. **Tag something.** In the Gallery tap Select, tick a photo and tap Tag, to see how names and places get added. Nothing you do here touches your own photos.
 5. **Search.** Tap Search and type any of the lines below. Under the search box Livo shows chips for how it read each part. Tap a chip to change it, or its × to drop it.
 6. **Try the Curator's review.** In Memory Lane tap Review, use the demonstration unlock, then tap Make Memories for New Moments and step through a Memory with the bar at the bottom.
+7. **Take the tour.** Try the demo has a guided tour of 11 steps. Three of them are about capsules: **Open a sealed capsule in a browser** opens a sample page at livoenterprises.com/sample/; **See how a capsule arrives** opens the real Receive screen on a sample capsule that ships inside the app; **Share a Memory** takes you to Memory Lane, where Quick Share and Full Share are named. In the demo, Add to My Livo on that sample adds nothing and says so, so nothing lands in your real Camera Roll. The demo cannot seal its own pictures (they are not in a real Camera Roll), so a sealed sample stands in.
 
 ### Searches to try in the demo
 

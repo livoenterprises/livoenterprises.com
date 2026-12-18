@@ -20,7 +20,7 @@ The Memories you make: photos in order, a name, a story, and your voice if you r
 
 [Open Capsules](https://livoenterprises.com/go/vault)
 
-Your Time Capsules: Memories sealed into plain files that open on any computer, with no Livo needed. A capsule someone sends you arrives here; you can keep it, check it and pass it on. Sealing your own Memories into capsules is part of Livo Curator. Each capsule is copied to the storage location you choose and checked for you now and then. See [Time Capsules](https://livoenterprises.com/guide/time-capsules-and-the-vault.html).
+Your Time Capsules: Memories sealed into plain files that open on any computer, with no Livo needed. A capsule someone sends you opens as a Memory with its photos; keeping capsules here, and sealing your own Memories into them, is part of Livo Curator, and capsules you already have stay readable, checkable and shareable. Each capsule is copied to the storage location you choose and checked for you now and then. See [Time Capsules](https://livoenterprises.com/guide/time-capsules-and-the-vault.html).
 
 ## Search
 

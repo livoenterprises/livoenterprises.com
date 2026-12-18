@@ -1,8 +1,8 @@
 ---
 title: Making a Memory
 description: Making a Memory from photos you select, the editor, Edit Photos, narration, music, and Memories that Livo makes for you.
-version: 7
-updated: 2026-12-13
+version: 8
+updated: 2026-12-18
 order: 10
 app: guide
 screen: canvas
@@ -22,7 +22,7 @@ To add the ticked photos to a Memory you already have, tap **Add to…** in plac
 
 ## Let Livo make them (Livo Curator)
 
-With Livo Curator, Livo can make one Memory for every Moment that does not have one. Open [Memory Lane](livo://memory-lane), tap **Review**, then **Make Memories for New Moments**. Each new Memory is marked "to finish" with an hourglass, and you finish them one at a time. Thumbs-down photos, screenshots and saved images are left out. See [Curator Tools and the review](/guide/curator.html).
+With Livo Curator, Livo can make one Memory for every Moment that does not have one. Open [Memory Lane](livo://memory-lane), tap **Review**, then **Make Memories for New Moments**. Each new Memory is marked "to finish" with an hourglass, and you finish them one at a time. Thumbs-down photos, screenshots and saved images are left out. A Moment with fewer than 5 photos is joined to the next Moment that day, and leftovers to the nearest Memory within two days; the Make Memories sheet has a stepper for that number (0 turns it off) and says how many small Moments were joined. See [Memory Lane](/guide/memory-lane.html) and [Curator Tools and the review](/guide/curator.html).
 
 ## The editor
 

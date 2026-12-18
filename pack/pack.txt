@@ -1,6 +1,6 @@
-version: 21
-built: 2026-12-14
-livo_build: 20261214_1800_ShareScanFile
+version: 22
+built: 2026-12-18
+livo_build: 20261218_0900_DemoSampleCapsule
 guide_url: https://livoenterprises.com/guide/
 pack_url: https://livoenterprises.com/livo-guide-pack.md
 site_url: https://livoenterprises.com

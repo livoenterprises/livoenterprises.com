@@ -1,8 +1,8 @@
 ---
 title: Time Capsules
 description: Sealing Memories into a Time Capsule, what is inside one, where copies go, and how anyone can open it, with or without Livo.
-version: 8
-updated: 2026-12-14
+version: 9
+updated: 2026-12-18
 order: 12
 app: guide
 screen: vault
@@ -11,7 +11,7 @@ lede: A Time Capsule is a folder of your photos with their names and stories wri
 
 ## Sealing
 
-Sealing is part of Livo Curator. Mark a Memory Finished and tap the shield in [Memory Lane](livo://memory-lane), or [open Capsules](livo://vault), the shield on the bottom bar, and tap **+ › Seal Memories…**. Pick the Memories to put in and seal; each Memory is sealed in its own capsule, named after it, and appears in the list at once. Without Livo Curator that row shows a lock and says what Livo Curator adds; receiving, keeping, checking and passing on a capsule are free. The first time, Livo asks for your name, which is stamped on every capsule you seal. **Stop** keeps what is already finished. If a photo or video cannot be fetched (it is gone from the Camera Roll, or it is only in iCloud and there is no connection), the capsule still seals: Livo says "Sealed with 11 of 12 items", names what was left out and why, and lets you **Keep It** or **Discard and Try Again**. The capsule's README lists anything not included.
+Sealing is part of Livo Curator. Mark a Memory Finished and tap the shield in [Memory Lane](livo://memory-lane), or [open Capsules](livo://vault), the shield on the bottom bar, and tap **+ › Seal Memories…**. Pick the Memories to put in and seal; each Memory is sealed in its own capsule, named after it, and appears in the list at once. Without Livo Curator that row shows a lock and says what Livo Curator adds; receiving a capsule (its Memory and photos) is free for every Livo User, while keeping capsules is Livo Curator. A capsule a Livo User already has stays readable, checkable and shareable. The first time, Livo asks for your name, which is stamped on every capsule you seal. A seal where nothing at all could be included (every photo is gone from the Camera Roll, say) is never kept: Livo removes it and says why. **Stop** keeps what is already finished. If a photo or video cannot be fetched (it is gone from the Camera Roll, or it is only in iCloud and there is no connection), the capsule still seals: Livo says "Sealed with 11 of 12 items", names what was left out and why, and lets you **Keep It** or **Discard and Try Again**. The capsule's README lists anything not included, and its page says, for example, "5 items (1 could not be included)". Capsules sealed before this wording keep the page they were sealed with.
 
 ## What is inside
 
@@ -27,7 +27,7 @@ Every capsule has its page. In each place a capsule is kept, the page sits besid
 
 ## The list
 
-Each capsule shows its name, the date and time it was sealed, and its state: **Checked 6 Nov · 2 places** when all is well; **Not checked yet**; **Needs attention**; **Re-seal**; **Lost**. The line at the top sums them up. Tap a capsule for its screen: look inside, **Send as a File**, Storage Locations, the checks and repairs, and Delete. Delete says which copies Livo knows of and offers **Delete and Remove Its Copies** or **Delete Here Only**.
+Each capsule shows its name, the date and time it was sealed, and its state: **Checked 6 Nov · 2 places** when all is well; **Not checked yet**; **Needs attention**; **Re-seal**; **Lost**. Statuses carry the time they were last worked out ("As of Dec 15, 3:12 PM"). The line at the top sums them up, for example "2 of 9 Time Capsules have a missing copy". Press and hold a capsule for **Open**, **Go to the Memory**, **Re-seal from the Memory…**, **Send as a File**, **Send a Link**, **Send to Livo**, **Quick Check** and **Add to My Livo**. The list says "1 Memory" or "N Memories" for what a capsule holds. Tap a capsule for its screen: look inside, **Send as a File**, Storage Locations, the checks and repairs, and Delete. Delete says which copies Livo knows of and offers **Delete and Remove Its Copies** or **Delete Here Only**.
 
 ## A gift's video and book
 
@@ -35,7 +35,7 @@ A capsule that was made as a gift has a section called **The gift** with **The v
 
 ## Bringing one in
 
-**Import** at the top of Capsules has two choices, and both take a capsule file (a .zip or .livocapsule) from Files. **Import** lists the capsule in Time Capsules, and offers to copy it into your library. **Bring In…** rebuilds the Memory straight into your library and adds nothing to Time Capsules. Its photos go into your Camera Roll and your Gallery, and the Memory appears in Memory Lane; see [Sending to someone](/guide/sending-to-someone.html).
+With Livo Curator, **Import** at the top of Capsules has two choices, and both take a capsule file (a .zip or .livocapsule) from Files. **Import** lists the capsule in Time Capsules, and offers to copy it into your library. **Bring In…** rebuilds the Memory straight into your library and adds nothing to Time Capsules. Without Livo Curator the menu is just **Bring In…**, and the capsule bar that says "N capsules found" is not shown, because only a Curator creates, imports and keeps capsules; a Livo User consumes what a Curator provides. Its photos go into your Camera Roll and your Gallery, and the Memory appears in Memory Lane; see [Sending to someone](/guide/sending-to-someone.html).
 
 ## Is everything in a capsule?
 

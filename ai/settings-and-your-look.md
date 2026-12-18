@@ -1,6 +1,6 @@
 # Settings and Livo Curator
 
-*Guide topic 25 · version 13 · updated 2026-12-14 · https://livoenterprises.com/guide/settings-and-your-look.html*
+*Guide topic 25 · version 14 · updated 2026-12-18 · https://livoenterprises.com/guide/settings-and-your-look.html*
 
 Settings is short on purpose. Most of what you need day to day is under Organize.
 
@@ -19,6 +19,10 @@ There is no Curator switch in Settings. With Livo Curator, the Curator Tools in 
 ## Livo Search
 
 **What Livo has learned** lists what you have taught Livo Search: the meanings you confirmed ("the cabin" is one of your places), your recent searches, what you open and share (which only orders suggestions), the searches you run often, and names you chose not to add. Swipe a line to forget it, or Clear a list. Livo never learns from a guess.
+
+## What you enjoy
+
+**Learn from how I use Livo** is on to begin with. When it is on, Livo counts on this phone which people and places you pick, open and share. Those counts stay on the phone and are never sent anywhere. They decide what Livo offers first: a **Picked most often** section (up to five people or places picked at least twice) when you tag, the order of People and Places words under the search box, and the choice of tiles in Looking Back. Turn the switch off and everything goes back to its old order; **Delete what Livo learned** clears the counts. Settings and Getting Started both show this section.
 
 ## About
 

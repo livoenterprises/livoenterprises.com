@@ -1,6 +1,6 @@
 # Making a Memory
 
-*Guide topic 10 · version 7 · updated 2026-12-13 · https://livoenterprises.com/guide/making-a-memory.html*
+*Guide topic 10 · version 8 · updated 2026-12-18 · https://livoenterprises.com/guide/making-a-memory.html*
 
 A Memory is a set of photos in order, a name, a story, and your voice if you want it. It is what gets shared, given and sealed.
 
@@ -17,7 +17,7 @@ To add the ticked photos to a Memory you already have, tap **Add to…** in plac
 
 ## Let Livo make them (Livo Curator)
 
-With Livo Curator, Livo can make one Memory for every Moment that does not have one. Open [Memory Lane](https://livoenterprises.com/go/memory-lane), tap **Review**, then **Make Memories for New Moments**. Each new Memory is marked "to finish" with an hourglass, and you finish them one at a time. Thumbs-down photos, screenshots and saved images are left out. See [Curator Tools and the review](https://livoenterprises.com/guide/curator.html).
+With Livo Curator, Livo can make one Memory for every Moment that does not have one. Open [Memory Lane](https://livoenterprises.com/go/memory-lane), tap **Review**, then **Make Memories for New Moments**. Each new Memory is marked "to finish" with an hourglass, and you finish them one at a time. Thumbs-down photos, screenshots and saved images are left out. A Moment with fewer than 5 photos is joined to the next Moment that day, and leftovers to the nearest Memory within two days; the Make Memories sheet has a stepper for that number (0 turns it off) and says how many small Moments were joined. See [Memory Lane](https://livoenterprises.com/guide/memory-lane.html) and [Curator Tools and the review](https://livoenterprises.com/guide/curator.html).
 
 ## The editor
 

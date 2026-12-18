@@ -1,8 +1,8 @@
 ---
 title: Sending to someone
 description: Sharing a Memory as a page the family only has to tap (Quick Share), with the original files (Full Share), or as a video; sending a Time Capsule; and receiving one.
-version: 6
-updated: 2026-12-14
+version: 7
+updated: 2026-12-18
 order: 13
 app: guide
 screen: send
@@ -13,13 +13,13 @@ lede: The family you give to only has to tap. A page opens in any browser: no ap
 
 Open a Memory in [Memory Lane](livo://memory-lane) and tap **Share**. These are for everyone:
 
-- **Quick Share (a page).** One self-contained page, a single file that opens in any web browser: the photos, the Memory's name and date, the story, the people and their captions. You choose three things before it is made. **Size** (Small, Standard or Large) sets how big the pictures are, and Livo estimates how big the page will be: larger pictures look better but take longer to send and use more room where they land. **Video** sets how many seconds of each video go in the page (none, 10 or 30); a longer clip makes a bigger page. The page can also carry **Add your own memory** buttons that open an email or a text back to you, so the family's answers come to you; you type your email address or phone number when you make the page, and the page carries it as plain words. Send the file by Messages, Mail, AirDrop or Files. Livo Users can pass Quick Share pages among themselves; nobody needs Livo Curator.
-- **Full Share (page and original files).** The same page, plus a second file named "Media for" and the Memory's name, a zip with the full-size photos and videos, the names, places and story written into them, and a page of its own. Both come out in one share, so one message carries both. The page does not open the zip; it says that the full-size photos and videos are in the file that came with it. That second file is for someone who will keep or use the whole Memory: another Livo User, or the Curator, who brings it in and seals it as a capsule. Full Share does not seal anything, so it is free. The share sheet says how big it is: past about 24 MB it is large for Mail, and past about 95 MB use AirDrop or Files.
+- **Quick Share (a page).** One self-contained page, a single file that opens in any web browser: the photos, the Memory's name and date, the story, the people and their captions. You choose three things before it is made. **Size** (Small, Standard or Large) sets how big the pictures are, and Livo estimates how big the page will be: larger pictures look better but take longer to send and use more room where they land. **Video** sets how many seconds of each video go in the page (none, 10 or 30); a longer clip makes a bigger page. The page can also carry **Add your own memory** buttons that open an email or a text back to you, so the family's answers come to you; you type your email address or phone number when you make the page, and the page carries it as plain words. Send the file by Messages, Mail, AirDrop or Files. Livo Users can pass Quick Share pages among themselves; nobody needs Livo Curator. With Livo Curator and a OneDrive account signed in, Quick Share also offers a tick, **Include a link to the photos in OneDrive**, off each time the sheet opens. Ticked, the page gets a **See the photos** button that opens the Memory's OneDrive album, where anyone with the link can view and download the photos one at a time, with no sign-in. If the Memory has no album yet, Livo makes it when you tap Make the page, and if that fails the page is not made and the screen says why.
+- **Full Share (page and original files).** The same page, plus a second file named "Media for" and the Memory's name, a zip with the full-size photos and videos, the names, places and story written into them, and a page of its own. Both come out in one share, so one message carries both. The page does not open the zip; it says that the full-size photos and videos are in the file that came with it. That second file is for someone who will keep or use the whole Memory: another Livo User, or the Curator, who brings it in and seals it as a capsule. Full Share does not seal anything, so it is free, and it never carries the OneDrive link. The share sheet says how big it is: past about 24 MB it is large for Mail, and past about 95 MB use AirDrop or Files.
 - **Share as Video.** A video of the photos with music and your narration.
 - **Share the Photos**, **Send to Photos…** and **Send as a Photos Album…** send the photos themselves.
 - **Make a Gift…**, a Memory with a dedication; see [Making a gift](/guide/making-a-gift.html).
 
-With Livo Curator there are two more. **Share with Livo** seals the Memory in a Time Capsule and sends that; see below. **Share a Link…** asks your OneDrive for an album of the Memory's photos and a link anyone can open without signing in; it appears only when a OneDrive account is signed in.
+With Livo Curator there are two more. **Share with Livo** seals the Memory in a Time Capsule and sends that; see below. **Share a Link…** asks your OneDrive for an album of the Memory's photos and a link anyone can open without signing in; it appears only when a OneDrive account is signed in. OneDrive does not allow some characters in an album's name (/ \ : * ? " < > |), so Livo turns them into dashes: a Memory called "Friday, 01/02/1998" becomes the album "Friday, 01-02-1998". The Memory's own name does not change.
 
 ### Which one to choose
 
@@ -42,6 +42,8 @@ Every shared version shows the Memory Date worded as it is on the Memory's hero,
 
 ## Sending a capsule
 
+A capsule can go three ways: as a **file**, as a **link**, or straight **to another Livo**. Press and hold a capsule in [Capsules](livo://vault) for **Send as a File**, **Send a Link** and **Send to Livo**, as well as Open, Go to the Memory, Re-seal from the Memory…, Quick Check and Add to My Livo. A capsule link looks like livoenterprises.com/go/capsule and opens the capsule in Livo on the other phone.
+
 [Open Capsules](livo://vault), tap a capsule, then **Send as a File**. The capsule goes into the share sheet: AirDrop when you are in the room, Messages or Mail when it is small enough, or Files for an iCloud Drive link to something bigger. With Livo Curator, **Share › Share with Livo** on a Memory seals it first if it is not sealed yet. The file is named so that anyone can tell what to do with it: "Livo Capsule - Anna Lee - Friday Night - 2026-10-03 - UNZIP, then open START HERE.zip".
 
 
@@ -49,15 +51,17 @@ For a gift, with a dedication and a video that plays with one tap, see [Making a
 
 ## Receiving a capsule
 
-A capsule that arrives as a Livo capsule file (a OneDrive link's file ends in .livocapsule) opens in Livo when you tap it: "You received a Memory" from the sender, with its name, what is in it and when it was sealed. Tap **Add to My Livo**. The capsule goes into your Capsules; its photos go into your Camera Roll and your Gallery, in the Moment of the day they were taken; the people and places it names are matched to yours or created; and the Memory appears in Memory Lane with "From Anna". **Not Now** changes nothing.
+A capsule that arrives as a Livo capsule file (a OneDrive link's file ends in .livocapsule) opens in Livo when you tap it: "You received a Memory" from the sender, with its name, what is in it and when it was sealed. Tap **Add to My Livo**. Its photos go into your Camera Roll and your Gallery, in the Moment of the day they were taken; the people and places it names are matched to yours or created; and the Memory appears in Memory Lane with "From Anna". **Not Now** changes nothing. Opening the same capsule again says "You already have it".
 
-A capsule that arrives as an ordinary zip (a capsule sent with Send as a File, or a Full Share) does not open Livo when you tap it, because a zip is just a file. Save it to Files, then open Livo and tap **Capsules › Import**. **Bring In…** rebuilds the Memory straight into your library and adds nothing to Time Capsules; **Import** also lists the capsule in Time Capsules, and offers to copy it into your library.
+Keeping capsules is part of Livo Curator. For a Livo User, Add to My Livo makes the Memory and adds the photos straight from the capsule file and keeps no capsule: nothing is listed in Capsules, and the downloaded copy is removed afterwards. The card says so. With Livo Curator the capsule also goes into your Capsules, and Livo asks whether to keep it as a Keepsake. A capsule a Livo User already has stays readable, checkable and shareable.
+
+A capsule that arrives as an ordinary zip (a capsule sent with Send as a File, or a Full Share) does not open Livo when you tap it, because a zip is just a file. Save it to Files, then open Livo and tap **Capsules › Bring In…**. **Bring In…** rebuilds the Memory straight into your library and adds nothing to Time Capsules. With Livo Curator, **Import** is also there: it lists the capsule in Time Capsules, and offers to copy it into your library.
 
 A photo you already have is recognized and never added twice, even if it arrives again in another capsule. **Stop** while adding keeps the photos already added and makes no Memory; the capsule's own screen carries on where it stopped.
 
 ## Receiving a Full Share
 
-Unzip "Media for …" on a computer, or save it to Files on an iPhone and use **Capsules › Import › Bring In…**. The page that came with it shows the Memory at once, in any browser; the zip is the full-size files. A Curator who brings it in can seal it into a capsule.
+Unzip "Media for …" on a computer, or save it to Files on an iPhone and use **Capsules › Bring In…**. The page that came with it shows the Memory at once, in any browser; the zip is the full-size files. A Curator who brings it in can seal it into a capsule.
 
 ## Receiving a gift
 

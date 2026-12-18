@@ -1,8 +1,8 @@
 ---
 title: Keeping capsules safe
 description: How Livo keeps at least two copies of every Time Capsule, checks them, and tells you while a problem can still be fixed.
-version: 8
-updated: 2026-12-14
+version: 9
+updated: 2026-12-18
 order: 16
 app: guide
 screen: vault-places
@@ -17,7 +17,7 @@ Livo writes only its own capsule files into a place you chose, and deletes nothi
 
 ## Checking
 
-Livo quick-checks each capsule's copies about once a week on its own, and while the app is closed it may check a few in the background. **Check** at the top of Capsules offers **Check All**. A capsule's own screen has Quick Check and Verify Every File, which reads each copy and proves it byte for byte.
+Livo quick-checks each capsule's copies about once a week on its own, and while the app is closed it may check a few in the background. **Check** at the top of Capsules offers **Check All**. A capsule's own screen has Quick Check and Verify Every File, which reads each copy and proves it byte for byte. Every status says when it was worked out ("As of …"), so you can tell a fresh answer from an old one.
 
 You only hear about trouble: one quiet notification when a copy needs attention, never a message that everything is fine.
 

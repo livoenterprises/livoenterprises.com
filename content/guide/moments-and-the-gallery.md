@@ -1,8 +1,8 @@
 ---
 title: Moments and the Gallery
 description: Opening a photo, selecting photos, the Gallery menu, the scroll handle, and what a Moment is.
-version: 9
-updated: 2026-12-13
+version: 10
+updated: 2026-12-18
 order: 4
 app: guide
 screen: gallery
@@ -36,7 +36,7 @@ These work on a photo in the grid, without opening it.
 
 - **Swipe right** on a photo: thumbs up. Swipe right again to take it off.
 - **Swipe left** on a photo: thumbs down.
-- **Press and hold** a photo: Favorite, on or off.
+- **Press and hold** a photo for its menu: **Favorite** (on or off), **Find Its Memories**, **Find Moment**, **Add to a Memory…** and **Share…**. **Add to a Memory…** has a search box and lists the Memories nearest in date first.
 
 ## Selecting photos
 
@@ -54,6 +54,10 @@ While photos are ticked you have:
 The line "N photos selected, for one Memory" shows how many are ticked. Tap it to see them all together.
 
 Move to Trash, Set Date and the thumbs-down buttons act only on the ticked photos you can see on the screen. Ticks elsewhere are left alone, and Livo says so before it acts.
+
+## Selecting and the hold-to-explain card
+
+The icons in the Gallery's selection bar do their work when tapped. Holding one no longer shows an explain card (it was removed after Select closed the app on one phone). The card is still on the photo viewer's icons and a few other places.
 
 ## The Gallery menu
 

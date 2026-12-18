@@ -1,8 +1,8 @@
 ---
 title: Editing photos and videos
 description: Rotate, crop and adjust a photo, cut a long video into dated segments, save one frame of a video as a photo, and join clips into one video. Livo never changes the original.
-version: 9
-updated: 2026-12-14
+version: 10
+updated: 2026-12-18
 order: 9
 app: guide
 screen: edit
@@ -28,11 +28,17 @@ Edit Segments is free, like Edit Photo and Rotate.
 For a long recording — a transferred videotape, an hour of a party — open the video full screen and tap the film button, **Edit Segments**. It is a mark-in, mark-out editor:
 
 1. Find where a recording starts: drag the filmstrip, nudge a second at a time, or play, fast-forward and rewind and watch for the break.
-2. Tap **Mark Segment Start**.
+2. Tap **Mark Start**. Once a start is marked the same button reads **Move Start**.
 3. Set **Date/time on tape** — read it off the picture if the tape shows one, or your best memory.
-4. Find where it ends and tap **Mark Segment End & Save**.
+4. Find where it ends and tap **End & Save**.
 
 Livo saves that stretch as a new video named with the date you typed, so it lands in the Moment of that date, not the day the tape was transferred. The next segment starts where this one ended, so you work along the tape in order. Each segment carries the segment badge; the Filter has **Edited Segments Only**. The long original is untouched.
+
+## Mark clips
+
+Open any video full screen, tap **…** and choose **Mark clips…**. The screen has the video, a slider, play and pause, nudges of −10 s, −1 s, −0.1 s, +0.1 s, +1 s and +10 s, and two buttons. **Mark Start** records the player's own position; **Mark End** (at least half a second later) keeps a clip. Name each clip in its row; **Play it** plays just that clip and **Go to start** jumps there; swipe a row to delete it. Your marks are kept for that video on this phone. **Send the clip list** shares a small file and a plain list of each clip's start and end. Marking changes nothing.
+
+**Cut the clips to my Camera Roll** cuts each marked stretch into its own video (re-encoded, so each starts and ends where you marked), saves it in an album named "Livo: Clips from" and the video's name, and removes the temporary file. Livo checks free space first and says plainly if there is not enough, and one clip failing never stops the others. The original is never changed.
 
 ## Save a frame as a photo
 
