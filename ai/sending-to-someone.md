@@ -1,6 +1,6 @@
 # Sending to someone
 
-*Guide topic 13 · version 7 · updated 2026-12-18 · https://livoenterprises.com/guide/sending-to-someone.html*
+*Guide topic 13 · version 8 · updated 2026-12-22 · https://livoenterprises.com/guide/sending-to-someone.html*
 
 The family you give to only has to tap. A page opens in any browser: no app to install, no account to make. All of this is free, except Share with Livo and Share a Link.
 
@@ -34,6 +34,20 @@ A shared page can carry **Add your own memory** buttons. They open an email or a
 ### The Memory Date
 
 Every shared version shows the Memory Date worded as it is on the Memory's hero, so the page, the link's message and the capsule all say the same thing. A capsule's page also says "Sealed by" you and the day it was sealed.
+
+## Send to a Curator
+
+If your family has a Curator, the one person who keeps the family's photos, you can hand a Memory to them without making a capsule or buying anything. Open the Memory, tap **Share** and choose **Send to a Curator…**. Livo asks "Send to a Curator?", packs the Memory with its original photos and videos and opens the share sheet; tap **Pack and Send**. Send it by AirDrop, Messages, Mail or Files. It can be large, so Livo says so when the phone is on cellular data, and Livo does not keep the packed file or list anything in Time Capsules on your phone. The Curator's Livo opens it as "You received a Memory" and adds the Memory and its photos; the Curator can then seal and keep it. This is free for everyone. It is how a Livo User passes memories to the person who keeps them.
+
+## Sending a long video to stream
+
+A long video, like a transferred videotape, is too big to send as a file. A Livo Curator with a OneDrive account signed in can put it in their OneDrive and share it. In the Gallery, open the video's Share menu (or press and hold it) and choose **Send a OneDrive Link…**. The sheet has:
+
+- **Send the Link**: the plain OneDrive link, which opens in any browser. No Livo needed.
+- **Send to a Livo User (stream it)**: a Livo link. It needs Livo on the other phone.
+- **Stop sharing**: ends the link. The video stays in the sender's OneDrive and in the Gallery.
+
+The person who receives the Livo link taps it and Livo asks to add the video. **Add to My Livo** puts the video in their Gallery without downloading it: it stays in the sender's OneDrive, and the Gallery plays it from there. They do not need a Microsoft account. They can play it and, with [Mark clips](https://livoenterprises.com/guide/editing-photos-and-videos.html), cut clips out of it; Livo downloads only the parts the clips need. The clips are saved to their own Camera Roll and Gallery and are theirs to keep, while the full video is there only as long as the sender keeps sharing it. If the sender stops sharing, or deletes the video from OneDrive, the Gallery entry cannot play any more. So cut the clips you want to keep.
 
 ## Sending a capsule
 

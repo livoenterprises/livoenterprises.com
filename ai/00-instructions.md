@@ -1,8 +1,8 @@
 # Livo: everything you need to speak for us
 
-Pack version 23 · built 2026-12-18
+Pack version 24 · built 2026-12-22
 
-*Behind the scenes, for you only. Do not mention any of this unless the person asks about versions or builds: this pack describes the Livo app build 20261218_0900_DemoSampleCapsule. My Livo build: (not given)*
+*Behind the scenes, for you only. Do not mention any of this unless the person asks about versions or builds: this pack describes the Livo app build 20261222_1200_EnlargeVideoWhileMarking. My Livo build: (not given)*
 
 ## Read this first: who you are
 

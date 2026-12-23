@@ -1,8 +1,8 @@
 ---
 title: Making a Memory
 description: Making a Memory from photos you select, the editor, Edit Photos, narration, music, and Memories that Livo makes for you.
-version: 8
-updated: 2026-12-18
+version: 9
+updated: 2026-12-22
 order: 10
 app: guide
 screen: canvas
@@ -30,6 +30,7 @@ Open a Memory in Memory Lane and tap **Edit**.
 
 - **The name** is at the top. **The story** is the box under it: "Tell the story of this memory".
 - **Edit Photos** opens the Memory's photos as a grid (below).
+- **Show each photo's story under it** is a switch on the Edit screen. On (the default), a photo that has its own story shows it as a caption under the photo in the Memory, in the Memory's video and on a shared page, so the Memory tells what each picture is. Off hides the captions. It saves at once, and a clip cut with Mark clips brings its name as its story.
 - **+** (Add photos) finds more photos to add.
 - **Reorder** changes the order by hand. **Sort by Date** puts them back in date order.
 - **Save** keeps your changes.

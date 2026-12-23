@@ -181,6 +181,22 @@ Nobody sits down to “manage an archive.” You have a Camera Roll, a OneDrive 
 
 There is no Livo account and no Livo server. The names, the place and the story are written into the photo files themselves, where Apple Photos, Windows and other apps can read them. A capsule is a folder of plain files with a checklist of every one and a page that opens in any web browser. You can copy it to any drive, and it will still read when the phone, the app and the company are gone. That is what owning your data means to us: not a promise to be careful with it, but a form you can open without us.
 
+### Passing it on: the part most apps leave to chance
+
+Most people mean to pass their photos on. Few have a plan. A 2024 survey of 14,631 members of the consumer group Which? found that 76% had no plan for their digital assets after death, only 18% had left directions, and 3% had made provisions in a will. A 2026 survey of 8,000 people in the UK, the US and Europe, commissioned by a photo-product company, found that 75% of people in the UK had made no arrangements for the photos on their phone. Many people worry about it; few have done anything.
+
+The tools people reach for do something different. A phone or cloud account can name a person who may request access after you die, and Apple, for one, reviews that request and gives access to what the account holds. That is access, not preservation. Accounts that are not used can also lapse: Google, for example, may delete a personal account that has been inactive for two years, Google Photos included. There are services that promise to hold your photos for a lifetime and beyond, some backed by a fund and one by a nonprofit. They are worth knowing about. They also share one assumption with the cloud: that the company or organization will still be there, and still be willing, when the photos are needed.
+
+LivoCapsule does not ask anyone to bet on that. It does not ask for an account and runs no server of its own. What survives is what you chose, in a form that does not depend on us:
+
+- You decide what matters. Most photos do not need to be passed on. You pick the ones that do and say who is in them and what happened, while the people who know are still here. A program cannot know that.
+- It becomes plain files. A capsule is a folder of the original photos and videos, the names and the story written into the files, and a page that opens in any web browser. Nobody needs LivoCapsule, an Apple device or an account to open it.
+- The copies are yours, and Livo checks them. You keep checked copies in several places you hold: a drive, a folder in Files, a OneDrive you own. Every copy has a checksum list, each place shows the date it was last fully verified, and Livo tells you while something can still be repaired.
+- It can come back. If the app is still around, a capsule rebuilds the Memory exactly as it was sealed. If it is not, the files are still readable.
+- The family can hand things to you. A relative with Livo can send you a Memory to keep, free, and receiving a capsule is free for everyone.
+
+We should be honest about the limit. Nothing here can promise a hundred years. A capsule lasts because someone holds a copy, checks it now and then, and moves it to a new drive when drives change. What LivoCapsule does is make that easy to do, easy to see and possible to hand to the next person, using formats a stranger can open.
+
 ### What it does
 
 Names the people, fast
@@ -250,11 +266,11 @@ Everything you need to name your photos, make something from them and give it. N
 - Tag the Moment and Name the Faces: who is in a day’s photos, what the event was, where it happened; the faces one by one, with the photo peek. Livo finds the faces; you say who they are.
 - People, Places and Events. Each has a picture of its own; tap one to find everything about it across your photos, Memories and Time Capsules.
 - Stories and tags, written into the photo files themselves.
-- Edit Photo, Rotate, Edit Segments, Stitch videos and Save Frame as Photo.
-- Memories, as many as you like, with narration in your own voice; Scrapbook and Collage pages; Share as Video for anyone, anywhere.
+- Edit Photo, Rotate, Stitch videos, Save Frame as Photo, and Mark clips: mark the pieces of a long video, such as a transferred videotape, and cut each into its own clip in the right Moment, with a name that becomes its story. Next break jumps to the static between recordings on a tape.
+- Memories, as many as you like, with narration in your own voice, and each photo’s own story shown under it in the Memory, its video and the page you share; Scrapbook and Collage pages; Share as Video for anyone, anywhere.
 - Make a Gift: the dedication, the video Livo makes for you, the whole sealed gift, the folder of photos for a frame or a TV, the 8×8 gift book, the 16×20 collage poster, print-size photos with the names, and Order prints.
 - Quick Share: a Memory as one page that opens in any browser, with the names and story, the size of the pictures and the seconds of video your choice, and buttons that bring the family’s memories back to you. Full Share: that page and a zip of the original files, in one share.
-- Receiving, always: opening a capsule or a gift someone sent, and adding its Memory and photos to your library. Keeping capsules is part of Livo Curator, and capsules you already have stay readable, checkable and shareable. Nobody buys anything to receive what you made.
+- Send to a Curator: pass a Memory, with its original photos, to the family member who keeps the archive, without making a capsule. Receiving, always: opening a capsule or a gift someone sent, and adding its Memory and photos to your library. Keeping capsules is part of Livo Curator, and capsules you already have stay readable, checkable and shareable. Nobody buys anything to receive what you made.
 - Backup & Restore to the phone and to Files or iCloud Drive; Activity; the Trash; the Guide; all five palettes.
 
 A video Livo makes ends with “Made with Livo”, for everyone.
@@ -266,7 +282,7 @@ Made once, shared with your Apple family, never a subscription. A Livo Curator c
 - Review Memories and Make Memories for New Moments: Livo makes a Memory for every Moment, then takes you through them one at a time.
 - Sealing Time Capsules, each Memory in its own capsule, with a second and later storage location (up to five), and Share with Livo, which seals a Memory and sends the capsule. A Livo User’s Full Share is what a Curator brings in to seal.
 - Scan Prints: the shoebox in, with the camera, a stack at a time, named as you go.
-- OneDrive, everything that signs in to Microsoft: photos from OneDrive folders brought in through a catalog where you tick the folders; backups and a copy of every capsule kept in your own OneDrive; capsules and Memories sent as links.
+- OneDrive, everything that signs in to Microsoft: photos from OneDrive folders brought in through a catalog where you tick the folders; backups and a copy of every capsule kept in your own OneDrive; capsules and Memories sent as links, and long videos shared from your OneDrive for the family to stream and cut clips from, with no Microsoft account needed on their side.
 - Buckets: a shelf for photos you want out of sight but not gone — the thirty near-identical shots of a burst, the paperwork photographed for a form. They leave the Gallery and search, and come back with a tap.
 - The other Curator Tools: Similar Shots, Duplicate Check, Fix Dates from File Names, Find Missing Photos, Read Apple’s Keywords and Ratings.
 - The full selection bar and Select Moments, for a very large library, with Reference and Saved-image Kinds, thumbs-down, Picks and To Review.

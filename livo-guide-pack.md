@@ -1,8 +1,8 @@
 # Livo: everything you need to speak for us
 
-Pack version 23 · built 2026-12-18
+Pack version 24 · built 2026-12-22
 
-*Behind the scenes, for you only. Do not mention any of this unless the person asks about versions or builds: this pack describes the Livo app build 20261218_0900_DemoSampleCapsule. My Livo build: (not given)*
+*Behind the scenes, for you only. Do not mention any of this unless the person asks about versions or builds: this pack describes the Livo app build 20261222_1200_EnlargeVideoWhileMarking. My Livo build: (not given)*
 
 ## Read this first: who you are
 
@@ -162,11 +162,11 @@ The topics, in order. Each is also at https://livoenterprises.com/guide/<name>.h
 6. **Naming the faces** — How Livo helps you name everyone in a Moment, quickly and by hand.
 7. **Events and the story** — Naming what happened (an Event with its dates, people and places), writing a line of story on the photos, and tags.
 8. **Finding photos** — The Filter and Livo Search — the two ways to find photos by who, where, when and what.
-9. **Editing photos and videos** — Rotate, crop and adjust a photo, cut a long video into dated segments, save one frame of a video as a photo, and join clips into one video. Livo never changes the original.
+9. **Editing photos and videos** — Rotate, crop and adjust a photo, mark and cut clips from a long video (a transferred videotape, a video someone sent you), save one frame of a video as a photo, and join clips into one video. Livo never changes the original.
 10. **Making a Memory** — Making a Memory from photos you select, the editor, Edit Photos, narration, music, and Memories that Livo makes for you.
 11. **Memory Lane** — Your Memories as a grid by year, opening and sharing a Memory, selecting several, the Review, and sealing what is new.
 12. **Time Capsules** — Sealing Memories into a Time Capsule, what is inside one, where copies go, and how anyone can open it, with or without Livo.
-13. **Sending to someone** — Sharing a Memory as a page the family only has to tap (Quick Share), with the original files (Full Share), or as a video; sending a Time Capsule; and receiving one.
+13. **Sending to someone** — Sharing a Memory as a page the family only has to tap (Quick Share), with the original files (Full Share), or as a video; sending a Memory to a Curator; sending a video to stream; sending a Time Capsule; and receiving one.
 14. **Making a gift** — Turning a Memory into a gift - a dedication, a video Livo makes for you, and every way to hand it over - and what the person receives.
 15. **Order prints** — Print-size photos, the gift book, a poster, and a book made from any Memories and pages in your order, ready for a print service or your own printer.
 16. **Keeping capsules safe** — How Livo keeps at least two copies of every Time Capsule, checks them, and tells you while a problem can still be fixed.
@@ -588,13 +588,13 @@ With one photo selected, **Find Moment** jumps to the Moment it belongs to and s
 
 # Topic: Editing photos and videos
 
-*Guide topic 9 · version 10 · updated 2026-12-18 · https://livoenterprises.com/guide/editing-photos-and-videos.html*
+*Guide topic 9 · version 11 · updated 2026-12-22 · https://livoenterprises.com/guide/editing-photos-and-videos.html*
 
 Every edit in Livo makes a new photo or video next to the original. The original is never changed, and nothing is deleted.
 
 ### The one rule
 
-Livo does not touch the files you brought in. Rotate is a note Livo keeps for itself. Edit Photo, Edit Segments, Save Frame and Stitch each make a **new** file, saved where the original lives (the Camera Roll, or with Livo Curator the same OneDrive folder), and bring it into Livo with its own badge and its own line in the Filter. The original stays as it was. If you want it out of the way afterwards, a Bucket (part of Livo Curator) takes it off the Gallery without deleting it.
+Livo does not touch the files you brought in. Rotate is a note Livo keeps for itself. Edit Photo, cutting clips, Save Frame and Stitch each make a **new** file, saved where the original lives (the Camera Roll, or with Livo Curator the same OneDrive folder), and bring it into Livo with its own badge and its own line in the Filter. The original stays as it was. If you want it out of the way afterwards, a Bucket (part of Livo Curator) takes it off the Gallery without deleting it.
 
 ### Rotate
 
@@ -604,32 +604,29 @@ Select a photo and tap **Rotate** in the bottom bar, or use the Rotate button in
 
 Open a photo full screen and tap **Edit Photo**. Two tools: **Crop** (drag the corners or the box) and **Adjust** (Brightness and Contrast). **Save** writes a new photo, `Edited_` and the time, to the Camera Roll or the OneDrive folder; it shows in the Moment of the original's date with the edited badge. The Filter has **Edited Photos Only**.
 
-### Edit Segments
-
-Edit Segments is free, like Edit Photo and Rotate.
-
-For a long recording — a transferred videotape, an hour of a party — open the video full screen and tap the film button, **Edit Segments**. It is a mark-in, mark-out editor:
-
-1. Find where a recording starts: drag the filmstrip, nudge a second at a time, or play, fast-forward and rewind and watch for the break.
-2. Tap **Mark Start**. Once a start is marked the same button reads **Move Start**.
-3. Set **Date/time on tape** — read it off the picture if the tape shows one, or your best memory.
-4. Find where it ends and tap **End & Save**.
-
-Livo saves that stretch as a new video named with the date you typed, so it lands in the Moment of that date, not the day the tape was transferred. The next segment starts where this one ended, so you work along the tape in order. Each segment carries the segment badge; the Filter has **Edited Segments Only**. The long original is untouched.
-
 ### Mark clips
 
-Open any video full screen, tap **…** and choose **Mark clips…**. The screen has the video, a slider, play and pause, nudges of −10 s, −1 s, −0.1 s, +0.1 s, +1 s and +10 s, and two buttons. **Mark Start** records the player's own position; **Mark End** (at least half a second later) keeps a clip. Name each clip in its row; **Play it** plays just that clip and **Go to start** jumps there; swipe a row to delete it. Your marks are kept for that video on this phone. **Send the clip list** shares a small file and a plain list of each clip's start and end. Marking changes nothing.
+Mark clips is how Livo cuts pieces out of a long video: a transferred videotape, an hour of a party, or a video someone shared with you. It is free, and it replaces the older Edit Segments screen. Open a video full screen and tap the **scissors**. The screen has the video, a slider, play and pause, nudges of −10 s, −1 s, −0.1 s, +0.1 s, +1 s and +10 s, and the marking buttons. Marking changes nothing; cutting makes new videos and never touches the original.
 
-**Cut the clips to my Camera Roll** cuts each marked stretch into its own video (re-encoded, so each starts and ends where you marked), saves it in an album named "Livo: Clips from" and the video's name, and removes the temporary file. Livo checks free space first and says plainly if there is not enough, and one clip failing never stops the others. The original is never changed.
+**Marking a clip.** Find where a clip starts and tap **Mark Start**; find where it ends and tap **Mark End** (at least half a second later). Once a button has been used it shows the time it marked, for example **Start 6:47.1 ✓**, so you can see at a glance what you have done. Name each clip in its row. **Play it** plays just that clip and **Go to start** jumps there. Swipe a row to delete the mark; that removes only the mark, never a clip already cut. Your marks are kept for that video on this phone, and **Send the clip list** shares a small file and a plain list of each clip's start and end.
+
+**Finding the breaks on a tape.** On a transferred videotape the picture breaks into static between recordings. **Next break** looks ahead from where you are, for up to ten minutes of video, and jumps to the place where the picture turns to static, so you do not have to fast-forward and watch. **Clip to next break** marks a clip from where you are to that place in one tap, and **Stop** ends a search. It is a help, not a judge: it can miss a break or find one that is not there, so check the spot and nudge it. It looks at the picture only, on the phone, and nothing leaves it.
+
+**A bigger picture.** The arrows in the corner of the video make it larger while it plays. The play controls, the nudges and the Mark Start and Mark End buttons stay on the screen, so you can mark an end while you watch large. Tap the arrows again to bring the clip list back.
+
+**Cutting.** **Cut the clips to my Camera Roll** cuts each marked stretch into its own video (re-encoded, so each starts and ends where you marked) and saves it in an album named "Livo: Clips from" and the video's name. Livo then brings each clip into your Gallery on its own, in the same Moment as the video and dated the video's date, and the clip's name becomes its story. Each row says whether the clip is in your Camera Roll and in your Gallery, and has **Copy name** and **Show in Gallery**. Press the button again after adding more marks and Livo cuts only the new clips (the button counts them); a clip already saved is skipped, and **Cut again** on its row makes it fresh if you want that. Livo checks free space first and says plainly if there is not enough, and one clip failing never stops the others.
+
+**A video someone shared with you.** If the video is one a Livo Curator sent you as a OneDrive link (see [Sending to someone](https://livoenterprises.com/guide/sending-to-someone.html)), you can mark and cut it without a Microsoft account. Livo shows "Downloading…" and fetches only the parts of the video your marks need, with a progress bar and the speed, then cuts from that. If it cannot fetch only the parts, it downloads the whole video, after checking there is room.
+
+**Back to the video.** A clip cut by Mark clips remembers the video it came from. Open the clip full screen, tap the **…** menu and choose **Go to the original video**; Info has the same link under the file name. On the original video, **Show the clips cut from this video** lists them. Clips cut before this was added have no link.
 
 ### Save a frame as a photo
 
-On the same Edit Segments screen, stop on the picture you want — the face, the cake, the moment — and tap **Save Frame as Photo**. Livo takes that one frame at the video's full size and saves it as a new photo in your Camera Roll, dated the video's date plus the time into the video, so it sits right after the video in the same Moment. Nothing is copied from the video: the frame starts with no story or tags, and you add what it needs. The tile carries the frame badge; Info says which video it came from and where; the Filter has **Video Frames Only**. A frame is never sharper than the video it came from.
+On the Mark clips screen, stop on the picture you want — the face, the cake, the moment — and tap **Save Frame as Photo**. Livo takes that one frame at the video's full size and saves it as a new photo in your Camera Roll, dated the video's date plus the time into the video, so it sits right after the video in the same Moment. Nothing is copied from the video: the frame starts with no story or tags, and you add what it needs. The tile carries the frame badge; Info says which video it came from and where; the Filter has **Video Frames Only**. A frame is never sharper than the video it came from.
 
 ### Stitch
 
-Select two or more videos in the Gallery and tap **Stitch** in the bottom bar. Livo lists the clips in the order they were taken, the total running time, and where the result will go (where the first clip lives). **Stitch** makes one new video of all of them, end to end. When the clips are all the same way up it is joined without re-encoding, so nothing is lost; otherwise it is re-encoded. **Stop** works at any time before saving starts: it cancels the join, removes any partial file and says "Stopped; nothing was saved." Clips with no date go last, and the result is dated by the earliest dated clip. The result has the stitched badge; the Filter has **Stitched Videos Only**. Edit Segments works on a stitched video like any other.
+Select two or more videos in the Gallery and tap **Stitch** in the bottom bar. Livo lists the clips in the order they were taken, the total running time, and where the result will go (where the first clip lives). **Stitch** makes one new video of all of them, end to end. When the clips are all the same way up it is joined without re-encoding, so nothing is lost; otherwise it is re-encoded. **Stop** works at any time before saving starts: it cancels the join, removes any partial file and says "Stopped; nothing was saved." Clips with no date go last, and the result is dated by the earliest dated clip. The result has the stitched badge; the Filter has **Stitched Videos Only**. Mark clips works on a stitched video like any other. Videos cut with the older Edit Segments screen keep their segment badge, and the Filter still has **Edited Segments Only**.
 
 ### What Livo does not do
 
@@ -639,7 +636,7 @@ Trim a video in place, change its speed, add titles or music, or edit sound. A M
 
 # Topic: Making a Memory
 
-*Guide topic 10 · version 8 · updated 2026-12-18 · https://livoenterprises.com/guide/making-a-memory.html*
+*Guide topic 10 · version 9 · updated 2026-12-22 · https://livoenterprises.com/guide/making-a-memory.html*
 
 A Memory is a set of photos in order, a name, a story, and your voice if you want it. It is what gets shared, given and sealed.
 
@@ -664,6 +661,7 @@ Open a Memory in Memory Lane and tap **Edit**.
 
 - **The name** is at the top. **The story** is the box under it: "Tell the story of this memory".
 - **Edit Photos** opens the Memory's photos as a grid (below).
+- **Show each photo's story under it** is a switch on the Edit screen. On (the default), a photo that has its own story shows it as a caption under the photo in the Memory, in the Memory's video and on a shared page, so the Memory tells what each picture is. Off hides the captions. It saves at once, and a clip cut with Mark clips brings its name as its story.
 - **+** (Add photos) finds more photos to add.
 - **Reorder** changes the order by hand. **Sort by Date** puts them back in date order.
 - **Save** keeps your changes.
@@ -814,7 +812,7 @@ Re-sealing a Memory makes a new capsule and keeps the old one under Older Versio
 
 # Topic: Sending to someone
 
-*Guide topic 13 · version 7 · updated 2026-12-18 · https://livoenterprises.com/guide/sending-to-someone.html*
+*Guide topic 13 · version 8 · updated 2026-12-22 · https://livoenterprises.com/guide/sending-to-someone.html*
 
 The family you give to only has to tap. A page opens in any browser: no app to install, no account to make. All of this is free, except Share with Livo and Share a Link.
 
@@ -848,6 +846,20 @@ A shared page can carry **Add your own memory** buttons. They open an email or a
 #### The Memory Date
 
 Every shared version shows the Memory Date worded as it is on the Memory's hero, so the page, the link's message and the capsule all say the same thing. A capsule's page also says "Sealed by" you and the day it was sealed.
+
+### Send to a Curator
+
+If your family has a Curator, the one person who keeps the family's photos, you can hand a Memory to them without making a capsule or buying anything. Open the Memory, tap **Share** and choose **Send to a Curator…**. Livo asks "Send to a Curator?", packs the Memory with its original photos and videos and opens the share sheet; tap **Pack and Send**. Send it by AirDrop, Messages, Mail or Files. It can be large, so Livo says so when the phone is on cellular data, and Livo does not keep the packed file or list anything in Time Capsules on your phone. The Curator's Livo opens it as "You received a Memory" and adds the Memory and its photos; the Curator can then seal and keep it. This is free for everyone. It is how a Livo User passes memories to the person who keeps them.
+
+### Sending a long video to stream
+
+A long video, like a transferred videotape, is too big to send as a file. A Livo Curator with a OneDrive account signed in can put it in their OneDrive and share it. In the Gallery, open the video's Share menu (or press and hold it) and choose **Send a OneDrive Link…**. The sheet has:
+
+- **Send the Link**: the plain OneDrive link, which opens in any browser. No Livo needed.
+- **Send to a Livo User (stream it)**: a Livo link. It needs Livo on the other phone.
+- **Stop sharing**: ends the link. The video stays in the sender's OneDrive and in the Gallery.
+
+The person who receives the Livo link taps it and Livo asks to add the video. **Add to My Livo** puts the video in their Gallery without downloading it: it stays in the sender's OneDrive, and the Gallery plays it from there. They do not need a Microsoft account. They can play it and, with [Mark clips](https://livoenterprises.com/guide/editing-photos-and-videos.html), cut clips out of it; Livo downloads only the parts the clips need. The clips are saved to their own Camera Roll and Gallery and are theirs to keep, while the full video is there only as long as the sender keeps sharing it. If the sender stops sharing, or deletes the video from OneDrive, the Gallery entry cannot play any more. So cut the clips you want to keep.
 
 ### Sending a capsule
 
@@ -1039,7 +1051,7 @@ Nothing is ever deleted on its own, on a schedule, or because space is low. Livo
 
 # Topic: Free, and Livo Curator
 
-*Guide topic 19 · version 11 · updated 2026-12-14 · https://livoenterprises.com/guide/livo-and-livo-plus.html*
+*Guide topic 19 · version 12 · updated 2026-12-22 · https://livoenterprises.com/guide/livo-and-livo-plus.html*
 
 Livo is free for everyone, and that includes making gifts and sharing Memories. Livo Curator is one purchase, made once, for the person who keeps the family's archive. It was called Livo Plus until December 2026.
 
@@ -1052,7 +1064,7 @@ A Livo User is anyone who has Livo, and it costs nothing. Everything you need to
 - Open, tag and describe photos: people, places, tags and a story. [Name the Faces](https://livoenterprises.com/guide/naming-the-faces.html) from a Moment, or from the Gallery's **≡** menu.
 - Make and edit Memories, and share them: **Quick Share** (a page anyone can open), **Full Share** (the page and the original files), as a video, or as the photos. See [Sending to someone](https://livoenterprises.com/guide/sending-to-someone.html).
 - **Make a Gift**: the dedication and video, the gift book, the collage poster, print-size photos with the names, and **Order prints**. See [Making a gift](https://livoenterprises.com/guide/making-a-gift.html).
-- Edit Photo, Rotate, **Stitch** videos together, **Edit Segments** and **Save Frame as Photo**.
+- Edit Photo, Rotate, **Stitch** videos together, **Mark clips** (cut a long video into clips) and **Save Frame as Photo**.
 - Memory Lane and Events.
 - Receive a Time Capsule someone sends you, keep it in one storage location, have it checked, and pass it on as a file.
 - Backup & Restore, to the phone and to a folder in Files.
@@ -1264,7 +1276,7 @@ Deleted photos, Memories, capsules, people and places wait in the Trash ([Organi
 
 # Topic: Settings and Livo Curator
 
-*Guide topic 25 · version 14 · updated 2026-12-18 · https://livoenterprises.com/guide/settings-and-your-look.html*
+*Guide topic 25 · version 15 · updated 2026-12-22 · https://livoenterprises.com/guide/settings-and-your-look.html*
 
 Settings is short on purpose. Most of what you need day to day is under Organize.
 
@@ -1294,7 +1306,7 @@ There is no Curator switch in Settings. With Livo Curator, the Curator Tools in 
 
 ### What is free
 
-Livo is free, with no count of photos, Memories or gifts, and it includes making gifts, Order prints, Stitch, Edit Segments, Save Frame, Name the Faces, Quick Share and Full Share. **Livo Curator** is the one purchase, for the person who keeps the family's archive: Review Memories, sealing capsules and more storage locations, Curator Tools, Buckets, and everything that signs in to Microsoft. It never takes anything away, and nothing you have made is ever locked. The whole list: [Free, and Livo Curator](https://livoenterprises.com/guide/livo-and-livo-plus.html).
+Livo is free, with no count of photos, Memories or gifts, and it includes making gifts, Order prints, Stitch, Mark clips, Save Frame, Name the Faces, Quick Share and Full Share. **Livo Curator** is the one purchase, for the person who keeps the family's archive: Review Memories, sealing capsules and more storage locations, Curator Tools, Buckets, and everything that signs in to Microsoft. It never takes anything away, and nothing you have made is ever locked. The whole list: [Free, and Livo Curator](https://livoenterprises.com/guide/livo-and-livo-plus.html).
 
 ---
 
@@ -1886,6 +1898,22 @@ Nobody sits down to “manage an archive.” You have a Camera Roll, a OneDrive 
 
 There is no Livo account and no Livo server. The names, the place and the story are written into the photo files themselves, where Apple Photos, Windows and other apps can read them. A capsule is a folder of plain files with a checklist of every one and a page that opens in any web browser. You can copy it to any drive, and it will still read when the phone, the app and the company are gone. That is what owning your data means to us: not a promise to be careful with it, but a form you can open without us.
 
+### Passing it on: the part most apps leave to chance
+
+Most people mean to pass their photos on. Few have a plan. A 2024 survey of 14,631 members of the consumer group Which? found that 76% had no plan for their digital assets after death, only 18% had left directions, and 3% had made provisions in a will. A 2026 survey of 8,000 people in the UK, the US and Europe, commissioned by a photo-product company, found that 75% of people in the UK had made no arrangements for the photos on their phone. Many people worry about it; few have done anything.
+
+The tools people reach for do something different. A phone or cloud account can name a person who may request access after you die, and Apple, for one, reviews that request and gives access to what the account holds. That is access, not preservation. Accounts that are not used can also lapse: Google, for example, may delete a personal account that has been inactive for two years, Google Photos included. There are services that promise to hold your photos for a lifetime and beyond, some backed by a fund and one by a nonprofit. They are worth knowing about. They also share one assumption with the cloud: that the company or organization will still be there, and still be willing, when the photos are needed.
+
+LivoCapsule does not ask anyone to bet on that. It does not ask for an account and runs no server of its own. What survives is what you chose, in a form that does not depend on us:
+
+- You decide what matters. Most photos do not need to be passed on. You pick the ones that do and say who is in them and what happened, while the people who know are still here. A program cannot know that.
+- It becomes plain files. A capsule is a folder of the original photos and videos, the names and the story written into the files, and a page that opens in any web browser. Nobody needs LivoCapsule, an Apple device or an account to open it.
+- The copies are yours, and Livo checks them. You keep checked copies in several places you hold: a drive, a folder in Files, a OneDrive you own. Every copy has a checksum list, each place shows the date it was last fully verified, and Livo tells you while something can still be repaired.
+- It can come back. If the app is still around, a capsule rebuilds the Memory exactly as it was sealed. If it is not, the files are still readable.
+- The family can hand things to you. A relative with Livo can send you a Memory to keep, free, and receiving a capsule is free for everyone.
+
+We should be honest about the limit. Nothing here can promise a hundred years. A capsule lasts because someone holds a copy, checks it now and then, and moves it to a new drive when drives change. What LivoCapsule does is make that easy to do, easy to see and possible to hand to the next person, using formats a stranger can open.
+
 ### What it does
 
 Names the people, fast
@@ -1955,11 +1983,11 @@ Everything you need to name your photos, make something from them and give it. N
 - Tag the Moment and Name the Faces: who is in a day’s photos, what the event was, where it happened; the faces one by one, with the photo peek. Livo finds the faces; you say who they are.
 - People, Places and Events. Each has a picture of its own; tap one to find everything about it across your photos, Memories and Time Capsules.
 - Stories and tags, written into the photo files themselves.
-- Edit Photo, Rotate, Edit Segments, Stitch videos and Save Frame as Photo.
-- Memories, as many as you like, with narration in your own voice; Scrapbook and Collage pages; Share as Video for anyone, anywhere.
+- Edit Photo, Rotate, Stitch videos, Save Frame as Photo, and Mark clips: mark the pieces of a long video, such as a transferred videotape, and cut each into its own clip in the right Moment, with a name that becomes its story. Next break jumps to the static between recordings on a tape.
+- Memories, as many as you like, with narration in your own voice, and each photo’s own story shown under it in the Memory, its video and the page you share; Scrapbook and Collage pages; Share as Video for anyone, anywhere.
 - Make a Gift: the dedication, the video Livo makes for you, the whole sealed gift, the folder of photos for a frame or a TV, the 8×8 gift book, the 16×20 collage poster, print-size photos with the names, and Order prints.
 - Quick Share: a Memory as one page that opens in any browser, with the names and story, the size of the pictures and the seconds of video your choice, and buttons that bring the family’s memories back to you. Full Share: that page and a zip of the original files, in one share.
-- Receiving, always: opening a capsule or a gift someone sent, and adding its Memory and photos to your library. Keeping capsules is part of Livo Curator, and capsules you already have stay readable, checkable and shareable. Nobody buys anything to receive what you made.
+- Send to a Curator: pass a Memory, with its original photos, to the family member who keeps the archive, without making a capsule. Receiving, always: opening a capsule or a gift someone sent, and adding its Memory and photos to your library. Keeping capsules is part of Livo Curator, and capsules you already have stay readable, checkable and shareable. Nobody buys anything to receive what you made.
 - Backup & Restore to the phone and to Files or iCloud Drive; Activity; the Trash; the Guide; all five palettes.
 
 A video Livo makes ends with “Made with Livo”, for everyone.
@@ -1971,7 +1999,7 @@ Made once, shared with your Apple family, never a subscription. A Livo Curator c
 - Review Memories and Make Memories for New Moments: Livo makes a Memory for every Moment, then takes you through them one at a time.
 - Sealing Time Capsules, each Memory in its own capsule, with a second and later storage location (up to five), and Share with Livo, which seals a Memory and sends the capsule. A Livo User’s Full Share is what a Curator brings in to seal.
 - Scan Prints: the shoebox in, with the camera, a stack at a time, named as you go.
-- OneDrive, everything that signs in to Microsoft: photos from OneDrive folders brought in through a catalog where you tick the folders; backups and a copy of every capsule kept in your own OneDrive; capsules and Memories sent as links.
+- OneDrive, everything that signs in to Microsoft: photos from OneDrive folders brought in through a catalog where you tick the folders; backups and a copy of every capsule kept in your own OneDrive; capsules and Memories sent as links, and long videos shared from your OneDrive for the family to stream and cut clips from, with no Microsoft account needed on their side.
 - Buckets: a shelf for photos you want out of sight but not gone — the thirty near-identical shots of a burst, the paperwork photographed for a form. They leave the Gallery and search, and come back with a tap.
 - The other Curator Tools: Similar Shots, Duplicate Check, Fix Dates from File Names, Find Missing Photos, Read Apple’s Keywords and Ratings.
 - The full selection bar and Select Moments, for a very large library, with Reference and Saved-image Kinds, thumbs-down, Picks and To Review.

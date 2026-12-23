@@ -1,8 +1,8 @@
 ---
 title: Free, and Livo Curator
 description: Exactly what is free in Livo, what the one purchase (Livo Curator) adds, and the rules that hold either way.
-version: 11
-updated: 2026-12-14
+version: 12
+updated: 2026-12-22
 order: 19
 app: guide
 screen: plus
@@ -18,7 +18,7 @@ A Livo User is anyone who has Livo, and it costs nothing. Everything you need to
 - Open, tag and describe photos: people, places, tags and a story. [Name the Faces](/guide/naming-the-faces.html) from a Moment, or from the Gallery's **≡** menu.
 - Make and edit Memories, and share them: **Quick Share** (a page anyone can open), **Full Share** (the page and the original files), as a video, or as the photos. See [Sending to someone](/guide/sending-to-someone.html).
 - **Make a Gift**: the dedication and video, the gift book, the collage poster, print-size photos with the names, and **Order prints**. See [Making a gift](/guide/making-a-gift.html).
-- Edit Photo, Rotate, **Stitch** videos together, **Edit Segments** and **Save Frame as Photo**.
+- Edit Photo, Rotate, **Stitch** videos together, **Mark clips** (cut a long video into clips) and **Save Frame as Photo**.
 - Memory Lane and Events.
 - Receive a Time Capsule someone sends you, keep it in one storage location, have it checked, and pass it on as a file.
 - Backup & Restore, to the phone and to a folder in Files.

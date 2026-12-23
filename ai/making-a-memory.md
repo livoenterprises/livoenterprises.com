@@ -1,6 +1,6 @@
 # Making a Memory
 
-*Guide topic 10 · version 8 · updated 2026-12-18 · https://livoenterprises.com/guide/making-a-memory.html*
+*Guide topic 10 · version 9 · updated 2026-12-22 · https://livoenterprises.com/guide/making-a-memory.html*
 
 A Memory is a set of photos in order, a name, a story, and your voice if you want it. It is what gets shared, given and sealed.
 
@@ -25,6 +25,7 @@ Open a Memory in Memory Lane and tap **Edit**.
 
 - **The name** is at the top. **The story** is the box under it: "Tell the story of this memory".
 - **Edit Photos** opens the Memory's photos as a grid (below).
+- **Show each photo's story under it** is a switch on the Edit screen. On (the default), a photo that has its own story shows it as a caption under the photo in the Memory, in the Memory's video and on a shared page, so the Memory tells what each picture is. Off hides the captions. It saves at once, and a clip cut with Mark clips brings its name as its story.
 - **+** (Add photos) finds more photos to add.
 - **Reorder** changes the order by hand. **Sort by Date** puts them back in date order.
 - **Save** keeps your changes.
