@@ -18,7 +18,7 @@ Open a photo full screen and tap **Edit Photo**. Two tools: **Crop** (drag the c
 
 ## Mark clips
 
-Mark clips is how Livo cuts pieces out of a long video: a transferred videotape, an hour of a party, or a video someone shared with you. It is free. Open a video full screen and tap the **scissors**. The screen has a small video at the top, a slider with a play button, and two tabs: **Clips**, where your list is, and **Mark by hand**, where you find and mark a place yourself. The arrows in the corner of the video make it larger while it plays, with the movement and mark buttons still under it. Marking changes nothing; cutting makes new videos and never touches the original.
+Mark clips is how Livo cuts pieces out of a long video: a transferred videotape, an hour of a party, or a video someone shared with you. It is free. Press and hold a video in the Gallery and choose **Mark clips** (the scissors), or open the video full screen and tap the **scissors**. The screen has a small video at the top, a slider with a play button, and two tabs: **Clips**, where your list is, and **Mark by hand**, where you find and mark a place yourself. The arrows in the corner of the video make it larger while it plays, with the movement and mark buttons still under it. Marking changes nothing; cutting makes new videos and never touches the original.
 
 ## Let Livo find the breaks
 
@@ -53,6 +53,8 @@ The **…** menu also has **Show these clips in the Gallery**, **Save this frame
 **A video someone shared with you.** A video a Livo Curator sent you to stream (see [Sending to someone](https://livoenterprises.com/guide/sending-to-someone.html)) can be marked and cut without a Microsoft account. Livo shows "Downloading…" with a progress bar and fetches what it needs.
 
 **Back to the video.** A clip remembers the video it came from. Press and hold the clip in the Gallery, or open it and tap the **…** menu, and choose **Go to the original video**; Info has the same link. Clips cut before this was added have no link.
+
+**Which videos have clips.** A video you have cut clips from shows an **orange scissors** in the top left corner of its Gallery tile. Press and hold it and choose **Show its clips** to see them. Only clips still in Livo count, so one in the Trash does not, and neither does a clip with no link to its video.
 
 ## Save a frame as a picture
 

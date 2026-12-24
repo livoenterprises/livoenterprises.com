@@ -1,6 +1,6 @@
-version: 27
+version: 28
 built: 2026-12-24
-livo_build: 20261223_2022_KeepDownloadAndCarryOn
+livo_build: 20261224_0928_MarkClipsOnLongPressAndClipMark
 guide_url: https://livoenterprises.com/guide/
 pack_url: https://livoenterprises.com/livo-guide-pack.md
 site_url: https://livoenterprises.com

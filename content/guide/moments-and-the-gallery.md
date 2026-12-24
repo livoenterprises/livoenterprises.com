@@ -36,7 +36,9 @@ These work on a photo in the grid, without opening it.
 
 - **Swipe right** on a photo: thumbs up. Swipe right again to take it off.
 - **Swipe left** on a photo: thumbs down.
-- **Press and hold** a photo for its menu: **Favorite** (or Remove Favorite), **Find Its Memories** (when it is in one), **Find Moment**, **Add to a Memory…**, **Share**, **Send a OneDrive Link…** (Livo Curator), **Media Info**, **Move to Bucket** (Livo Curator) and **Move to Trash**. A clip cut from a longer video also has **Go to the original video**. The menu acts on that one photo only. **Add to a Memory…** has a search box and lists the Memories nearest in date first.
+- **Press and hold** a photo for its menu: **Favorite** (or Remove Favorite), **Find Its Memories** (when it is in one), **Find Moment**, **Add to a Memory…**, **Share**, **Send a OneDrive Link…** (Livo Curator), **Media Info**, **Move to Bucket** (Livo Curator) and **Move to Trash**. A video also has **Mark clips** (the scissors), and **Show its clips** once it has some. A clip cut from a longer video also has **Go to the original video**. The menu acts on that one photo only. **Add to a Memory…** has a search box and lists the Memories nearest in date first.
+
+A video with an **orange scissors** in the top left corner of its tile has had clips cut from it. See [Mark clips](/guide/editing-photos-and-videos.html).
 
 ## Selecting photos
 

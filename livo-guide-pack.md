@@ -1,8 +1,8 @@
 # Livo: everything you need to speak for us
 
-Pack version 27 · built 2026-12-24
+Pack version 28 · built 2026-12-24
 
-*Behind the scenes, for you only. Do not mention any of this unless the person asks about versions or builds: this pack describes the Livo app build 20261223_2022_KeepDownloadAndCarryOn. My Livo build: (not given)*
+*Behind the scenes, for you only. Do not mention any of this unless the person asks about versions or builds: this pack describes the Livo app build 20261224_0928_MarkClipsOnLongPressAndClipMark. My Livo build: (not given)*
 
 ## Read this first: who you are
 
@@ -414,7 +414,9 @@ These work on a photo in the grid, without opening it.
 
 - **Swipe right** on a photo: thumbs up. Swipe right again to take it off.
 - **Swipe left** on a photo: thumbs down.
-- **Press and hold** a photo for its menu: **Favorite** (or Remove Favorite), **Find Its Memories** (when it is in one), **Find Moment**, **Add to a Memory…**, **Share**, **Send a OneDrive Link…** (Livo Curator), **Media Info**, **Move to Bucket** (Livo Curator) and **Move to Trash**. A clip cut from a longer video also has **Go to the original video**. The menu acts on that one photo only. **Add to a Memory…** has a search box and lists the Memories nearest in date first.
+- **Press and hold** a photo for its menu: **Favorite** (or Remove Favorite), **Find Its Memories** (when it is in one), **Find Moment**, **Add to a Memory…**, **Share**, **Send a OneDrive Link…** (Livo Curator), **Media Info**, **Move to Bucket** (Livo Curator) and **Move to Trash**. A video also has **Mark clips** (the scissors), and **Show its clips** once it has some. A clip cut from a longer video also has **Go to the original video**. The menu acts on that one photo only. **Add to a Memory…** has a search box and lists the Memories nearest in date first.
+
+A video with an **orange scissors** in the top left corner of its tile has had clips cut from it. See [Mark clips](https://livoenterprises.com/guide/editing-photos-and-videos.html).
 
 ### Selecting photos
 
@@ -630,7 +632,7 @@ Open a photo full screen and tap **Edit Photo**. Two tools: **Crop** (drag the c
 
 ### Mark clips
 
-Mark clips is how Livo cuts pieces out of a long video: a transferred videotape, an hour of a party, or a video someone shared with you. It is free. Open a video full screen and tap the **scissors**. The screen has a small video at the top, a slider with a play button, and two tabs: **Clips**, where your list is, and **Mark by hand**, where you find and mark a place yourself. The arrows in the corner of the video make it larger while it plays, with the movement and mark buttons still under it. Marking changes nothing; cutting makes new videos and never touches the original.
+Mark clips is how Livo cuts pieces out of a long video: a transferred videotape, an hour of a party, or a video someone shared with you. It is free. Press and hold a video in the Gallery and choose **Mark clips** (the scissors), or open the video full screen and tap the **scissors**. The screen has a small video at the top, a slider with a play button, and two tabs: **Clips**, where your list is, and **Mark by hand**, where you find and mark a place yourself. The arrows in the corner of the video make it larger while it plays, with the movement and mark buttons still under it. Marking changes nothing; cutting makes new videos and never touches the original.
 
 ### Let Livo find the breaks
 
@@ -665,6 +667,8 @@ The **…** menu also has **Show these clips in the Gallery**, **Save this frame
 **A video someone shared with you.** A video a Livo Curator sent you to stream (see [Sending to someone](https://livoenterprises.com/guide/sending-to-someone.html)) can be marked and cut without a Microsoft account. Livo shows "Downloading…" with a progress bar and fetches what it needs.
 
 **Back to the video.** A clip remembers the video it came from. Press and hold the clip in the Gallery, or open it and tap the **…** menu, and choose **Go to the original video**; Info has the same link. Clips cut before this was added have no link.
+
+**Which videos have clips.** A video you have cut clips from shows an **orange scissors** in the top left corner of its Gallery tile. Press and hold it and choose **Show its clips** to see them. Only clips still in Livo count, so one in the Trash does not, and neither does a clip with no link to its video.
 
 ### Save a frame as a picture
 
@@ -2049,7 +2053,7 @@ Everything you need to name your photos, make something from them and give it. N
 - Tag the Moment and Name the Faces: who is in a day’s photos, what the event was, where it happened; the faces one by one, with the photo peek. Livo finds the faces; you say who they are.
 - People, Places and Events. Each has a picture of its own; tap one to find everything about it across your photos, Memories and Time Capsules.
 - Stories and tags, written inside the photo copies you share or seal.
-- Edit Photo, Rotate, Stitch videos, and Mark clips: cut a long video, such as a transferred videotape, into its own clips in the right Moment, each with a name that becomes its story. Find all breaks reads the whole video and suggests a clip for each recording on a tape; you approve the ones you want, or mark them by hand. A frame can be saved as a picture.
+- Edit Photo, Rotate, Stitch videos, and Mark clips: cut a long video, such as a transferred videotape, into its own clips in the right Moment, each with a name that becomes its story. Press and hold a video to start, and an orange scissors shows which videos already have clips. Find all breaks reads the whole video and suggests a clip for each recording on a tape; you approve the ones you want, or mark them by hand. A frame can be saved as a picture.
 - Memories, as many as you like, with narration in your own voice, and each photo’s own story shown under it in the Memory, its video and the page you share; Scrapbook and Collage pages; Share as Video for anyone, anywhere.
 - Make a Gift: the dedication, the video Livo makes for you, the whole sealed gift, the folder of photos for a frame or a TV, the 8×8 gift book, the 16×20 collage poster, print-size photos with the names, and Order prints.
 - Quick Share: a Memory as one page that opens in any browser, with the names and story, the size of the pictures and the seconds of video your choice, and buttons that bring the family’s memories back to you. Full Share: that page and a zip of the original files, in one share.
