@@ -1,12 +1,12 @@
 # Making a Memory
 
-*Guide topic 10 · version 9 · updated 2026-12-22 · https://livoenterprises.com/guide/making-a-memory.html*
+*Guide topic 10 · version 10 · updated 2026-12-23 · https://livoenterprises.com/guide/making-a-memory.html*
 
 A Memory is a set of photos in order, a name, a story, and your voice if you want it. It is what gets shared, given and sealed.
 
 ## Make one from photos you choose
 
-1. Open the [Gallery](https://livoenterprises.com/go/gallery) and tap **Select**.
+1. Open the [Gallery](https://livoenterprises.com/go/gallery) and tap the circled checkmark (**Select**).
 2. Tap the photos you want, or slide your finger across them. You can search or filter first; your ticks stay.
 3. Tap **Make a Memory**.
 4. Give it a name and a line or two of story, then tap **Save**.

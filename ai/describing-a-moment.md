@@ -1,6 +1,6 @@
 # Events and the story
 
-*Guide topic 7 · version 5 · updated 2026-12-03 · https://livoenterprises.com/guide/describing-a-moment.html*
+*Guide topic 7 · version 6 · updated 2026-12-23 · https://livoenterprises.com/guide/describing-a-moment.html*
 
 A Moment is Livo's guess from the dates. An Event is what you say happened, and the story is how you would tell it.
 
@@ -25,8 +25,6 @@ The story is a sentence or a paragraph, in your words, written onto the photos t
 - **On one photo**: open it full screen and tap the tag icon for the Details strip (People · Places · Tags · Story), or tap **Edit** beside the big photo in Tag the Moment. A photo in an Event that has no story yet is offered the Event's name as a start.
 - **On several photos**: select them and tap **Tag** in the bottom bar. A story you type is added only to photos that have none; if some already have one, Livo asks whether to **Keep Theirs**, **Add Where Empty** or **Replace Theirs**. Nothing is written until you tap **Apply**.
 - **On a Memory**: the canvas has its own story, read aloud if you record it; see [Making a Memory](https://livoenterprises.com/guide/making-a-memory.html).
-
-**Show Names Instead of "I"** in Settings changes how a story reads on screen only; what you wrote is never rewritten.
 
 ## Tags
 

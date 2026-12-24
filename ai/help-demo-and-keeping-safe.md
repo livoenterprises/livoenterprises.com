@@ -1,6 +1,6 @@
 # Ask an AI, try the demo, find missing photos, keep a second backup
 
-*Guide topic 27 · version 8 · updated 2026-12-18 · https://livoenterprises.com/guide/help-demo-and-keeping-safe.html*
+*Guide topic 27 · version 9 · updated 2026-12-23 · https://livoenterprises.com/guide/help-demo-and-keeping-safe.html*
 
 Four helpers, each a few taps from Getting Started or Organize.
 
@@ -39,7 +39,7 @@ The demo is an invented family. Nobody in it is a real person, and every name be
 1. **Look around the Gallery.** Tap a photo to open it full screen, and swipe left and right to move between photos. Swipe a photo in the grid to the right to give it a thumbs up. Pinch to make the photos larger or smaller.
 2. **Open a Memory.** Go to Memory Lane and tap Summer at the Lake. Open the Share menu and choose Share as Video.
 3. **See who is where.** Open Organize › People and choose Emma. Do the same for a place.
-4. **Tag something.** In the Gallery tap Select, tick a photo and tap Tag, to see how names and places get added. Nothing you do here touches your own photos.
+4. **Tag something.** In the Gallery tap the circled checkmark (Select), tick a photo and tap Tag, to see how names and places get added. Nothing you do here touches your own photos.
 5. **Search.** Tap Search and type any of the lines below. Under the search box Livo shows chips for how it read each part. Tap a chip to change it, or its × to drop it.
 6. **Try the Curator's review.** In Memory Lane tap Review, use the demonstration unlock, then tap Make Memories for New Moments and step through a Memory with the bar at the bottom.
 7. **Take the tour.** Try the demo has a guided tour of 11 steps. Three of them are about capsules: **Open a sealed capsule in a browser** opens a sample page at livoenterprises.com/sample/; **See how a capsule arrives** opens the real Receive screen on a sample capsule that ships inside the app; **Share a Memory** takes you to Memory Lane, where Quick Share and Full Share are named. In the demo, Add to My Livo on that sample adds nothing and says so, so nothing lands in your real Camera Roll. The demo cannot seal its own pictures (they are not in a real Camera Roll), so a sealed sample stands in.

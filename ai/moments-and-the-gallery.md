@@ -1,17 +1,17 @@
 # Moments and the Gallery
 
-*Guide topic 4 · version 10 · updated 2026-12-18 · https://livoenterprises.com/guide/moments-and-the-gallery.html*
+*Guide topic 4 · version 11 · updated 2026-12-23 · https://livoenterprises.com/guide/moments-and-the-gallery.html*
 
-The Gallery is every photo and video in Livo, in date order. Tap one to open it. Tap Select to choose several.
+The Gallery is every photo and video in Livo, in date order. Tap one to open it. Tap the circled checkmark to choose several.
 
 ## Looking at photos
 
 Open the [Gallery](https://livoenterprises.com/go/gallery). It is the first button on the bar at the bottom.
 
-- **Tap a photo** to open it. It fills the screen.
+- **Tap a photo** to open it. The whole picture shows, as large as it fits, with nothing cropped.
 - **Swipe left or right** in the open photo to go to the next or the one before.
 - **Double-tap** the open photo to zoom in. Double-tap again to go back.
-- **Pinch in** to see the whole photo with its edges. Pinch out to zoom.
+- **Pinch out** to zoom in and move around the picture.
 - **Swipe up** for the photo's details. **Swipe down** to close it. The round button at the top left also closes it.
 - The **tag** button at the top right shows the photo's bars: thumbs up and down, Details, Share and Edit.
 
@@ -31,11 +31,11 @@ These work on a photo in the grid, without opening it.
 
 - **Swipe right** on a photo: thumbs up. Swipe right again to take it off.
 - **Swipe left** on a photo: thumbs down.
-- **Press and hold** a photo for its menu: **Favorite** (on or off), **Find Its Memories**, **Find Moment**, **Add to a Memory…** and **Share…**. **Add to a Memory…** has a search box and lists the Memories nearest in date first.
+- **Press and hold** a photo for its menu: **Favorite** (or Remove Favorite), **Find Its Memories** (when it is in one), **Find Moment**, **Add to a Memory…**, **Share**, **Send a OneDrive Link…** (Livo Curator), **Media Info**, **Move to Bucket** (Livo Curator) and **Move to Trash**. A clip cut from a longer video also has **Go to the original video**. The menu acts on that one photo only. **Add to a Memory…** has a search box and lists the Memories nearest in date first.
 
 ## Selecting photos
 
-Tap **Select** at the top right. Now a tap ticks a photo, and a slide of your finger across photos ticks the whole run. Double-tap still opens a photo, so you can look before you tick. Tap **Cancel** to stop selecting.
+Tap the **circled checkmark** (Select) at the top of the Gallery. Now a tap ticks a photo, and a slide of your finger across photos ticks the whole run. Double-tap still opens a photo, so you can look before you tick. Tap the checkmark again to stop selecting.
 
 Your ticks stay while you search, filter or move to another part of the Gallery, so you can gather photos from several places.
 

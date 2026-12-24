@@ -1,6 +1,6 @@
 # About Livo
 
-*Version 10 · updated 2026-12-14*
+*Version 11 · updated 2026-12-23*
 
 Livo: short for life, and for living it well.
 
@@ -16,7 +16,7 @@ A **LivoCapsule** is how a life is handed on. It gathers your photos, videos, na
 
 LivoCapsule is built for one person in a family, the **Curator**: the one who holds the photos, the prints and the videos, and wants them sorted, explained and handed on while the people who know the stories are still here. It works the way that person already works: from the Camera Roll, a OneDrive of old folders or a box of prints; a day at a time; with a story said aloud. It lets them create memories that can be passed on for generations, and it lets them **own their data**: no Livo account, no Livo server, names and stories written into plain files, and checked copies kept on drives the Curator holds. The family are viewers. They tap a link.
 
-Livo is free, with no limits, and most of that loop is in it: bring in your photos, say who is in them and what happened, make a Memory, make a gift, share it as a page or a video, open anything anyone sends you. **Livo Curator**, the one purchase, is for the person who keeps the family's archive. It adds Review Memories, sealing Memories into Time Capsules and more places to keep them, **Curator Tools** (scanning prints, the deeper organizing tools), and everything that signs in to Microsoft, such as bringing photos in from OneDrive and sharing by a link. See [Free, and Livo Curator](https://livoenterprises.com/guide/livo-and-livo-plus.html).
+Livo is free, with no limits, and most of that loop is in it: bring in your photos, say who is in them and what happened, make a Memory, make a gift, share it as a page or a video, open anything anyone sends you, and hand a Memory to your family's Curator. **Livo Curator**, the one purchase, is for the person who keeps the family's archive. It adds Review Memories, sealing Memories into Time Capsules and more places to keep them, **Curator Tools** (scanning prints, the deeper organizing tools), and everything that signs in to Microsoft, such as bringing photos in from OneDrive and sharing by a link. See [Free, and Livo Curator](https://livoenterprises.com/guide/livo-and-livo-plus.html).
 
 ## Two promises
 

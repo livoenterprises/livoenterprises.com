@@ -1,8 +1,8 @@
 ---
 title: Keeping capsules safe
 description: How Livo keeps at least two copies of every Time Capsule, checks them, and tells you while a problem can still be fixed.
-version: 9
-updated: 2026-12-18
+version: 10
+updated: 2026-12-23
 order: 16
 app: guide
 screen: vault-places
@@ -11,13 +11,15 @@ lede: Two places at least, checked on a schedule, and you are told while it can 
 
 ## Storage Locations
 
-[Open Capsules › Storage Locations](livo://vault/places). **This phone** is always one place. Add a **folder of your own** from the Files app, and with Livo Curator up to five: iCloud Drive, Dropbox, Google Drive, a drive plugged into the phone. Every capsule you seal is copied to each of them. A place that is not reachable right now (a drive unplugged, no network) is simply "pending"; the copy is written the next time Livo sees it. Removing a place deletes nothing. With Livo Curator and a OneDrive account signed in, your OneDrive's **Livo Vault** folder is a place as well, on by default.
+Sealing and keeping capsules is part of Livo Curator. A Livo User does not need to do anything here; capsules you already have stay readable, checkable and shareable.
+
+[Open Capsules › Storage Locations](livo://vault/places). **This phone** is always one place. Add **folders of your own** from the Files app, up to five: iCloud Drive, Dropbox, Google Drive, a drive plugged into the phone. Every capsule you seal is copied to each of them. A place that is not reachable right now (a drive unplugged, no network) is simply "pending"; the copy is written the next time Livo sees it. Removing a place deletes nothing. With Livo Curator and a OneDrive account signed in, your OneDrive's **Livo Vault** folder is a place as well, on by default.
 
 Livo writes only its own capsule files into a place you chose, and deletes nothing there unless you approve it.
 
 ## Checking
 
-Livo quick-checks each capsule's copies about once a week on its own, and while the app is closed it may check a few in the background. **Check** at the top of Capsules offers **Check All**. A capsule's own screen has Quick Check and Verify Every File, which reads each copy and proves it byte for byte. Every status says when it was worked out ("As of …"), so you can tell a fresh answer from an old one.
+Livo quick-checks each capsule's copies about once a week on its own, and while the app is closed it may check a few in the background. The **shield with a checkmark** at the top of Capsules offers **Quick Check** and **Verify Every File**, which reads each copy and proves it byte for byte. A capsule's own screen has both too. Every status says when it was worked out ("As of …"), so you can tell a fresh answer from an old one.
 
 You only hear about trouble: one quiet notification when a copy needs attention, never a message that everything is fine.
 

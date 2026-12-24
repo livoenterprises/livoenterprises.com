@@ -1,8 +1,8 @@
 ---
 title: Support
 description: Help with Livo (LivoCapsule) - how to reach us, and answers to common questions.
-version: 11
-updated: 2026-12-13
+version: 12
+updated: 2026-12-23
 web: support.html
 nav: Support
 app: support
@@ -19,7 +19,7 @@ The [Livo guide](/guide/) walks through the app one topic at a time. The same pa
 
 ### Where are my Time Capsules?
 
-In Capsules (the shield on the bottom bar), and in the Files app under On My iPhone › Livo › TimeCapsules. They are ordinary files. Copy them anywhere. Under Capsules › Storage Locations you can add folders of your own (iCloud Drive, or another app in Files), and every sealed capsule is copied there too. With Livo Curator and a OneDrive sign-in, your OneDrive's Livo Vault folder is a place as well.
+In Capsules (on the bottom bar), and in the Files app under On My iPhone › Livo › TimeCapsules. They are ordinary files. Copy them anywhere. Under Capsules › Storage Locations you can add folders of your own (iCloud Drive, or another app in Files), and every sealed capsule is copied there too. With Livo Curator and a OneDrive sign-in, your OneDrive's Livo Vault folder is a place as well.
 
 ### Can someone without Livo open a capsule?
 
@@ -31,11 +31,11 @@ Microsoft's rules, not Livo's: the account drops to the free 5 GB, an over-limit
 
 ### Does Livo upload my photos anywhere?
 
-No. Livo Enterprises has no servers. Livo reads your Camera Roll and iCloud Photos through Apple's own Photos library, and writes capsules and backups only where you choose in Files. The only other network use is optional and part of Livo Curator: if you sign in to a Microsoft OneDrive account, Livo reads photos from it, keeps copies of your backups and capsules in OneDrive accounts you control, only when you turn that on, and shares with your family through a folder there. Everything goes from your phone to Apple or Microsoft and nowhere else.
+No. Livo Enterprises has no servers. Livo reads your Camera Roll and iCloud Photos through Apple's own Photos library, and writes capsules and backups only where you choose in Files. The only other network use is optional and part of Livo Curator: if you sign in to a Microsoft OneDrive account, Livo reads photos from it, keeps copies of your backups, capsules and clips in OneDrive accounts you control, only when you turn that on, and makes links to share what you choose. Everything goes from your phone to Apple or Microsoft and nowhere else.
 
 ### Is Livo free?
 
-Yes. Livo is free, with no limit on photos, Memories or gifts: bring in photos, name people, events and places, write stories, search, make Memories and their videos, make gifts with the gift book, poster and prints, Stitch and edit videos, share a Memory as a page (Quick Share), as a page with the original files (Full Share), as a video or as photos, receive and keep anything anyone sends you, and back up. **Livo Curator** is the one purchase, for the person who keeps the family's archive: Review Memories, sealing Time Capsules and more storage locations, **Curator Tools** (Scan Prints and the deeper tools), Buckets, and everything that signs in to Microsoft (OneDrive, Share a Link, Family Share). It never takes anything away, and nothing you have made is ever locked. The whole list is in the guide: [Free, and Livo Curator](/guide/livo-and-livo-plus.html).
+Yes. Livo is free, with no limit on photos, Memories or gifts: bring in photos, name people, events and places, write stories, search, make Memories and their videos, make gifts with the gift book, poster and prints, Stitch and edit videos, share a Memory as a page (Quick Share), as a page with the original files (Full Share), as a video or as photos, send a Memory to your family's Curator, open anything anyone sends you, and back up. **Livo Curator** is the one purchase, for the person who keeps the family's archive: Review Memories, sealing and keeping Time Capsules, **Curator Tools** (Scan Prints and the deeper tools), Buckets, and everything that signs in to Microsoft (OneDrive, Share a Link, Send a OneDrive Link). It never takes anything away, and nothing you have made is ever locked. The whole list is in the guide: [Free, and Livo Curator](/guide/livo-and-livo-plus.html).
 
 ### What is a gift?
 
@@ -43,7 +43,7 @@ A Memory with a dedication, made for someone: Livo makes the video for you and s
 
 ### Do I need OneDrive?
 
-No. Livo works with your photo library alone, and keeps copies in iCloud Drive or any folder in Files. OneDrive is part of Livo Curator (Curator Tools), for photos stored there, for backups off the phone, for a second copy of your capsules, and for sharing with family through each person's own OneDrive.
+No. Livo works with your photo library alone, and keeps copies in iCloud Drive or any folder in Files. OneDrive is part of Livo Curator (Curator Tools), for photos stored there, for backups off the phone, for a second copy of your capsules, and for sharing by a link.
 
 ### Will it change or delete my photos?
 

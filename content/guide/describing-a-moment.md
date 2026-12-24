@@ -1,8 +1,8 @@
 ---
 title: Events and the story
 description: Naming what happened (an Event with its dates, people and places), writing a line of story on the photos, and tags.
-version: 5
-updated: 2026-12-03
+version: 6
+updated: 2026-12-23
 order: 7
 app: guide
 screen: describe
@@ -30,8 +30,6 @@ The story is a sentence or a paragraph, in your words, written onto the photos t
 - **On one photo**: open it full screen and tap the tag icon for the Details strip (People · Places · Tags · Story), or tap **Edit** beside the big photo in Tag the Moment. A photo in an Event that has no story yet is offered the Event's name as a start.
 - **On several photos**: select them and tap **Tag** in the bottom bar. A story you type is added only to photos that have none; if some already have one, Livo asks whether to **Keep Theirs**, **Add Where Empty** or **Replace Theirs**. Nothing is written until you tap **Apply**.
 - **On a Memory**: the canvas has its own story, read aloud if you record it; see [Making a Memory](/guide/making-a-memory.html).
-
-**Show Names Instead of "I"** in Settings changes how a story reads on screen only; what you wrote is never rewritten.
 
 ## Tags
 

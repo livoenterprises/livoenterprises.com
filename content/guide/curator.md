@@ -1,8 +1,8 @@
 ---
 title: Curator Tools and the review
 description: What Livo Curator is for, Review Memories step by step, sealing what is finished, and the Curator Tools.
-version: 10
-updated: 2026-12-13
+version: 11
+updated: 2026-12-23
 order: 20
 app: guide
 screen: curator
@@ -28,11 +28,21 @@ Open [Memory Lane](livo://memory-lane) and tap **Review** (the checklist).
    - **Finished**: marks it done and goes on to the next.
    - **Next**: goes on without marking it.
 
+You can also run these steps on one Memory: press and hold it in Memory Lane, or use its **…** menu, and choose **Review this Memory**.
+
 A step shows a tick when there is nothing left to do in it. You can stop at any time; the hourglass shows which Memories are still to finish, and **Only Memories to Finish** in Memory Lane's sort menu shows just those.
 
 ## Sealing what is finished
 
 In Memory Lane, the **shield with a number** counts the finished Memories that are new or changed since they were sealed. Tap it to seal them, each in its own Time Capsule. A Memory that is still to finish is not sealed. See [Time Capsules](/guide/time-capsules-and-the-vault.html).
+
+## Cleaning up Memories
+
+Two choices in Memory Lane's sort menu help after a big import. **Combine Small Memories…** joins small Memories Livo made that are still to finish. **Remove Untouched Auto-made Memories…** (Livo Curator) moves to the Trash the Memories Livo made that you have not edited, renamed or put in an Event, so you can make them again when you are ready, for example after correcting dates. Both tell you how many before anything changes.
+
+## Sending from the Gallery
+
+With a OneDrive account signed in, **Send a OneDrive Link…** (a photo's press-and-hold menu, or the Share menu for ticked photos) sends one or many photos or videos as a link anyone can open. A single video can also be sent to a Livo User to stream. See [Sending to someone](/guide/sending-to-someone.html).
 
 ## Curator Tools
 
@@ -55,4 +65,4 @@ Livo Curator also adds **Select Moments** to the Gallery's menu, more switches i
 
 ## Nothing is hidden or locked
 
-Livo Curator never hides or locks anything you made. Without it, a Bucket still opens and photos still come out of it, OneDrive photos already brought in are still in the Gallery, and capsules already sealed still open and can still be passed on.
+Livo Curator never hides or locks anything you made. Without it, a Bucket still opens and photos still come out of it, OneDrive photos already brought in are still in the Gallery, and capsules you already have still open and can still be passed on.

@@ -1,12 +1,12 @@
 # Backup & Restore
 
-*Guide topic 17 · version 8 · updated 2026-12-13 · https://livoenterprises.com/guide/backup-and-restore.html*
+*Guide topic 17 · version 9 · updated 2026-12-23 · https://livoenterprises.com/guide/backup-and-restore.html*
 
 A backup holds everything Livo knows about your photos. Your photos stay in storage you control. A backup copies what Livo knows about them.
 
 ## What is in a backup
 
-[Open Organize › Backup & Restore](https://livoenterprises.com/go/organize/backup). A backup holds every name, place, story, tag and face you have added, your Memories and narrations, Livo's small copies of your photos, what Livo Search has learned, your family folders list, and your settings. It does not hold the photos themselves (they stay in Photos, or in OneDrive with Livo Curator) or your Time Capsules (they are files; see [Keeping capsules safe](https://livoenterprises.com/guide/keeping-capsules-safe.html)).
+[Open Organize › Backup & Restore](https://livoenterprises.com/go/organize/backup). A backup holds every name, place, story, tag and face you have added, your Memories and narrations, Livo's small copies of your photos, what Livo Search has learned, and your settings. It does not hold the photos themselves (they stay in Photos, or in OneDrive with Livo Curator) or your Time Capsules (they are files; see [Keeping capsules safe](https://livoenterprises.com/guide/keeping-capsules-safe.html)).
 
 ## Making one
 

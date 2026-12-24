@@ -1,8 +1,8 @@
 ---
 title: Making a Memory
 description: Making a Memory from photos you select, the editor, Edit Photos, narration, music, and Memories that Livo makes for you.
-version: 9
-updated: 2026-12-22
+version: 10
+updated: 2026-12-23
 order: 10
 app: guide
 screen: canvas
@@ -11,7 +11,7 @@ lede: A Memory is a set of photos in order, a name, a story, and your voice if y
 
 ## Make one from photos you choose
 
-1. Open the [Gallery](livo://gallery) and tap **Select**.
+1. Open the [Gallery](livo://gallery) and tap the circled checkmark (**Select**).
 2. Tap the photos you want, or slide your finger across them. You can search or filter first; your ticks stay.
 3. Tap **Make a Memory**.
 4. Give it a name and a line or two of story, then tap **Save**.

@@ -1,6 +1,6 @@
 # Settings and Livo Curator
 
-*Guide topic 25 · version 15 · updated 2026-12-22 · https://livoenterprises.com/guide/settings-and-your-look.html*
+*Guide topic 25 · version 16 · updated 2026-12-23 · https://livoenterprises.com/guide/settings-and-your-look.html*
 
 Settings is short on purpose. Most of what you need day to day is under Organize.
 
@@ -14,7 +14,7 @@ Settings is short on purpose. Most of what you need day to day is under Organize
 
 ## Livo Curator is the one switch
 
-There is no Curator switch in Settings. With Livo Curator, the Curator Tools in Organize open, and so do Scan Prints, OneDrive, the full selection bar, more Kinds and the rest of the archive tools everywhere they appear. Without it, a tap on **Curator Tools** shows what Livo Curator is. Nothing you made is hidden or changed either way. See [Curator Tools](https://livoenterprises.com/guide/curator.html). The Microsoft account rows (**OneDrive Accounts**, Family Share) appear here with Livo Curator.
+There is no Curator switch in Settings. With Livo Curator, the Curator Tools in Organize open, and so do Scan Prints, OneDrive (under Curator Tools), the full selection bar, more Kinds and the rest of the archive tools everywhere they appear. Without it, a tap on **Curator Tools** shows what Livo Curator is. Nothing you made is hidden or changed either way. See [Curator Tools](https://livoenterprises.com/guide/curator.html). The Microsoft accounts are under [Curator Tools › OneDrive Accounts](https://livoenterprises.com/go/organize/curator/sources/accounts), not in Settings.
 
 ## Livo Search
 
@@ -30,4 +30,4 @@ There is no Curator switch in Settings. With Livo Curator, the Curator Tools in 
 
 ## What is free
 
-Livo is free, with no count of photos, Memories or gifts, and it includes making gifts, Order prints, Stitch, Mark clips, Save Frame, Name the Faces, Quick Share and Full Share. **Livo Curator** is the one purchase, for the person who keeps the family's archive: Review Memories, sealing capsules and more storage locations, Curator Tools, Buckets, and everything that signs in to Microsoft. It never takes anything away, and nothing you have made is ever locked. The whole list: [Free, and Livo Curator](https://livoenterprises.com/guide/livo-and-livo-plus.html).
+Livo is free, with no count of photos, Memories or gifts, and it includes making gifts, Order prints, Stitch, Mark clips, saving a frame, Name the Faces, Quick Share, Full Share and Send to a Curator. **Livo Curator** is the one purchase, for the person who keeps the family's archive: Review Memories, sealing and keeping capsules, Curator Tools, Buckets, and everything that signs in to Microsoft. It never takes anything away, and nothing you have made is ever locked. The whole list: [Free, and Livo Curator](https://livoenterprises.com/guide/livo-and-livo-plus.html).

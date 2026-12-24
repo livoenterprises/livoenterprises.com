@@ -1,8 +1,8 @@
 ---
 title: Time Capsules
 description: Sealing Memories into a Time Capsule, what is inside one, where copies go, and how anyone can open it, with or without Livo.
-version: 9
-updated: 2026-12-18
+version: 10
+updated: 2026-12-23
 order: 12
 app: guide
 screen: vault
@@ -27,7 +27,7 @@ Every capsule has its page. In each place a capsule is kept, the page sits besid
 
 ## The list
 
-Each capsule shows its name, the date and time it was sealed, and its state: **Checked 6 Nov · 2 places** when all is well; **Not checked yet**; **Needs attention**; **Re-seal**; **Lost**. Statuses carry the time they were last worked out ("As of Dec 15, 3:12 PM"). The line at the top sums them up, for example "2 of 9 Time Capsules have a missing copy". Press and hold a capsule for **Open**, **Go to the Memory**, **Re-seal from the Memory…**, **Send as a File**, **Send a Link**, **Send to Livo**, **Quick Check** and **Add to My Livo**. The list says "1 Memory" or "N Memories" for what a capsule holds. Tap a capsule for its screen: look inside, **Send as a File**, Storage Locations, the checks and repairs, and Delete. Delete says which copies Livo knows of and offers **Delete and Remove Its Copies** or **Delete Here Only**.
+Each capsule shows its name, the date and time it was sealed, and its state: **Checked 6 Nov · 2 places** when all is well; **Not checked yet**; **Needs attention**; **Re-seal**; **Lost**. Statuses carry the time they were last worked out ("As of Dec 15, 3:12 PM"). The line at the top sums them up, for example "2 of 9 Time Capsules have a missing copy". Press and hold a capsule for **Open**, **Send as a File** and **Quick Check**. Your own capsules add **Go to the Memory** and **Re-seal from the Memory…**; a capsule someone sent you adds **Add to My Livo**. With a OneDrive account signed in there are also **Send a Link** and **Send to Livo**. The list says "1 Memory" or "N Memories" for what a capsule holds. Tap a capsule for its screen: look inside, **Send as a File**, Storage Locations, the checks and repairs, and Delete. Delete says which copies Livo knows of and offers **Delete and Remove Its Copies** or **Delete Here Only**.
 
 ## A gift's video and book
 
@@ -35,7 +35,7 @@ A capsule that was made as a gift has a section called **The gift** with **The v
 
 ## Bringing one in
 
-With Livo Curator, **Import** at the top of Capsules has two choices, and both take a capsule file (a .zip or .livocapsule) from Files. **Import** lists the capsule in Time Capsules, and offers to copy it into your library. **Bring In…** rebuilds the Memory straight into your library and adds nothing to Time Capsules. Without Livo Curator the menu is just **Bring In…**, and the capsule bar that says "N capsules found" is not shown, because only a Curator creates, imports and keeps capsules; a Livo User consumes what a Curator provides. Its photos go into your Camera Roll and your Gallery, and the Memory appears in Memory Lane; see [Sending to someone](/guide/sending-to-someone.html).
+A Livo Curator sees **Import** at the top of Capsules, with two choices, and both take a capsule file (a .zip or .livocapsule) from Files. **Import** lists the capsule in Time Capsules, and offers to copy it into your library. **Bring In…** rebuilds the Memory straight into your library and adds nothing to Time Capsules. A Livo User sees **Bring In** there, with just **Bring In…**: Livo makes the Memory and keeps no capsule. Its photos go into your Camera Roll and your Gallery, and the Memory appears in Memory Lane; see [Sending to someone](/guide/sending-to-someone.html).
 
 ## Is everything in a capsule?
 

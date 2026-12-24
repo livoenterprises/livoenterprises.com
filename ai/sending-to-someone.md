@@ -1,8 +1,8 @@
 # Sending to someone
 
-*Guide topic 13 · version 8 · updated 2026-12-22 · https://livoenterprises.com/guide/sending-to-someone.html*
+*Guide topic 13 · version 9 · updated 2026-12-23 · https://livoenterprises.com/guide/sending-to-someone.html*
 
-The family you give to only has to tap. A page opens in any browser: no app to install, no account to make. All of this is free, except Share with Livo and Share a Link.
+The family you give to only has to tap. A page opens in any browser: no app to install, no account to make. Sharing a Memory is free. Sealing a capsule and sharing through OneDrive are part of Livo Curator.
 
 ## Share a Memory
 
@@ -43,20 +43,20 @@ If your family has a Curator, the one person who keeps the family's photos, you 
 
 A long video, like a transferred videotape, is too big to send as a file. A Livo Curator with a OneDrive account signed in can put it in their OneDrive and share it. In the Gallery, open the video's Share menu (or press and hold it) and choose **Send a OneDrive Link…**. The sheet has:
 
-- **Send the Link**: the plain OneDrive link, which opens in any browser. No Livo needed.
-- **Send to a Livo User (stream it)**: a Livo link. It needs Livo on the other phone.
+- **Send the Link**: the plain OneDrive link, which opens in any browser. No Livo needed. **Copy the Link** puts it on the clipboard.
+- **Send to a Livo User (stream it)**, offered for a video: a Livo link. It needs Livo on the other phone. Someone without Livo who taps it gets a page on livoenterprises.com with a button that plays the video in OneDrive.
 - **Stop sharing**: ends the link. The video stays in the sender's OneDrive and in the Gallery.
 
 The person who receives the Livo link taps it and Livo asks to add the video. **Add to My Livo** puts the video in their Gallery without downloading it: it stays in the sender's OneDrive, and the Gallery plays it from there. They do not need a Microsoft account. They can play it and, with [Mark clips](https://livoenterprises.com/guide/editing-photos-and-videos.html), cut clips out of it; Livo downloads only the parts the clips need. The clips are saved to their own Camera Roll and Gallery and are theirs to keep, while the full video is there only as long as the sender keeps sharing it. If the sender stops sharing, or deletes the video from OneDrive, the Gallery entry cannot play any more. So cut the clips you want to keep.
 
 ## Sending a capsule
 
-A capsule can go three ways: as a **file**, as a **link**, or straight **to another Livo**. Press and hold a capsule in [Capsules](https://livoenterprises.com/go/vault) for **Send as a File**, **Send a Link** and **Send to Livo**, as well as Open, Go to the Memory, Re-seal from the Memory…, Quick Check and Add to My Livo. A capsule link looks like livoenterprises.com/go/capsule and opens the capsule in Livo on the other phone. On a computer, or a phone without Livo, the same link opens a page on livoenterprises.com that says what was sent, has a Download the capsule button (it opens the capsule in OneDrive) and explains what to do with the file: unzip it, rename .livocapsule to .zip if needed, and open START HERE. The OneDrive address rides after the # in the link, so the website never receives it.
+A capsule can go three ways: as a **file**, as a **link**, or straight **to another Livo**. Press and hold a capsule in [Capsules](https://livoenterprises.com/go/vault) for **Send as a File** and, with Livo Curator and a OneDrive account signed in, **Send a Link** and **Send to Livo**, as well as Open and Quick Check. Your own capsules also offer Go to the Memory and Re-seal from the Memory…; a capsule someone sent you offers Add to My Livo. A capsule link looks like livoenterprises.com/go/capsule and opens the capsule in Livo on the other phone. On a computer, or a phone without Livo, the same link opens a page on livoenterprises.com that says what was sent, has a Download the capsule button (it opens the capsule in OneDrive) and explains what to do with the file: unzip it, rename .livocapsule to .zip if needed, and open START HERE. The OneDrive address rides after the # in the link, so the website never receives it.
 
 [Open Capsules](https://livoenterprises.com/go/vault), tap a capsule, then **Send as a File**. The capsule goes into the share sheet: AirDrop when you are in the room, Messages or Mail when it is small enough, or Files for an iCloud Drive link to something bigger. With Livo Curator, **Share › Share with Livo** on a Memory seals it first if it is not sealed yet. The file is named so that anyone can tell what to do with it: "Livo Capsule - Anna Lee - Friday Night - 2026-10-03 - UNZIP, then open START HERE.zip".
 
 
-For a gift, with a dedication and a video that plays with one tap, see [Making a gift](https://livoenterprises.com/guide/making-a-gift.html). With Livo Curator and a OneDrive account signed in, a capsule can also go with **Send as a OneDrive Link**.
+For a gift, with a dedication and a video that plays with one tap, see [Making a gift](https://livoenterprises.com/guide/making-a-gift.html). 
 
 ## Receiving a capsule
 
@@ -64,13 +64,13 @@ A capsule that arrives as a Livo capsule file (a OneDrive link's file ends in .l
 
 Keeping capsules is part of Livo Curator. For a Livo User, Add to My Livo makes the Memory and adds the photos straight from the capsule file and keeps no capsule: nothing is listed in Capsules, and the downloaded copy is removed afterwards. The card says so. With Livo Curator the capsule also goes into your Capsules, and Livo asks whether to keep it as a Keepsake. A capsule a Livo User already has stays readable, checkable and shareable.
 
-A capsule that arrives as an ordinary zip (a capsule sent with Send as a File, or a Full Share) does not open Livo when you tap it, because a zip is just a file. Save it to Files, then open Livo and tap **Capsules › Bring In…**. **Bring In…** rebuilds the Memory straight into your library and adds nothing to Time Capsules. With Livo Curator, **Import** is also there: it lists the capsule in Time Capsules, and offers to copy it into your library.
+A capsule that arrives as an ordinary zip (a capsule sent with Send as a File, or a Full Share) does not open Livo when you tap it, because a zip is just a file. Save it to Files, then open Livo, go to Capsules, and tap **Bring In** (with Livo Curator, **Import**) at the top, then **Bring In…**. **Bring In…** rebuilds the Memory straight into your library and adds nothing to Time Capsules. With Livo Curator, **Import** is also there: it lists the capsule in Time Capsules, and offers to copy it into your library.
 
 A photo you already have is recognized and never added twice, even if it arrives again in another capsule. **Stop** while adding keeps the photos already added and makes no Memory; the capsule's own screen carries on where it stopped.
 
 ## Receiving a Full Share
 
-Unzip "Media for …" on a computer, or save it to Files on an iPhone and use **Capsules › Bring In…**. The page that came with it shows the Memory at once, in any browser; the zip is the full-size files. A Curator who brings it in can seal it into a capsule.
+Unzip "Media for …" on a computer, or save it to Files on an iPhone and use **Bring In…** at the top of Capsules. The page that came with it shows the Memory at once, in any browser; the zip is the full-size files. A Curator who brings it in can seal it into a capsule.
 
 ## Receiving a gift
 

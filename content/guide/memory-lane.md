@@ -1,8 +1,8 @@
 ---
 title: Memory Lane
 description: Your Memories as a grid by year, opening and sharing a Memory, selecting several, the Review, and sealing what is new.
-version: 9
-updated: 2026-12-18
+version: 10
+updated: 2026-12-23
 order: 11
 app: guide
 screen: memory-lane
@@ -27,9 +27,9 @@ Above the grid, from left to right:
 - **Book** orders a printed book from your Memories. See [Order prints](/guide/order-prints.html).
 - **The shield with a number** (Livo Curator) seals every finished Memory that is new or changed, each in its own Time Capsule. The number is how many are waiting.
 - **Review** (the checklist) opens Review Memories (Livo Curator). See [Curator Tools and the review](/guide/curator.html).
-- **Select** lets you tick several Memories. A bar at the bottom then offers **Select all**, **Combine**, **Event**, **Finished** and **Trash**. **Select all** ticks every Memory the grid shows right now, so a search, an Event or a Filter limits it; it becomes **Clear** once all are ticked. **Trash** asks first and gives the count, and the Memories can be brought back from Trash.
+- **Select** (the circled checkmark) lets you tick several Memories, one tap each or by sliding your finger across them. A bar at the bottom then offers **Select all**, **Combine**, **Event**, **Finished** and **Trash**. **Select all** ticks every Memory the grid shows right now, so a search, an Event or a Filter limits it; it becomes **Clear** once all are ticked. **Trash** asks first and gives the count, and the Memories can be brought back from Trash.
 - **List / Grid** switches between the grid and a list of larger cards.
-- **Sort** chooses **Newest first** or **Oldest first**, and **Only Memories to Finish**. It also holds **Combine Small Memories…** (see below).
+- **Sort** chooses **Newest first** or **Oldest first**, and **Only Memories to Finish**. It also holds **Combine Small Memories…** (see below) and, with Livo Curator, **Remove Untouched Auto-made Memories…** (see [Curator Tools and the review](/guide/curator.html)).
 
 At the top of the screen, the **Filter** button narrows Memory Lane to the Memories that hold matching photos, and **Events** (the calendar) opens your Events.
 
@@ -57,6 +57,7 @@ When Livo makes Memories for you, a Moment with fewer than 5 photos is joined to
 - **Full Share (page and original files)…** sends that page and a zip of the full-size photos and videos together.
 - **Share as Video** makes a video of the photos with the music and your narration.
 - **Share the Photos**, **Send to Photos…** and **Send as a Photos Album…** send the photos themselves.
+- **Send to a Curator…** packs the Memory with its original photos and videos for your family's Curator. It is free.
 - With Livo Curator you also see **Share with Livo**, which seals the Memory in a Time Capsule and sends that for someone who also uses Livo, and, with a OneDrive account signed in, **Share a Link…**. The OneDrive link goes only with Quick Share, when you tick it; Full Share never carries it.
 
 See [Sending to someone](/guide/sending-to-someone.html) for which to choose.

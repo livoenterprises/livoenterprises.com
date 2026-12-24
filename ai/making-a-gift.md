@@ -1,6 +1,6 @@
 # Making a gift
 
-*Guide topic 14 · version 4 · updated 2026-12-14 · https://livoenterprises.com/guide/making-a-gift.html*
+*Guide topic 14 · version 5 · updated 2026-12-23 · https://livoenterprises.com/guide/making-a-gift.html*
 
 A gift is a Memory with a bow on it. Say who it is for, and Livo makes the video, seals the gift and lays out every way to give it.
 
@@ -19,7 +19,7 @@ Open a Memory and tap **Share › Make a Gift…**, press and hold a Memory's ca
 ## Your gift is ready
 
 - **Send the video**: the video alone, by Messages or AirDrop, or saved to Files. The line under it says the size and whether it fits in Messages.
-- **Give the whole gift**: the sealed capsule, by AirDrop, Messages, Mail or Files. Whoever receives it unzips it and opens START HERE; with Livo on an iPhone, **Capsules › Import › Bring In…** brings the Memory in.
+- **Give the whole gift**: the sealed capsule, by AirDrop, Messages, Mail or Files. Whoever receives it unzips it and opens START HERE; with Livo on an iPhone, **Bring In…** at the top of Capsules brings the Memory in.
 - **Save the photos for a frame or a TV**: the photos as plain JPEGs in a folder, for a digital frame's app, a USB stick or a TV.
 - **Order prints**: print-size photos as plain JPEGs, or with a strip under each that says who it is and when; the gift book (an 8 × 8 inch PDF with a page per photo and the names under each); and a 16 × 20 collage poster. Each opens the share sheet on the file or folder, ready for a photo kiosk, a print service's app, or your own printer. All of it is free. See [Order prints](https://livoenterprises.com/guide/order-prints.html).
 

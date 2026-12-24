@@ -1,8 +1,8 @@
 ---
 title: Privacy Policy
 description: Privacy policy for Livo (LivoCapsule on the App Store) and other Livo Enterprises apps.
-version: 6
-updated: 2026-11-17
+version: 7
+updated: 2026-12-23
 web: privacy.html
 nav: Support
 style: policy
@@ -14,7 +14,7 @@ This policy applies to Livo, sold on the App Store as LivoCapsule.
 
 ## What Livo keeps, and where
 
-Everything Livo makes is stored on your iPhone or iPad: the names, places and stories you add to your photos, the Memories you assemble, your narration recordings, the Time Capsules you seal, the text Livo reads from scanned prints, what Livo Search has learned from you (the meanings you confirmed and your recent searches), and your settings. A count of the free Memories you have created is also kept in your iOS keychain, so that reinstalling the app does not reset it. Your photos and videos themselves stay in your Camera Roll or your OneDrive; Livo keeps a small copy of each photo so that it can still show you one that is no longer in Photos.
+Everything Livo makes is stored on your iPhone or iPad: the names, places and stories you add to your photos, the Memories you assemble, your narration recordings, the Time Capsules you seal, the text Livo reads from scanned prints, what Livo Search has learned from you (the meanings you confirmed and your recent searches), a count of the people and places you pick, open and share (used only to order what Livo offers first; you can turn it off or delete it in Settings), and your settings. Your photos and videos themselves stay in your Camera Roll or your OneDrive; Livo keeps a small copy of each photo so that it can still show you one that is no longer in Photos.
 
 Time Capsules and backups are ordinary files. Capsules are kept in the Files app, under On My iPhone › Livo › TimeCapsules, so you can copy them wherever you like. None of this is sent to Livo Enterprises.
 
@@ -26,8 +26,8 @@ Each permission is asked for the first time a feature needs it, and each can be 
 - **Camera.** Only for Scan Prints, which photographs printed pictures one at a time with Apple's document scanner. The scans are saved to your Camera Roll.
 - **Microphone.** Only when you tap record, to capture a narration. The recording is saved on your device with the Memory it belongs to.
 - **Location.** Livo reads the location already inside your photos to suggest place names. It never tracks where your device is.
-- **Notifications.** Livo may tell you, quietly, when a family member has shared something or when a Time Capsule's stored copy needs attention. Notifications are made on your phone; nothing is sent through a server. You can turn them off in iOS Settings.
-- **Background App Refresh.** When allowed, Livo occasionally checks your family's shared folders and your Time Capsules' stored copies while it is closed. It downloads nothing in the background.
+- **Notifications.** Livo may tell you, quietly, when a Time Capsule's stored copy needs attention. Notifications are made on your phone; nothing is sent through a server. You can turn them off in iOS Settings.
+- **Background App Refresh.** When allowed, Livo occasionally checks your Time Capsules' stored copies while it is closed. It downloads nothing in the background.
 
 Reading the text in a scanned print, and finding faces so you can name them, happen on your device with Apple's own frameworks. Livo never guesses who a person is; every name is one you typed or tapped.
 
@@ -41,9 +41,11 @@ With OneDrive, Livo can:
 - keep a copy of your Livo backups in a folder named Livo Backup, which only you can see;
 - keep a copy of each Time Capsule in a folder named Livo Vault, and a write-once copy in Livo Keepsakes, and check them now and then so you are told while a damaged copy can still be repaired;
 - keep a capsule you send as a link in a folder named Livo Sent, and share that link with the person you choose;
-- share Memory videos, photos and capsules with your family through a folder named Livo Family Share, which Livo shares with the family members you choose, as view-only, and read what your family has shared in theirs.
+- when you ask for a link to a Memory, photo or video, make that link in your OneDrive (for a Memory, as an album). Anyone who has the link can view and download what it covers, with no sign-in, until you stop sharing it.
 
-Livo writes only inside those folders in your own OneDrive, deletes there only what you ask it to delete, and never writes in another person's drive.
+A video someone sends you to stream stays in their OneDrive. To play it or cut clips from it, your device asks Microsoft for it directly; no Microsoft account is needed.
+
+Apart from links you ask for, and clips you ask Livo to save beside their original video, Livo writes only inside those folders in your own OneDrive. It deletes there only what you ask it to delete, and never writes in another person's drive.
 
 ## Other places you choose
 
@@ -52,7 +54,7 @@ You can ask Livo to keep copies of your Time Capsules in other folders you pick 
 ## What we don't do
 
 - No accounts. There is nothing to sign up for.
-- No analytics, usage tracking or advertising identifiers.
+- No analytics, tracking or advertising identifiers. Nothing about how you use Livo is sent to us or anyone else.
 - No crash reporting beyond what Apple collects under your own iOS settings.
 - No third-party code that sends data anywhere, other than Microsoft's sign-in library used for OneDrive.
 - No sale or sharing of personal information, because we have none.
@@ -67,7 +69,7 @@ In Settings, the Send Feedback button at the bottom (in the About section) opens
 
 ## Purchases
 
-Livo is free. Livo Plus, its one purchase, is sold through the App Store. Apple processes the payment and tells the app only that a purchase was made. We do not receive your name, payment details or Apple ID. Livo Plus is a one-time purchase and there is no subscription.
+Livo is free. Livo Curator, its one purchase (called Livo Plus until December 2026), is sold through the App Store. Apple processes the payment and tells the app only that a purchase was made. We do not receive your name, payment details or Apple ID. Livo Curator is a one-time purchase and there is no subscription.
 
 ## Children
 

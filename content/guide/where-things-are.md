@@ -1,8 +1,8 @@
 ---
 title: Where things are
 description: The Gallery, Memory Lane, Capsules, Search and the book (Organize), in one page.
-version: 11
-updated: 2026-12-13
+version: 12
+updated: 2026-12-23
 order: 2
 app: guide
 screen: tour
@@ -13,7 +13,7 @@ lede: Livo has five buttons along the bottom: Gallery, Memory Lane, Capsules, Se
 
 [Open the Gallery](livo://gallery)
 
-Every photo and video, in date order. **Tap a photo** to open it; swipe left and right to move between photos. Tap **Select** to tick several, then tag them, share them or tap **Make a Memory**. Drag the handle on the right edge to jump through the years. Pinch to make the photos larger or smaller. The **≡** menu holds **Add Photos**, **Filter** and **Display**. The Gallery keeps its place when you go elsewhere and come back. See [Moments and the Gallery](/guide/moments-and-the-gallery.html).
+Every photo and video, in date order. **Tap a photo** to open it; swipe left and right to move between photos. Tap the circled checkmark (**Select**) to tick several, then tag them, share them or tap **Make a Memory**. Drag the handle on the right edge to jump through the years. Pinch to make the photos larger or smaller. The **≡** menu holds **Add Photos**, **Filter** and **Display**. The Gallery keeps its place when you go elsewhere and come back. See [Moments and the Gallery](/guide/moments-and-the-gallery.html).
 
 ## Memory Lane
 

@@ -1,12 +1,12 @@
 # Editing photos and videos
 
-*Guide topic 9 · version 11 · updated 2026-12-22 · https://livoenterprises.com/guide/editing-photos-and-videos.html*
+*Guide topic 9 · version 12 · updated 2026-12-23 · https://livoenterprises.com/guide/editing-photos-and-videos.html*
 
 Every edit in Livo makes a new photo or video next to the original. The original is never changed, and nothing is deleted.
 
 ## The one rule
 
-Livo does not touch the files you brought in. Rotate is a note Livo keeps for itself. Edit Photo, cutting clips, Save Frame and Stitch each make a **new** file, saved where the original lives (the Camera Roll, or with Livo Curator the same OneDrive folder), and bring it into Livo with its own badge and its own line in the Filter. The original stays as it was. If you want it out of the way afterwards, a Bucket (part of Livo Curator) takes it off the Gallery without deleting it.
+Livo does not touch the files you brought in. Rotate is a note Livo keeps for itself. Edit Photo, cutting clips, saving a frame and Stitch each make a **new** file, saved where the original lives (the Camera Roll, or with Livo Curator the same OneDrive folder), and bring it into Livo with its own badge and its own line in the Filter. The original stays as it was. If you want it out of the way afterwards, a Bucket (part of Livo Curator) takes it off the Gallery without deleting it.
 
 ## Rotate
 
@@ -18,23 +18,45 @@ Open a photo full screen and tap **Edit Photo**. Two tools: **Crop** (drag the c
 
 ## Mark clips
 
-Mark clips is how Livo cuts pieces out of a long video: a transferred videotape, an hour of a party, or a video someone shared with you. It is free, and it replaces the older Edit Segments screen. Open a video full screen and tap the **scissors**. The screen has the video, a slider, play and pause, nudges of −10 s, −1 s, −0.1 s, +0.1 s, +1 s and +10 s, and the marking buttons. Marking changes nothing; cutting makes new videos and never touches the original.
+Mark clips is how Livo cuts pieces out of a long video: a transferred videotape, an hour of a party, or a video someone shared with you. It is free. Open a video full screen and tap the **scissors**. The screen has a small video at the top, a slider with a play button, and two tabs: **Clips**, where your list is, and **Mark by hand**, where you find and mark a place yourself. The arrows in the corner of the video make it larger while it plays, with the movement and mark buttons still under it. Marking changes nothing; cutting makes new videos and never touches the original.
 
-**Marking a clip.** Find where a clip starts and tap **Mark Start**; find where it ends and tap **Mark End** (at least half a second later). Once a button has been used it shows the time it marked, for example **Start 6:47.1 ✓**, so you can see at a glance what you have done. Name each clip in its row. **Play it** plays just that clip and **Go to start** jumps there. Swipe a row to delete the mark; that removes only the mark, never a clip already cut. Your marks are kept for that video on this phone, and **Send the clip list** shares a small file and a plain list of each clip's start and end.
+## Let Livo find the breaks
 
-**Finding the breaks on a tape.** On a transferred videotape the picture breaks into static between recordings. **Next break** looks ahead from where you are, for up to ten minutes of video, and jumps to the place where the picture turns to static, so you do not have to fast-forward and watch. **Clip to next break** marks a clip from where you are to that place in one tap, and **Stop** ends a search. It is a help, not a judge: it can miss a break or find one that is not there, so check the spot and nudge it. It looks at the picture only, on the phone, and nothing leaves it.
+On the **Clips** tab tap **Find all breaks**. Livo reads the whole video, finds the breaks between recordings on a tape and makes a clip for each scene. A clip ends just before a break starts to show, and the next one starts just after it. Livo checks the room on your phone first, downloads the video if it is not already on the phone (a long one takes a while), shows its progress and has a **Stop** button. Every clip found this way is marked **to review**, and nothing is cut until you approve it.
 
-**A bigger picture.** The arrows in the corner of the video make it larger while it plays. The play controls, the nudges and the Mark Start and Mark End buttons stay on the screen, so you can mark an end while you watch large. Tap the arrows again to bring the clip list back.
+It is a help, not a judge: it looks only at the picture, on your phone, so it can miss a break or find one that is not there. Play the clips before you approve them.
 
-**Cutting.** **Cut the clips to my Camera Roll** cuts each marked stretch into its own video (re-encoded, so each starts and ends where you marked) and saves it in an album named "Livo: Clips from" and the video's name. Livo then brings each clip into your Gallery on its own, in the same Moment as the video and dated the video's date, and the clip's name becomes its story. Each row says whether the clip is in your Camera Roll and in your Gallery, and has **Copy name** and **Show in Gallery**. Press the button again after adding more marks and Livo cuts only the new clips (the button counts them); a clip already saved is skipped, and **Cut again** on its row makes it fresh if you want that. Livo checks free space first and says plainly if there is not enough, and one clip failing never stops the others.
+The breaks Livo found are saved for that video. The next time, the button reads **Clips from the** and the number of **saved breaks**, and makes the clips at once. To read the whole video again, tap the **…** menu and choose **Scan again for breaks**.
 
-**A video someone shared with you.** If the video is one a Livo Curator sent you as a OneDrive link (see [Sending to someone](https://livoenterprises.com/guide/sending-to-someone.html)), you can mark and cut it without a Microsoft account. Livo shows "Downloading…" and fetches only the parts of the video your marks need, with a progress bar and the speed, then cuts from that. If it cannot fetch only the parts, it downloads the whole video, after checking there is room.
+## Review and approve
 
-**Back to the video.** A clip cut by Mark clips remembers the video it came from. Open the clip full screen, tap the **…** menu and choose **Go to the original video**; Info has the same link under the file name. On the original video, **Show the clips cut from this video** lists them. Clips cut before this was added have no link.
+Each clip has one line: its state, a box for its name, its times and length, a play button and an arrow that opens more. Name a clip and the name becomes its story. Tap the arrow for **Go to start**, **Approve** and, once the clip is saved, **Copy name**, **Cut again** and **Show in Gallery**. **Approve all** approves every clip still to review. Swipe a row to delete its mark; a clip already saved stays in your Camera Roll and Gallery.
 
-## Save a frame as a photo
+To work on several at once, tap **Select**, tick the clips (or **Select all**), then tap **Approve**, **Delete** or **Save**.
 
-On the Mark clips screen, stop on the picture you want — the face, the cake, the moment — and tap **Save Frame as Photo**. Livo takes that one frame at the video's full size and saves it as a new photo in your Camera Roll, dated the video's date plus the time into the video, so it sits right after the video in the same Moment. Nothing is copied from the video: the frame starts with no story or tags, and you add what it needs. The tile carries the frame badge; Info says which video it came from and where; the Filter has **Video Frames Only**. A frame is never sharper than the video it came from.
+## Mark by hand
+
+On the **Mark by hand** tab, move to where a clip starts and tap **Mark Start**, move to where it ends and tap **Mark End** (at least half a second later). Once used, each button shows the time it marked, for example **Start 6:47.1 ✓**. There are steps of 10 seconds, 1 second and a tenth of a second each way. **Next break** looks ahead up to ten minutes and jumps past the next break on a tape; **Clip to next break** marks a clip from where you are to that break. **Stop** ends a search. Clips you mark yourself are already approved; they appear on the **Clips** tab.
+
+## Cutting
+
+On the **Clips** tab tap **Cut the approved clip(s) to my Camera Roll** (the button says how many). Livo cuts each one into its own video, saves it to your Camera Roll in an album named for the video, and brings it into your Gallery, in the video's Moment and dated the video's date. Each row says whether the clip is in your Camera Roll and your Gallery. A clip already saved is not cut again, and one clip failing never stops the others.
+
+A clip that has no date showing on the tape takes the video's own date; you can change that, and see the other settings, under **…** › **Options**. With Livo Curator, a video from OneDrive can also have its clips saved to OneDrive (a switch in Options).
+
+You can delete the downloaded copy of a video under **…** › **Options**.
+
+## The rest of the menu
+
+The **…** menu also has **Show these clips in the Gallery**, **Save this frame as a picture** and **Send the clip list**, which shares a small file and a plain list of each clip's start and end.
+
+**A video someone shared with you.** A video a Livo Curator sent you to stream (see [Sending to someone](https://livoenterprises.com/guide/sending-to-someone.html)) can be marked and cut without a Microsoft account. Livo shows "Downloading…" with a progress bar and fetches what it needs.
+
+**Back to the video.** A clip remembers the video it came from. Press and hold the clip in the Gallery, or open it and tap the **…** menu, and choose **Go to the original video**; Info has the same link. Clips cut before this was added have no link.
+
+## Save a frame as a picture
+
+On the Mark clips screen, stop on the picture you want, tap the **…** menu and choose **Save this frame as a picture**. Livo takes that one frame at the video's full size and saves it as a new photo in your Camera Roll, dated the video's date plus the time into the video, so it sits right after the video in the same Moment. The frame starts with no story or tags. Info says which video it came from and where; the Filter has **Video Frames Only**.
 
 ## Stitch
 

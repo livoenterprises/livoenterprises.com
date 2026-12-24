@@ -1,6 +1,6 @@
 # Family Share, set aside
 
-*Guide topic 23 · version 10 · updated 2026-12-14 · https://livoenterprises.com/guide/family-share.html*
+*Guide topic 23 · version 11 · updated 2026-12-23 · https://livoenterprises.com/guide/family-share.html*
 
 The Curator uses Livo. The family only taps a link or opens a page.
 
@@ -10,8 +10,4 @@ Livo is made for the one person who keeps the family's photos, the Curator. The 
 
 ## The older tools
 
-Livo's family-folder tools are still in the app for a Livo Curator who already uses them, under [Curator Tools](https://livoenterprises.com/guide/curator.html); they need a Microsoft sign-in. They let each family member keep a **Livo Family Share** folder in their own OneDrive, shared view-only with the rest of the family, with **Share to Family** in the share sheet. We are not building on them, and we do not suggest them to new families.
-
-## Clearing your folder
-
-If you used them, Settings › OneDrive Accounts › Family Share › **Clear Family Share** deletes the files Livo shared from your own folder, after asking. It deletes only files on Livo's own list and says "Removed 8 of 8 listed; 2 other files left alone" if there were others. It never touches anyone else's folder.
+Livo's family-folder tools are no longer in the app's menus. If you used them, the files you shared are still in the **Livo Family Share** folder in your own OneDrive. You can delete that folder, or stop sharing it, in OneDrive itself. Livo never touches anyone else's folder.

@@ -1,8 +1,8 @@
 ---
 title: Getting started
 description: What Livo is for, who does what, and the steps on Livo's Getting Started list.
-version: 9
-updated: 2026-12-14
+version: 10
+updated: 2026-12-23
 order: 1
 app: guide
 screen: getting-started
@@ -13,7 +13,7 @@ We take thousands of photos, and most of them don't need to outlast us. Deciding
 
 ## Two ways to use Livo
 
-**Livo User.** Everyone starts here, and it costs nothing. You can bring in your photos, make and share Memories, make gifts, name the people and places, search, and try the demo. If someone sends you a capsule, you can open it, keep it, have it checked, and pass it on.
+**Livo User.** Everyone starts here, and it costs nothing. You can bring in your photos, make and share Memories, make gifts, name the people and places, search, and try the demo. If someone sends you a capsule, you can open it, and Livo makes its Memory and adds its photos. You can also send a Memory to your family's Curator.
 
 **Livo Curator.** One purchase, made once, for the person who builds the archive. It adds Review Memories, sealing your own Memories into capsules, more places to keep them, the Curator Tools, and everything that signs in to Microsoft. A Livo Curator can do everything a Livo User can. See [Free, and Livo Curator](/guide/livo-and-livo-plus.html).
 
@@ -37,11 +37,11 @@ In the [Gallery](livo://gallery), tap a photo to open it and swipe to move betwe
 
 ### 3. Name the people
 
-In the Gallery, tap **Select**, tick some photos of the same people, and tap **Tag**. Pick who is in them. See [Tag the Moment](/guide/tag-the-moment.html) and [Naming the faces](/guide/naming-the-faces.html).
+In the Gallery, tap the circled checkmark (Select), tick some photos of the same people, and tap **Tag**. Pick who is in them. See [Tag the Moment](/guide/tag-the-moment.html) and [Naming the faces](/guide/naming-the-faces.html).
 
 ### 4. Make a Memory
 
-Tap **Select**, tick the photos of one day or one occasion, and tap **Make a Memory**. Give it a name and a line of story. It appears in [Memory Lane](livo://memory-lane). See [Making a Memory](/guide/making-a-memory.html).
+Tap the checkmark, tick the photos of one day or one occasion, and tap **Make a Memory**. Give it a name and a line of story. It appears in [Memory Lane](livo://memory-lane). See [Making a Memory](/guide/making-a-memory.html).
 
 ### 5. Share it
 
@@ -51,16 +51,15 @@ Open the Memory and tap **Share**: as a Quick Share page, a Full Share (the page
 
 A capsule is a Memory someone sealed for you. You don't need Livo Curator to receive one.
 
-1. **Open it.** Tap the capsule file in Messages, Mail, AirDrop or Files. Livo opens it: "You received a Memory", with its name and what is in it. Tap **Add to My Livo**.
-2. **Keep it.** The capsule goes into your Capsules, its photos into your Camera Roll and Gallery, and the Memory into Memory Lane. Open **Storage Locations** on the Capsules screen and add a folder from the Files app, so the capsule is kept there too.
-3. **Have it checked.** Livo checks your capsules about once a week on its own. **Check** at the top of Capsules offers **Check All**.
-4. **Pass it on.** Tap the capsule, then **Send as a File**, and send it by AirDrop, Messages, Mail or Files. Anyone can open it: unzip it and open the START HERE page in any web browser.
+1. **Open it.** Tap the capsule file in Messages, Mail, AirDrop or Files. Livo shows "You received a Memory", with its name and what is in it.
+2. **Tap Add to My Livo.** The photos go into your Camera Roll and Gallery, and the Memory into Memory Lane.
+3. **Keep the file they sent, if you want the sealed copy.** Livo keeps the Memory, not the capsule: keeping and checking capsules is part of Livo Curator. Anyone can open the file on a computer: unzip it and open the START HERE page in any web browser.
 
-See [Sending to someone](/guide/sending-to-someone.html) and [Keeping capsules safe](/guide/keeping-capsules-safe.html).
+See [Sending to someone](/guide/sending-to-someone.html).
 
 ## The Curator's path: from a library to Memories worth passing on
 
-A library of tens of thousands of photos is too much to pass on as it is. The Curator turns it into Memories worth keeping, one at a time, and seals the finished ones. Steps 1 to 4 need Livo Curator. Keeping, passing on and opening are for everyone who has a capsule. See [Curator Tools and the review](/guide/curator.html).
+A library of tens of thousands of photos is too much to pass on as it is. The Curator turns it into Memories worth keeping, one at a time, and seals the finished ones. These steps need Livo Curator. Anyone can open what you send. See [Curator Tools and the review](/guide/curator.html).
 
 ### 1. Make Memories for new Moments (Livo Curator)
 
@@ -80,7 +79,7 @@ In Memory Lane, tap the **shield with a number**. Each finished Memory that is n
 
 ### 5. Keep the copies safe
 
-Open **Storage Locations** on the Capsules screen and add a folder from the Files app, so every capsule is kept outside Livo as well. Livo checks the copies on a schedule and tells you while a problem can still be fixed. The first storage location is for everyone; a second and later one is Livo Curator. See [Keeping capsules safe](/guide/keeping-capsules-safe.html).
+Open **Storage Locations** on the Capsules screen and add a folder from the Files app, so every capsule is kept outside Livo as well. Livo checks the copies on a schedule and tells you while a problem can still be fixed. You can have up to five storage locations. See [Keeping capsules safe](/guide/keeping-capsules-safe.html).
 
 ### 6. Pass it on
 
