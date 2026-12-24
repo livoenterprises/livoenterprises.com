@@ -6,7 +6,7 @@ updated: 2026-12-23
 order: 12
 app: guide
 screen: vault
-lede: A Time Capsule is a folder of your photos with their names and stories written into the files, plus a page that opens in any web browser, now or in thirty years.
+lede: A Time Capsule is a folder of your photos with their names and stories written into the photo files, plus a page that opens in any web browser, now or in thirty years.
 ---
 
 ## Sealing

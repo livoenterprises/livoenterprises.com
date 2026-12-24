@@ -14,6 +14,35 @@ If you allowed Livo only some of your photos, it works with those and says so. B
 
 For every photo: its date, place, size and a small copy (800 × 800) that Livo uses when Photos is slow, when a photo is only in iCloud, or when it is gone from this phone. Your photos themselves stay in your Camera Roll. Deleting a photo in Livo does not delete it in Photos; only you can do that, in Photos.
 
+## Livo and Apple Photos
+
+Apple Photos does not read anything from Livo by itself. This is what passes between the two.
+
+### What Livo gets from Apple Photos
+
+- **Your photos and videos**, to show them, copy them into capsules and backups, and, with Livo Curator, copy them to OneDrive.
+- **About each one:** the date taken (the camera's own date in the file comes first), the location, the file name, the size, a video's length, and whether it is a screenshot, a Live Photo or part of a burst.
+- **Your keywords, captions and star ratings** (iOS 27). A keyword becomes a tag, a caption becomes the story where Livo has none, and four or five stars become a thumbs-up. This happens when a photo is added; with Livo Curator, [Read Apple's Keywords and Ratings](https://livoenterprises.com/guide/curator.html) does it for photos already in Livo.
+
+Livo does not take the names in Apple's People album, your albums or your Favorites. In Livo you name people yourself.
+
+### What Livo sends to Apple Photos
+
+**Send to Photos** and **Send as a Photos Album** work on the photos you pick, after you confirm:
+
+- Your tags are added as **keywords**, your story as the **caption** only where the photo has none, and a thumbs-up as **five stars** only on a photo with no rating (iOS 27). A scanned print also gets the date you gave it.
+- People's names and the place are **not** written onto a photo that is already in Apple Photos.
+- A photo that is not in Apple Photos (one kept only in OneDrive) is added first, after Livo says how many there are. The added copy is a JPEG up to 4096 pixels on its longer side, with the story, names, tags and place inside it. It keeps the date taken, but not the map location or camera settings.
+- An album send makes or updates an album whose name starts with "Livo:"; photos you added to it yourself stay.
+
+Livo also adds **new** pictures and videos to Apple Photos when you make them or bring them in: an edited photo, a saved frame, clips, a stitched video, scanned prints, saved pages, a gift's video and a capsule you received. Your original is never replaced.
+
+Livo **deletes** from Apple Photos only if you choose it in Where My Photos Are (Livo Curator), and Apple Photos asks you to confirm.
+
+### Copies you share or seal
+
+A photo that leaves Livo as a shared copy or in a capsule has its story, names, tags and place written inside that copy, where other apps can read them. Videos do not have these written inside them. Your own photo in Apple Photos is not changed by this.
+
 ## The badge on the ≡ menu
 
 The **≡** menu carries a small red number when there is something new to bring in: photos added to your Camera Roll since the last import. A photo Livo itself put in your Camera Roll (a photo from a capsule you received, say) is not counted as new.

@@ -2,7 +2,7 @@
 
 *Guide topic 12 · version 10 · updated 2026-12-23 · https://livoenterprises.com/guide/time-capsules-and-the-vault.html*
 
-A Time Capsule is a folder of your photos with their names and stories written into the files, plus a page that opens in any web browser, now or in thirty years.
+A Time Capsule is a folder of your photos with their names and stories written into the photo files, plus a page that opens in any web browser, now or in thirty years.
 
 ## Sealing
 

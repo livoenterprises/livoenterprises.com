@@ -163,7 +163,7 @@ for iPhone · free · coming to the App Store Email to express your interest (su
 
 Your phone already knows when and where a picture was taken, and it can find the faces. What it cannot know is who those people are, what was happening, and why it mattered. That is the part only you can add, and it is the part that gets lost when the phone is replaced, the account is closed, or the person who knew the names is gone.
 
-LivoCapsule is for one person in the family, the Curator, who holds the photos, the prints and the videos and wants them sorted, explained and handed on while the people who know the stories are still here. It is for adding that part quickly, and for passing it on in a form that lasts. A Memory can become a gift: a short video with the story and your voice, a page that opens in any web browser, and the original photos with the names and the story written into them. Give it by AirDrop in the living room, send the video by Messages, or put the whole thing on a USB stick for a photo frame. The person who receives it keeps it. There is no link to expire and no service to outlive.
+LivoCapsule is for one person in the family, the Curator, who holds the photos, the prints and the videos and wants them sorted, explained and handed on while the people who know the stories are still here. It is for adding that part quickly, and for passing it on in a form that lasts. A Memory can become a gift: a short video with the story and your voice, a page that opens in any web browser, and the original photos, with the names and the story written into the photos. Give it by AirDrop in the living room, send the video by Messages, or put the whole thing on a USB stick for a photo frame. The person who receives it keeps it. There is no link to expire and no service to outlive.
 
 The name comes from the time capsule: the box a family fills with the things that matter, seals, and puts away so that people generations later can open it and see who came before them. A Livo Time Capsule is the same idea for the photos, voices and stories on your phone, and a gift is a capsule with a dedication on the front.
 
@@ -179,7 +179,17 @@ Nobody sits down to “manage an archive.” You have a Camera Roll, a OneDrive 
 
 ### Yours, in files that outlast the app
 
-There is no Livo account and no Livo server. The names, the place and the story are written into the photo files themselves, where Apple Photos, Windows and other apps can read them. A capsule is a folder of plain files with a checklist of every one and a page that opens in any web browser. You can copy it to any drive, and it will still read when the phone, the app and the company are gone. That is what owning your data means to us: not a promise to be careful with it, but a form you can open without us.
+There is no Livo account and no Livo server. When a photo leaves Livo as a shared copy or in a capsule, its story, names, tags and place are written inside that copy, where other apps can read them. A capsule is a folder of plain files with a checklist of every one and a page that opens in any web browser. You can copy it to any drive, and it will still read when the phone, the app and the company are gone. That is what owning your data means to us: not a promise to be careful with it, but a form you can open without us.
+
+### Livo and Apple Photos
+
+Apple Photos does not read anything from Livo by itself.
+
+- Livo gets your photos and videos, with their date, location and file name, and whether each is a screenshot, Live Photo or burst. On iOS 27 it also gets your keywords (as tags), captions (as stories) and four or five star ratings (as a thumbs-up). It does not take the names in Apple’s People album, your albums or your Favorites.
+- Livo sends, when you choose Send to Photos and confirm: tags as keywords, the story as a caption where there is none, and a thumbs-up as five stars where there is no rating (iOS 27). People and places are not written onto photos already there.
+- Livo adds new items you make or receive, such as edits, clips, scans and the photos in a capsule sent to you. It deletes there only if you choose it and confirm.
+
+The full list is in [the guide](https://livoenterprises.com/guide/bringing-in-your-photos.html).
 
 ### Passing it on: the part most apps leave to chance
 
@@ -190,7 +200,7 @@ The tools people reach for do something different. A phone or cloud account can 
 LivoCapsule does not ask anyone to bet on that. It does not ask for an account and runs no server of its own. What survives is what you chose, in a form that does not depend on us:
 
 - You decide what matters. Most photos do not need to be passed on. You pick the ones that do and say who is in them and what happened, while the people who know are still here. A program cannot know that.
-- It becomes plain files. A capsule is a folder of the original photos and videos, the names and the story written into the files, and a page that opens in any web browser. Nobody needs LivoCapsule, an Apple device or an account to open it.
+- It becomes plain files. A capsule is a folder of the original photos and videos, the names and the story written into the photos, and a page that opens in any web browser. Nobody needs LivoCapsule, an Apple device or an account to open it.
 - The copies are yours, and Livo checks them. You keep checked copies in several places you hold: a drive, a folder in Files, a OneDrive you own. Every copy has a checksum list, each place shows the date it was last fully verified, and Livo tells you while something can still be repaired.
 - It can come back. If the app is still around, a capsule rebuilds the Memory exactly as it was sealed. If it is not, the files are still readable.
 - The family can hand things to you. A relative with Livo can send you a Memory to keep, free, and anyone can open what you send them.
@@ -221,7 +231,7 @@ One tap produces the capsule: the originals, the names, the story, the narration
 
 Opens anywhere
 
-The person who receives it doesn’t need LivoCapsule, an Apple device, or an account. A browser is enough. The photos are inside, full size, with the names and the story written into them, so Apple Photos, Windows and every other app shows them too.
+The person who receives it doesn’t need LivoCapsule, an Apple device, or an account. A browser is enough. The photos are inside, full size, with the story, names, tags and place written into them for other apps to read.
 
 Opens again in LivoCapsule, exactly as it was made
 
@@ -242,7 +252,7 @@ The family does not have to understand a capsule. They open a page: the photos, 
 [Open a real sample page](https://livoenterprises.com/sample/) to see exactly what someone receives.
 
 - Open the page. The Memory is there at once.
-- Keep the capsule if you want the whole thing: the full-size photos and videos, with the names and story written into them.
+- Keep the capsule if you want the whole thing: the full-size photos and videos, with the names and story written into the photos.
 - To open a capsule on a computer, unzip it and open the file called START HERE. On an iPhone with Livo, tap the capsule file instead and Livo adds the Memory and its photos.
 
 ### What is inside
@@ -265,7 +275,7 @@ Everything you need to name your photos, make something from them and give it. N
 - Moments, the Gallery, Filter and Livo Search: by a name, a place, an event, a date, or words Livo has read on screenshots and saved pictures.
 - Tag the Moment and Name the Faces: who is in a day’s photos, what the event was, where it happened; the faces one by one, with the photo peek. Livo finds the faces; you say who they are.
 - People, Places and Events. Each has a picture of its own; tap one to find everything about it across your photos, Memories and Time Capsules.
-- Stories and tags, written into the photo files themselves.
+- Stories and tags, written inside the photo copies you share or seal.
 - Edit Photo, Rotate, Stitch videos, and Mark clips: cut a long video, such as a transferred videotape, into its own clips in the right Moment, each with a name that becomes its story. Find all breaks reads the whole video and suggests a clip for each recording on a tape; you approve the ones you want, or mark them by hand. A frame can be saved as a picture.
 - Memories, as many as you like, with narration in your own voice, and each photo’s own story shown under it in the Memory, its video and the page you share; Scrapbook and Collage pages; Share as Video for anyone, anywhere.
 - Make a Gift: the dedication, the video Livo makes for you, the whole sealed gift, the folder of photos for a frame or a TV, the 8×8 gift book, the 16×20 collage poster, print-size photos with the names, and Order prints.
