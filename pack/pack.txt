@@ -1,4 +1,4 @@
-version: 26
+version: 27
 built: 2026-12-24
 livo_build: 20261223_2022_KeepDownloadAndCarryOn
 guide_url: https://livoenterprises.com/guide/
