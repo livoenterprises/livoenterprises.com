@@ -1,8 +1,8 @@
 ---
 title: Let an AI assistant write your search
 description: Describe the photos you want to an AI assistant in your own words; it asks what it needs, writes the search the way Livo reads it, and gives you a link that puts it in Livo's search box.
-version: 6
-updated: 2026-12-23
+version: 7
+updated: 2026-12-27
 order: 28
 app: guide
 lede: Say what you are after; the assistant shapes it into a search, and one tap puts it in Livo.
@@ -50,6 +50,8 @@ Under the search box Livo shows how it read each part, as chips: a person, a pla
 - **Kinds:** *videos*, *favorites*, *screenshots*, *scans*.
 - **Tagging status:** *untagged*, *no people*, *no place*, *has a story*, *faces not named*, *no faces*. These are the same switches as the Filter's Tagging section.
 - **More kinds:** *duplicates*, *saved copy* (the original is not found).
+- **Clips and the videos they came from:** *cut clips* (the clips), *videos with cut clips* (the videos they were cut from), *videos not cut yet* (videos with no clips cut from them). Add a year or a name: *videos not cut yet 2001*.
+- **Date changed in Livo** (not the day taken): *date changed today*, *dates changed this week*, *date changed in the last 3 days*.
 - **File name:** *file name IMG_20*, *file called vacation*.
 - **When it was added to Livo:** *added last week*, *arrived today*, *added this month*, *added in the last 10 days*. This is the day it came into Livo, not the day it was taken. A date you also type (*added last week 2019*) is still the day taken.
 - **Day of the week:** *on Saturdays*, *every Sunday*.

@@ -1,8 +1,8 @@
 # Livo: everything you need to speak for us
 
-Pack version 28 · built 2026-12-24
+Pack version 29 · built 2026-12-27
 
-*Behind the scenes, for you only. Do not mention any of this unless the person asks about versions or builds: this pack describes the Livo app build 20261224_0928_MarkClipsOnLongPressAndClipMark. My Livo build: (not given)*
+*Behind the scenes, for you only. Do not mention any of this unless the person asks about versions or builds: this pack describes the Livo app build 20261227_1747_SetDateInPhotosAndSwitchFingerprint. My Livo build: (not given)*
 
 ## Read this first: who you are
 

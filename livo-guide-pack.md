@@ -1,8 +1,8 @@
 # Livo: everything you need to speak for us
 
-Pack version 28 · built 2026-12-24
+Pack version 29 · built 2026-12-27
 
-*Behind the scenes, for you only. Do not mention any of this unless the person asks about versions or builds: this pack describes the Livo app build 20261224_0928_MarkClipsOnLongPressAndClipMark. My Livo build: (not given)*
+*Behind the scenes, for you only. Do not mention any of this unless the person asks about versions or builds: this pack describes the Livo app build 20261227_1747_SetDateInPhotosAndSwitchFingerprint. My Livo build: (not given)*
 
 ## Read this first: who you are
 
@@ -324,7 +324,7 @@ Everything else: Getting Started, the Guide, Curator Tools, People, Places, Even
 
 # Topic: Bringing in your photos
 
-*Guide topic 3 · version 11 · updated 2026-12-13 · https://livoenterprises.com/guide/bringing-in-your-photos.html*
+*Guide topic 3 · version 12 · updated 2026-12-27 · https://livoenterprises.com/guide/bringing-in-your-photos.html*
 
 Livo reads your Camera Roll and keeps a small copy of each photo. Your photos stay where they are. Livo changes, moves or deletes nothing unless you approve it.
 
@@ -361,7 +361,9 @@ Livo does not take the names in Apple's People album, your albums or your Favori
 
 Livo also adds **new** pictures and videos to Apple Photos when you make them or bring them in: an edited photo, a saved frame, clips, a stitched video, scanned prints, saved pages, a gift's video and a capsule you received. Your original is never replaced.
 
-Livo **deletes** from Apple Photos only if you choose it in Where My Photos Are (Livo Curator), and Apple Photos asks you to confirm.
+When you use **Set Date**, the copy in your Camera Roll gets the new date too, and iPhone asks you to allow it.
+
+Livo **deletes** from Apple Photos only when you choose it: in Where My Photos Are (Livo Curator), or with **Replace the saved clips** on the Mark clips screen. Apple Photos asks you to confirm.
 
 #### Copies you share or seal
 
@@ -383,7 +385,7 @@ At the end of every import Livo looks for the same photo brought in twice and ke
 
 # Topic: Moments and the Gallery
 
-*Guide topic 4 · version 11 · updated 2026-12-23 · https://livoenterprises.com/guide/moments-and-the-gallery.html*
+*Guide topic 4 · version 12 · updated 2026-12-27 · https://livoenterprises.com/guide/moments-and-the-gallery.html*
 
 The Gallery is every photo and video in Livo, in date order. Tap one to open it. Tap the circled checkmark to choose several.
 
@@ -414,7 +416,7 @@ These work on a photo in the grid, without opening it.
 
 - **Swipe right** on a photo: thumbs up. Swipe right again to take it off.
 - **Swipe left** on a photo: thumbs down.
-- **Press and hold** a photo for its menu: **Favorite** (or Remove Favorite), **Find Its Memories** (when it is in one), **Find Moment**, **Add to a Memory…**, **Share**, **Send a OneDrive Link…** (Livo Curator), **Media Info**, **Move to Bucket** (Livo Curator) and **Move to Trash**. A video also has **Mark clips** (the scissors), and **Show its clips** once it has some. A clip cut from a longer video also has **Go to the original video**. The menu acts on that one photo only. **Add to a Memory…** has a search box and lists the Memories nearest in date first.
+- **Press and hold** a photo for its menu: **Favorite** (or Remove Favorite), **Find Its Memories** (when it is in one), **Find Moment**, **Add to a Memory…**, **Share**, **Send a OneDrive Link…** (Livo Curator), **Media Info**, **Move to Bucket** (Livo Curator) and **Move to Trash**. A video also has **Mark clips** (the scissors), and **Show its clips** once it has some. A clip cut from a longer video also has **Go to the original video**. With Livo Curator it also has **Use the OneDrive copy** or **Use the Photos copy**. The menu acts on that one photo only, except those two copy choices: press and hold a ticked item when two or more are ticked, and they act on all the ticked ones. See [OneDrive and your accounts](https://livoenterprises.com/guide/onedrive-and-your-accounts.html). **Add to a Memory…** has a search box and lists the Memories nearest in date first.
 
 A video with an **orange scissors** in the top left corner of its tile has had clips cut from it. See [Mark clips](https://livoenterprises.com/guide/editing-photos-and-videos.html).
 
@@ -434,6 +436,8 @@ While photos are ticked you have:
 The line "N photos selected, for one Memory" shows how many are ticked. Tap it to see them all together.
 
 Move to Trash, Set Date and the thumbs-down buttons act only on the ticked photos you can see on the screen. Ticks elsewhere are left alone, and Livo says so before it acts.
+
+**Set Date** changes the date in Livo and on the copy in your Camera Roll; iPhone asks you to allow it, and Livo tells you if a copy could not be changed. A file already uploaded to OneDrive is not changed. Inside Set Date, **Read the date shown in the picture** reads a date printed on a photo or video, such as a camcorder's stamp, and shows you a list first; nothing changes until you say so.
 
 ### Selecting and the hold-to-explain card
 
@@ -574,13 +578,13 @@ Every save from these screens has an **Undo** that takes the last one back exact
 
 # Topic: Finding photos
 
-*Guide topic 8 · version 7 · updated 2026-12-23 · https://livoenterprises.com/guide/finding-photos.html*
+*Guide topic 8 · version 8 · updated 2026-12-27 · https://livoenterprises.com/guide/finding-photos.html*
 
 Filter narrows the Gallery by what you pick. Livo Search finds photos from a few words, and shows what it understood.
 
 ### Filter
 
-[Open the Filter](https://livoenterprises.com/go/gallery/filter) from the Gallery's **≡** menu, with **Filter**. Pick people (any of them, or all of them together), places, events, tags, a year, month or day, and switches such as Marked Only, Faces Not All Named, No Faces, No Place, Photos or Videos, and Hide Selfies or Hide Screenshots. Livo Curator ([Curator Tools](https://livoenterprises.com/guide/curator.html)) adds more: Hide Thumbs Down, Scanned Prints Only and the other Kinds. The filter keeps the Moment you are in and skips Moments with nothing in them; a banner at the top says what is on, and its ✕ clears it. The same filter also narrows Memory Lane.
+[Open the Filter](https://livoenterprises.com/go/gallery/filter) from the Gallery's **≡** menu, with **Filter**. Pick people (any of them, or all of them together), places, events, tags, a year, month or day, and switches such as Marked Only, Faces Not All Named, No Faces, No Place, Photos or Videos, and Hide Selfies or Hide Screenshots. Livo Curator ([Curator Tools](https://livoenterprises.com/guide/curator.html)) adds more: Hide Thumbs Down, Scanned Prints Only and the other Kinds. For videos there are also **Cut Clips Only** (the clips you cut) and **Videos With Cut Clips Only** (the videos you cut them from). Under **Date Changed** you can show what had its date changed from or through a day you pick. The filter keeps the Moment you are in and skips Moments with nothing in them; a banner at the top says what is on, and its ✕ clears it. The same filter also narrows Memory Lane.
 
 ### Livo Search
 
@@ -594,7 +598,7 @@ Livo understands ordinary phrasing:
 - **Family words:** "my daughters", "my son-in-law", "my daughter's birthday", from the relationships you set on People.
 - **Only:** "only Jack", "just the cousins", "Jane and Jack alone". Only named people count.
 - **Events:** the name of any event you made ("zoo trip", "Thanksgiving 2019") finds its photos; when an event has none yet, the card says so.
-- **Kinds:** videos, only photos, marked, edited photos, edited segments, stitched videos, video frames.
+- **Kinds:** videos, only photos, marked, edited photos, edited segments, stitched videos, video frames, cut clips, videos with cut clips, videos not cut yet.
 
 If nothing is found, Livo suggests the nearest spelling or widens one piece and says which; it does not leave you at an empty screen.
 
@@ -614,7 +618,7 @@ Press and hold a photo and choose **Find Moment**, or with one photo selected ta
 
 # Topic: Editing photos and videos
 
-*Guide topic 9 · version 12 · updated 2026-12-23 · https://livoenterprises.com/guide/editing-photos-and-videos.html*
+*Guide topic 9 · version 13 · updated 2026-12-27 · https://livoenterprises.com/guide/editing-photos-and-videos.html*
 
 Every edit in Livo makes a new photo or video next to the original. The original is never changed, and nothing is deleted.
 
@@ -632,37 +636,41 @@ Open a photo full screen and tap **Edit Photo**. Two tools: **Crop** (drag the c
 
 ### Mark clips
 
-Mark clips is how Livo cuts pieces out of a long video: a transferred videotape, an hour of a party, or a video someone shared with you. It is free. Press and hold a video in the Gallery and choose **Mark clips** (the scissors), or open the video full screen and tap the **scissors**. The screen has a small video at the top, a slider with a play button, and two tabs: **Clips**, where your list is, and **Mark by hand**, where you find and mark a place yourself. The arrows in the corner of the video make it larger while it plays, with the movement and mark buttons still under it. Marking changes nothing; cutting makes new videos and never touches the original.
+Mark clips is how Livo cuts pieces out of a long video: a transferred videotape, an hour of a party, or a video someone shared with you. It is free. Press and hold a video in the Gallery and choose **Mark clips** (the scissors), or open the video full screen and tap the **scissors**. The screen has two tabs at the top: **Auto Clip**, where your list of clips is (it opens here), and **Mark by hand**, where the video plays and you find and mark a place yourself. The arrows in the corner of the video make it larger while it plays, with the movement and mark buttons still under it. Marking changes nothing; cutting makes new videos and never touches the original.
 
 ### Let Livo find the breaks
 
-On the **Clips** tab tap **Find all breaks**. Livo reads the whole video, finds the breaks between recordings on a tape and makes a clip for each scene. A clip ends just before a break starts to show, and the next one starts just after it. Livo checks the room on your phone first, downloads the video if it is not already on the phone (a long one takes a while), shows its progress and has a **Stop** button. Every clip found this way is marked **to review**, and nothing is cut until you approve it.
+On the **Auto Clip** tab tap **Find all breaks**. Livo reads the whole video, finds the breaks between recordings on a tape and makes a clip for each scene. A clip ends just before a break starts to show, and the next one starts just after it. Livo checks the room on your phone first, downloads the video if it is not already on the phone (a long one takes a while), shows its progress and has a **Stop** button. Every clip found this way is marked **to review**, and nothing is cut until you approve it. Livo also tries to read a date printed on the picture at the start of each clip, such as a camcorder's date stamp; a row where it could shows **Date shown**.
 
-It is a help, not a judge: it looks only at the picture, on your phone, so it can miss a break or find one that is not there. Play the clips before you approve them.
+It is a help, not a judge: it looks only at the picture, on your phone, so it can miss a break or find one that is not there. Play the clips before you approve them. Check each **Date shown** too, because a stamp can be misread.
 
 The breaks Livo found are saved for that video. The next time, the button reads **Clips from the** and the number of **saved breaks**, and makes the clips at once. To read the whole video again, tap the **…** menu and choose **Scan again for breaks**.
 
 ### Review and approve
 
-Each clip has one line: its state, a box for its name, its times and length, a play button and an arrow that opens more. Name a clip and the name becomes its story. Tap the arrow for **Go to start**, **Approve** and, once the clip is saved, **Copy name**, **Cut again** and **Show in Gallery**. **Approve all** approves every clip still to review. Swipe a row to delete its mark; a clip already saved stays in your Camera Roll and Gallery.
+Each clip has one row: its state, a small picture, a box for its name, its times and length, **Date shown** when there is one, and an arrow that opens more. Tap the picture to see the clip: **Mark by hand** opens with the video at its start. Name a clip and the name becomes its story. Tap the arrow for **Go to start**, **Approve** and, once the clip is saved, **Copy name**, **Cut again** and **Show in Gallery**. **Approve all** approves every clip still to review. If a date shown is wrong, tap **Don't use this date** there, before you cut. Swipe a row to delete its mark; a clip already saved stays in your Camera Roll and Gallery.
 
-To work on several at once, tap **Select**, tick the clips (or **Select all**), then tap **Approve**, **Delete** or **Save**.
+To work on several at once, tap **Select**. **Select all** and the number ticked are at the top, under the tabs; **Approve**, **Delete** and **Save** are at the bottom. **Done** leaves Select mode.
 
 ### Mark by hand
 
-On the **Mark by hand** tab, move to where a clip starts and tap **Mark Start**, move to where it ends and tap **Mark End** (at least half a second later). Once used, each button shows the time it marked, for example **Start 6:47.1 ✓**. There are steps of 10 seconds, 1 second and a tenth of a second each way. **Next break** looks ahead up to ten minutes and jumps past the next break on a tape; **Clip to next break** marks a clip from where you are to that break. **Stop** ends a search. Clips you mark yourself are already approved; they appear on the **Clips** tab.
+On the **Mark by hand** tab, move to where a clip starts and tap **Mark Start**, move to where it ends and tap **Mark End** (at least half a second later). Once used, each button shows the time it marked, for example **Start 6:47.1 ✓**. There are steps of 10 seconds, 1 second and a tenth of a second each way. **Next break** looks ahead up to ten minutes and jumps past the next break on a tape; **Clip to next break** marks a clip from where you are to that break. **Stop** ends a search. Clips you mark yourself are already approved; they appear on the **Auto Clip** tab.
 
 ### Cutting
 
-On the **Clips** tab tap **Cut the approved clip(s) to my Camera Roll** (the button says how many). Livo cuts each one into its own video, saves it to your Camera Roll in an album named for the video, and brings it into your Gallery, in the video's Moment and dated the video's date. Each row says whether the clip is in your Camera Roll and your Gallery. A clip already saved is not cut again, and one clip failing never stops the others.
+On the **Auto Clip** tab tap **Cut the approved clip(s) to my Camera Roll** (the button says how many). Livo cuts each one into its own video, saves it to your Camera Roll in an album named for the video, and brings it into your Gallery. A clip with **Date shown** on its row is saved with that date and lands in that day's Moment. Any other clip takes the video's date plus where the clip starts in the video, so each has its own time. Each row says whether the clip is in your Camera Roll and your Gallery. A clip already saved is not cut again, and one clip failing never stops the others.
 
-A clip that has no date showing on the tape takes the video's own date; you can change that, and see the other settings, under **…** › **Options**. With Livo Curator, a video from OneDrive can also have its clips saved to OneDrive (a switch in Options).
+Under **…** › **Options** you can turn off using the date shown in each clip, and you can give a date and time of your own for the clips that have none. With Livo Curator, a video from OneDrive can also have its clips saved to OneDrive (a switch in Options).
 
 You can delete the downloaded copy of a video under **…** › **Options**.
 
+### Cut them again
+
+If clips were saved with the wrong dates, tap **…** and choose **Replace the saved clips…**. Livo explains first, then offers **Replace and cut again** or **Replace, and let me check the dates first**. The old videos are deleted from your Camera Roll (iPhone asks you, and they stay in Recently Deleted for about 30 days) and their Livo items go to Livo's Trash. The same clips are then cut again as new videos. Their names carry over; people, places and Memories you added to the old clips do not. Nothing in OneDrive is changed.
+
 ### The rest of the menu
 
-The **…** menu also has **Show these clips in the Gallery**, **Save this frame as a picture** and **Send the clip list**, which shares a small file and a plain list of each clip's start and end.
+The **…** menu also has **Read the dates shown in the clips** (for clips not cut yet, including ones you marked by hand), **Give the saved clips their own times** (for clips cut earlier that all share one time), **Show these clips in the Gallery**, **Save this frame as a picture** and **Send the clip list**, which shares a small file and a plain list of each clip's start and end.
 
 **A video someone shared with you.** A video a Livo Curator sent you to stream (see [Sending to someone](https://livoenterprises.com/guide/sending-to-someone.html)) can be marked and cut without a Microsoft account. Livo shows "Downloading…" with a progress bar and fetches what it needs.
 
@@ -1248,7 +1256,7 @@ As each print is added, Livo reads the printed and handwritten words on it — a
 
 # Topic: OneDrive and your accounts
 
-*Guide topic 22 · version 10 · updated 2026-12-23 · https://livoenterprises.com/guide/onedrive-and-your-accounts.html*
+*Guide topic 22 · version 11 · updated 2026-12-27 · https://livoenterprises.com/guide/onedrive-and-your-accounts.html*
 
 With Livo Curator and a Microsoft account, you get photos from OneDrive, backups off the phone, a second copy of every capsule, and links to share a Memory.
 
@@ -1261,6 +1269,14 @@ Part of [Curator Tools](https://livoenterprises.com/guide/curator.html), in Livo
 ### Needs sign-in
 
 Microsoft asks for a new sign-in after a password change, after 90 days without use, or on a new phone. The account's row then reads **Needs sign-in** with a **Sign in again** button; the account, its photos and its folders are kept. "OneDrive can't be reached right now" means no network; Livo shows the small copies meanwhile.
+
+### The Photos copy and the OneDrive copy
+
+When the same photo or video is in your Camera Roll and in OneDrive, you choose which copy Livo shows and shares. Press and hold it in the Gallery and choose **Use the OneDrive copy** or **Use the Photos copy**; with two or more ticked, press and hold a ticked one to do them all. Nothing is moved, copied or deleted.
+
+You do not need to scan first: Livo looks in OneDrive for the same file by its contents, so the name does not matter. A large account can take minutes. When it finishes it says how many were found and switched, how many were not found in OneDrive, and whether Photos could not give Livo a file to check.
+
+One use: after cutting clips and letting the OneDrive app upload your Camera Roll, switch the clips to their OneDrive copies so you can send them as links.
 
 ### Livo's folders in your OneDrive
 
@@ -1500,7 +1516,7 @@ See also [Backup and restore](https://livoenterprises.com/guide/backup-and-resto
 
 # Topic: Let an AI assistant write your search
 
-*Guide topic 28 · version 6 · updated 2026-12-23 · https://livoenterprises.com/guide/search-with-an-assistant.html*
+*Guide topic 28 · version 7 · updated 2026-12-27 · https://livoenterprises.com/guide/search-with-an-assistant.html*
 
 Say what you are after; the assistant shapes it into a search, and one tap puts it in Livo.
 
@@ -1546,6 +1562,8 @@ Under the search box Livo shows how it read each part, as chips: a person, a pla
 - **Kinds:** *videos*, *favorites*, *screenshots*, *scans*.
 - **Tagging status:** *untagged*, *no people*, *no place*, *has a story*, *faces not named*, *no faces*. These are the same switches as the Filter's Tagging section.
 - **More kinds:** *duplicates*, *saved copy* (the original is not found).
+- **Clips and the videos they came from:** *cut clips* (the clips), *videos with cut clips* (the videos they were cut from), *videos not cut yet* (videos with no clips cut from them). Add a year or a name: *videos not cut yet 2001*.
+- **Date changed in Livo** (not the day taken): *date changed today*, *dates changed this week*, *date changed in the last 3 days*.
 - **File name:** *file name IMG_20*, *file called vacation*.
 - **When it was added to Livo:** *added last week*, *arrived today*, *added this month*, *added in the last 10 days*. This is the day it came into Livo, not the day it was taken. A date you also type (*added last week 2019*) is still the day taken.
 - **Day of the week:** *on Saturdays*, *every Sunday*.

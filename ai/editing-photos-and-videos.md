@@ -1,6 +1,6 @@
 # Editing photos and videos
 
-*Guide topic 9 · version 12 · updated 2026-12-23 · https://livoenterprises.com/guide/editing-photos-and-videos.html*
+*Guide topic 9 · version 13 · updated 2026-12-27 · https://livoenterprises.com/guide/editing-photos-and-videos.html*
 
 Every edit in Livo makes a new photo or video next to the original. The original is never changed, and nothing is deleted.
 
@@ -18,37 +18,41 @@ Open a photo full screen and tap **Edit Photo**. Two tools: **Crop** (drag the c
 
 ## Mark clips
 
-Mark clips is how Livo cuts pieces out of a long video: a transferred videotape, an hour of a party, or a video someone shared with you. It is free. Press and hold a video in the Gallery and choose **Mark clips** (the scissors), or open the video full screen and tap the **scissors**. The screen has a small video at the top, a slider with a play button, and two tabs: **Clips**, where your list is, and **Mark by hand**, where you find and mark a place yourself. The arrows in the corner of the video make it larger while it plays, with the movement and mark buttons still under it. Marking changes nothing; cutting makes new videos and never touches the original.
+Mark clips is how Livo cuts pieces out of a long video: a transferred videotape, an hour of a party, or a video someone shared with you. It is free. Press and hold a video in the Gallery and choose **Mark clips** (the scissors), or open the video full screen and tap the **scissors**. The screen has two tabs at the top: **Auto Clip**, where your list of clips is (it opens here), and **Mark by hand**, where the video plays and you find and mark a place yourself. The arrows in the corner of the video make it larger while it plays, with the movement and mark buttons still under it. Marking changes nothing; cutting makes new videos and never touches the original.
 
 ## Let Livo find the breaks
 
-On the **Clips** tab tap **Find all breaks**. Livo reads the whole video, finds the breaks between recordings on a tape and makes a clip for each scene. A clip ends just before a break starts to show, and the next one starts just after it. Livo checks the room on your phone first, downloads the video if it is not already on the phone (a long one takes a while), shows its progress and has a **Stop** button. Every clip found this way is marked **to review**, and nothing is cut until you approve it.
+On the **Auto Clip** tab tap **Find all breaks**. Livo reads the whole video, finds the breaks between recordings on a tape and makes a clip for each scene. A clip ends just before a break starts to show, and the next one starts just after it. Livo checks the room on your phone first, downloads the video if it is not already on the phone (a long one takes a while), shows its progress and has a **Stop** button. Every clip found this way is marked **to review**, and nothing is cut until you approve it. Livo also tries to read a date printed on the picture at the start of each clip, such as a camcorder's date stamp; a row where it could shows **Date shown**.
 
-It is a help, not a judge: it looks only at the picture, on your phone, so it can miss a break or find one that is not there. Play the clips before you approve them.
+It is a help, not a judge: it looks only at the picture, on your phone, so it can miss a break or find one that is not there. Play the clips before you approve them. Check each **Date shown** too, because a stamp can be misread.
 
 The breaks Livo found are saved for that video. The next time, the button reads **Clips from the** and the number of **saved breaks**, and makes the clips at once. To read the whole video again, tap the **…** menu and choose **Scan again for breaks**.
 
 ## Review and approve
 
-Each clip has one line: its state, a box for its name, its times and length, a play button and an arrow that opens more. Name a clip and the name becomes its story. Tap the arrow for **Go to start**, **Approve** and, once the clip is saved, **Copy name**, **Cut again** and **Show in Gallery**. **Approve all** approves every clip still to review. Swipe a row to delete its mark; a clip already saved stays in your Camera Roll and Gallery.
+Each clip has one row: its state, a small picture, a box for its name, its times and length, **Date shown** when there is one, and an arrow that opens more. Tap the picture to see the clip: **Mark by hand** opens with the video at its start. Name a clip and the name becomes its story. Tap the arrow for **Go to start**, **Approve** and, once the clip is saved, **Copy name**, **Cut again** and **Show in Gallery**. **Approve all** approves every clip still to review. If a date shown is wrong, tap **Don't use this date** there, before you cut. Swipe a row to delete its mark; a clip already saved stays in your Camera Roll and Gallery.
 
-To work on several at once, tap **Select**, tick the clips (or **Select all**), then tap **Approve**, **Delete** or **Save**.
+To work on several at once, tap **Select**. **Select all** and the number ticked are at the top, under the tabs; **Approve**, **Delete** and **Save** are at the bottom. **Done** leaves Select mode.
 
 ## Mark by hand
 
-On the **Mark by hand** tab, move to where a clip starts and tap **Mark Start**, move to where it ends and tap **Mark End** (at least half a second later). Once used, each button shows the time it marked, for example **Start 6:47.1 ✓**. There are steps of 10 seconds, 1 second and a tenth of a second each way. **Next break** looks ahead up to ten minutes and jumps past the next break on a tape; **Clip to next break** marks a clip from where you are to that break. **Stop** ends a search. Clips you mark yourself are already approved; they appear on the **Clips** tab.
+On the **Mark by hand** tab, move to where a clip starts and tap **Mark Start**, move to where it ends and tap **Mark End** (at least half a second later). Once used, each button shows the time it marked, for example **Start 6:47.1 ✓**. There are steps of 10 seconds, 1 second and a tenth of a second each way. **Next break** looks ahead up to ten minutes and jumps past the next break on a tape; **Clip to next break** marks a clip from where you are to that break. **Stop** ends a search. Clips you mark yourself are already approved; they appear on the **Auto Clip** tab.
 
 ## Cutting
 
-On the **Clips** tab tap **Cut the approved clip(s) to my Camera Roll** (the button says how many). Livo cuts each one into its own video, saves it to your Camera Roll in an album named for the video, and brings it into your Gallery, in the video's Moment and dated the video's date. Each row says whether the clip is in your Camera Roll and your Gallery. A clip already saved is not cut again, and one clip failing never stops the others.
+On the **Auto Clip** tab tap **Cut the approved clip(s) to my Camera Roll** (the button says how many). Livo cuts each one into its own video, saves it to your Camera Roll in an album named for the video, and brings it into your Gallery. A clip with **Date shown** on its row is saved with that date and lands in that day's Moment. Any other clip takes the video's date plus where the clip starts in the video, so each has its own time. Each row says whether the clip is in your Camera Roll and your Gallery. A clip already saved is not cut again, and one clip failing never stops the others.
 
-A clip that has no date showing on the tape takes the video's own date; you can change that, and see the other settings, under **…** › **Options**. With Livo Curator, a video from OneDrive can also have its clips saved to OneDrive (a switch in Options).
+Under **…** › **Options** you can turn off using the date shown in each clip, and you can give a date and time of your own for the clips that have none. With Livo Curator, a video from OneDrive can also have its clips saved to OneDrive (a switch in Options).
 
 You can delete the downloaded copy of a video under **…** › **Options**.
 
+## Cut them again
+
+If clips were saved with the wrong dates, tap **…** and choose **Replace the saved clips…**. Livo explains first, then offers **Replace and cut again** or **Replace, and let me check the dates first**. The old videos are deleted from your Camera Roll (iPhone asks you, and they stay in Recently Deleted for about 30 days) and their Livo items go to Livo's Trash. The same clips are then cut again as new videos. Their names carry over; people, places and Memories you added to the old clips do not. Nothing in OneDrive is changed.
+
 ## The rest of the menu
 
-The **…** menu also has **Show these clips in the Gallery**, **Save this frame as a picture** and **Send the clip list**, which shares a small file and a plain list of each clip's start and end.
+The **…** menu also has **Read the dates shown in the clips** (for clips not cut yet, including ones you marked by hand), **Give the saved clips their own times** (for clips cut earlier that all share one time), **Show these clips in the Gallery**, **Save this frame as a picture** and **Send the clip list**, which shares a small file and a plain list of each clip's start and end.
 
 **A video someone shared with you.** A video a Livo Curator sent you to stream (see [Sending to someone](https://livoenterprises.com/guide/sending-to-someone.html)) can be marked and cut without a Microsoft account. Livo shows "Downloading…" with a progress bar and fetches what it needs.
 

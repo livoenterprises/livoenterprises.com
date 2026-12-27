@@ -1,8 +1,8 @@
 ---
 title: Bringing in your photos
 description: Importing from the Camera Roll and iCloud Photos, what Livo keeps, the badge on the ≡ menu, and the other ways photos arrive.
-version: 11
-updated: 2026-12-13
+version: 12
+updated: 2026-12-27
 order: 3
 app: guide
 screen: import
@@ -42,7 +42,9 @@ Livo does not take the names in Apple's People album, your albums or your Favori
 
 Livo also adds **new** pictures and videos to Apple Photos when you make them or bring them in: an edited photo, a saved frame, clips, a stitched video, scanned prints, saved pages, a gift's video and a capsule you received. Your original is never replaced.
 
-Livo **deletes** from Apple Photos only if you choose it in Where My Photos Are (Livo Curator), and Apple Photos asks you to confirm.
+When you use **Set Date**, the copy in your Camera Roll gets the new date too, and iPhone asks you to allow it.
+
+Livo **deletes** from Apple Photos only when you choose it: in Where My Photos Are (Livo Curator), or with **Replace the saved clips** on the Mark clips screen. Apple Photos asks you to confirm.
 
 ### Copies you share or seal
 

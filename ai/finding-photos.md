@@ -1,12 +1,12 @@
 # Finding photos
 
-*Guide topic 8 · version 7 · updated 2026-12-23 · https://livoenterprises.com/guide/finding-photos.html*
+*Guide topic 8 · version 8 · updated 2026-12-27 · https://livoenterprises.com/guide/finding-photos.html*
 
 Filter narrows the Gallery by what you pick. Livo Search finds photos from a few words, and shows what it understood.
 
 ## Filter
 
-[Open the Filter](https://livoenterprises.com/go/gallery/filter) from the Gallery's **≡** menu, with **Filter**. Pick people (any of them, or all of them together), places, events, tags, a year, month or day, and switches such as Marked Only, Faces Not All Named, No Faces, No Place, Photos or Videos, and Hide Selfies or Hide Screenshots. Livo Curator ([Curator Tools](https://livoenterprises.com/guide/curator.html)) adds more: Hide Thumbs Down, Scanned Prints Only and the other Kinds. The filter keeps the Moment you are in and skips Moments with nothing in them; a banner at the top says what is on, and its ✕ clears it. The same filter also narrows Memory Lane.
+[Open the Filter](https://livoenterprises.com/go/gallery/filter) from the Gallery's **≡** menu, with **Filter**. Pick people (any of them, or all of them together), places, events, tags, a year, month or day, and switches such as Marked Only, Faces Not All Named, No Faces, No Place, Photos or Videos, and Hide Selfies or Hide Screenshots. Livo Curator ([Curator Tools](https://livoenterprises.com/guide/curator.html)) adds more: Hide Thumbs Down, Scanned Prints Only and the other Kinds. For videos there are also **Cut Clips Only** (the clips you cut) and **Videos With Cut Clips Only** (the videos you cut them from). Under **Date Changed** you can show what had its date changed from or through a day you pick. The filter keeps the Moment you are in and skips Moments with nothing in them; a banner at the top says what is on, and its ✕ clears it. The same filter also narrows Memory Lane.
 
 ## Livo Search
 
@@ -20,7 +20,7 @@ Livo understands ordinary phrasing:
 - **Family words:** "my daughters", "my son-in-law", "my daughter's birthday", from the relationships you set on People.
 - **Only:** "only Jack", "just the cousins", "Jane and Jack alone". Only named people count.
 - **Events:** the name of any event you made ("zoo trip", "Thanksgiving 2019") finds its photos; when an event has none yet, the card says so.
-- **Kinds:** videos, only photos, marked, edited photos, edited segments, stitched videos, video frames.
+- **Kinds:** videos, only photos, marked, edited photos, edited segments, stitched videos, video frames, cut clips, videos with cut clips, videos not cut yet.
 
 If nothing is found, Livo suggests the nearest spelling or widens one piece and says which; it does not leave you at an empty screen.
 

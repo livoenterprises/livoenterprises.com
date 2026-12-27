@@ -1,6 +1,6 @@
 # Moments and the Gallery
 
-*Guide topic 4 · version 11 · updated 2026-12-23 · https://livoenterprises.com/guide/moments-and-the-gallery.html*
+*Guide topic 4 · version 12 · updated 2026-12-27 · https://livoenterprises.com/guide/moments-and-the-gallery.html*
 
 The Gallery is every photo and video in Livo, in date order. Tap one to open it. Tap the circled checkmark to choose several.
 
@@ -31,7 +31,7 @@ These work on a photo in the grid, without opening it.
 
 - **Swipe right** on a photo: thumbs up. Swipe right again to take it off.
 - **Swipe left** on a photo: thumbs down.
-- **Press and hold** a photo for its menu: **Favorite** (or Remove Favorite), **Find Its Memories** (when it is in one), **Find Moment**, **Add to a Memory…**, **Share**, **Send a OneDrive Link…** (Livo Curator), **Media Info**, **Move to Bucket** (Livo Curator) and **Move to Trash**. A video also has **Mark clips** (the scissors), and **Show its clips** once it has some. A clip cut from a longer video also has **Go to the original video**. The menu acts on that one photo only. **Add to a Memory…** has a search box and lists the Memories nearest in date first.
+- **Press and hold** a photo for its menu: **Favorite** (or Remove Favorite), **Find Its Memories** (when it is in one), **Find Moment**, **Add to a Memory…**, **Share**, **Send a OneDrive Link…** (Livo Curator), **Media Info**, **Move to Bucket** (Livo Curator) and **Move to Trash**. A video also has **Mark clips** (the scissors), and **Show its clips** once it has some. A clip cut from a longer video also has **Go to the original video**. With Livo Curator it also has **Use the OneDrive copy** or **Use the Photos copy**. The menu acts on that one photo only, except those two copy choices: press and hold a ticked item when two or more are ticked, and they act on all the ticked ones. See [OneDrive and your accounts](https://livoenterprises.com/guide/onedrive-and-your-accounts.html). **Add to a Memory…** has a search box and lists the Memories nearest in date first.
 
 A video with an **orange scissors** in the top left corner of its tile has had clips cut from it. See [Mark clips](https://livoenterprises.com/guide/editing-photos-and-videos.html).
 
@@ -51,6 +51,8 @@ While photos are ticked you have:
 The line "N photos selected, for one Memory" shows how many are ticked. Tap it to see them all together.
 
 Move to Trash, Set Date and the thumbs-down buttons act only on the ticked photos you can see on the screen. Ticks elsewhere are left alone, and Livo says so before it acts.
+
+**Set Date** changes the date in Livo and on the copy in your Camera Roll; iPhone asks you to allow it, and Livo tells you if a copy could not be changed. A file already uploaded to OneDrive is not changed. Inside Set Date, **Read the date shown in the picture** reads a date printed on a photo or video, such as a camcorder's stamp, and shows you a list first; nothing changes until you say so.
 
 ## Selecting and the hold-to-explain card
 

@@ -1,6 +1,6 @@
 # OneDrive and your accounts
 
-*Guide topic 22 · version 10 · updated 2026-12-23 · https://livoenterprises.com/guide/onedrive-and-your-accounts.html*
+*Guide topic 22 · version 11 · updated 2026-12-27 · https://livoenterprises.com/guide/onedrive-and-your-accounts.html*
 
 With Livo Curator and a Microsoft account, you get photos from OneDrive, backups off the phone, a second copy of every capsule, and links to share a Memory.
 
@@ -13,6 +13,14 @@ Part of [Curator Tools](https://livoenterprises.com/guide/curator.html), in Livo
 ## Needs sign-in
 
 Microsoft asks for a new sign-in after a password change, after 90 days without use, or on a new phone. The account's row then reads **Needs sign-in** with a **Sign in again** button; the account, its photos and its folders are kept. "OneDrive can't be reached right now" means no network; Livo shows the small copies meanwhile.
+
+## The Photos copy and the OneDrive copy
+
+When the same photo or video is in your Camera Roll and in OneDrive, you choose which copy Livo shows and shares. Press and hold it in the Gallery and choose **Use the OneDrive copy** or **Use the Photos copy**; with two or more ticked, press and hold a ticked one to do them all. Nothing is moved, copied or deleted.
+
+You do not need to scan first: Livo looks in OneDrive for the same file by its contents, so the name does not matter. A large account can take minutes. When it finishes it says how many were found and switched, how many were not found in OneDrive, and whether Photos could not give Livo a file to check.
+
+One use: after cutting clips and letting the OneDrive app upload your Camera Roll, switch the clips to their OneDrive copies so you can send them as links.
 
 ## Livo's folders in your OneDrive
 
